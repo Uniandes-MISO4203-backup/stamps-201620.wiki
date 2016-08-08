@@ -3,7 +3,7 @@
 |Id caso de uso:| R001   |
 |Nombre caso de uso:     | Login |
 |Autor:                  | MISO-4203 |
-|Actor:                  | Client, Agency|
+|Actor:                  | Client, Artist|
 |Resumen:                | El usuario se autentica en el sistema |
 |Precondición:           | El usuario está registrado |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login. |
