@@ -3,7 +3,7 @@
 |Id caso de uso:| R003 |
 |Nombre caso de uso:| View profile |
 |Autor: | MISO 4203 |
-|Actor:| Agency, Client |
+|Actor:| Artist, Client |
 |Resumen:| El actor puede ver su perfil en la aplicación |
 |Precondición: | El usuario debe estar autenticado en la aplicación |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación con el caso de uso R001. |
