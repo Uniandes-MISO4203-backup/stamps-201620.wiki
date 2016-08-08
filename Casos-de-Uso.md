@@ -1,0 +1,17 @@
+## Casos de Uso
+
+* [R001 Login](R001 Login)
+* [R002 Create an account](R002 Create an account)
+* [R003 View artist profile](R003 View agency stamp)
+* [R004 Edit artist profile] (R004 Edit agency stamp)
+* [R005 Create stamp] (R005 Create stamp)
+* [R006 Edit stamp]  (R006 Edit stamp)
+* [R007 Delete stamp](R007 Delete stamp)
+* [R008 View detail stamp](R008 View detail stamp)
+* [R009 Create category](R009 Create category)
+* [R010 Delete category](R010 Delete category)
+* [R011 View detailcategory](R011 Get category)
+* [R012 Edit category](R012 Edit category)
+* [R013 Add items to wishList](R013 Add items to wishList)
+* [R014 Delete items to wishList](R014 Delete items to wishList)
+* [R015 Get wishList](R015 Get wishList)
