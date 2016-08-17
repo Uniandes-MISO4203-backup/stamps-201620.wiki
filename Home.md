@@ -21,3 +21,10 @@
 7. Para la calidad de los entregables hemos planeado revisiones peer to peer.
 8. Para las entregas hemos definido que seran hechas durante el fin de semana previo a la fecha programada en la materia.
 
+Datos de Contacto:
+
+German Chica, 3115592395 whatssapp, 3125463288 para llamadas, gchicaduque@gmail.com
+Mario Hernandez, 3046368111, med.hernandez10@gmail.com
+David Saavedra, 3204889438, david.aso28@gmail.com
+David Paniagua, 3112170591, davidernestopaniagua@gmail.com
+Juan Carlos Arias Ramirez, 3012943104, juanka29@gmail.com
