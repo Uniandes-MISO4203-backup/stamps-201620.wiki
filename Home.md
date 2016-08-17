@@ -5,7 +5,7 @@
 |Nombre| Login uniandes |Rol |
 |------|-----------|-------|
 |Mario Hernandez      |me.hernandez10           |       |
-|German Chica         |gchicaduque|
+|German Chica         |ga.chica10|
 |Juan Carlos Arias Ramirez| j.arias915|
 |David Saavedra|da.saavedra|
 |David Ernesto Paniagua|de.paniagua|  |
