@@ -1,11 +1,14 @@
-# Proyecto: 
+# Proyecto: Stamps201620
 ## Grupo: 
 ## Integrantes
 
 |Nombre| Login uniandes |Rol |
 |------|-----------|-------|
-|      |           |       |
-
+|Mario Hernandez      |me.hernandez10           |       |
+|German Chica         |gchicaduque|
+|Juan Carlos Arias Ramirez| jarias915|
+|||
+|David Ernesto Paniagua|de.paniagua|  |
 # Reglas de Funcionamiento del Grupo
 
 1. No llegar tarde a clase
