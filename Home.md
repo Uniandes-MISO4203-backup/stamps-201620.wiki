@@ -6,8 +6,8 @@
 |------|-----------|-------|
 |Mario Hernandez      |me.hernandez10           |       |
 |German Chica         |gchicaduque|
-|Juan Carlos Arias Ramirez| jarias915|
-|||
+|Juan Carlos Arias Ramirez| j.arias915|
+|David Saavedra|da.saavedra|
 |David Ernesto Paniagua|de.paniagua|  |
 # Reglas de Funcionamiento del Grupo
 
