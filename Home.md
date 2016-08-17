@@ -12,6 +12,14 @@
 # Reglas de Funcionamiento del Grupo
 
 1. No llegar tarde a clase
-2. Asistir alas reuniones pactadas
-3. Estar pendiente de las comunicaciones del grupo y participar.
-4. 
+2. Asistir a las reuniones pactadas
+3. Estar pendiente de las comunicaciones del grupo y participar en el grupo de whatsapp creado para el proyecto.
+4. Asistir a las reuniones por hangout programadas para el desarrollo de las actividades del equipo.
+5. Se utilizarán las cuentas personales de correo de google para editar en equipo los documentos que sean pertinentes para el desarrollo de las actividades del proyecto.
+6. Desarrollar los 
+
+
+
+El grupo define y consigna en su wiki las reglas básicas de funcionamiento y los compromisos de sus integrantes con respecto a su disponibilidad, la comunicación, las reuniones, uso de las herramientas,calidad del trabajo entregado, entregas a tiempo, etc. Publicar en la wiki.
+
+
