@@ -16,7 +16,7 @@
 3. Estar pendiente de las comunicaciones del grupo y participar en el grupo de whatsapp creado para el proyecto.
 4. Asistir a las reuniones por hangout programadas para el desarrollo de las actividades del equipo.
 5. Se utilizarán las cuentas personales de correo de google para editar en equipo los documentos que sean pertinentes para el desarrollo de las actividades del proyecto.
-6. Desarrollar los 
+6. Desarrollar los trabajos y responsabilidades en los tiempos pactados por el grupo de trabajo
 
 
 
