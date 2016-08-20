@@ -17,3 +17,8 @@
 |R013 Add items to wishList|Implementado |  | |
 |R014 Delete items to wishList|Implementado |  | |
 |R015 Get wishList|Implementado |  | |
+|R016 Agregar atributo Telefono al Artista|Pendiente |  | |
+|R017 Agregar atributo Telefono al Cliente|Pendiente |  | |
+|R018 Agregar atributo Direccion al Artista|Pendiente |  | |
+|R019 Agregar atributo Direccion al Cliente|Pendiente |  | |
+|R020 Agregar atributo Calificacion al Artista|Pendiente |  | |
