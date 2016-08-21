@@ -17,8 +17,8 @@
 |R013 Add items to wishList|Implementado |  | |
 |R014 Delete items to wishList|Implementado |  | |
 |R015 Get wishList|Implementado |  | |
-|R016 Agregar atributo Telefono al Artista|Pendiente |  | |
-|R017 Agregar atributo Telefono al Cliente|Pendiente |  | |
-|R018 Agregar atributo Direccion al Artista|Pendiente |  | |
-|R019 Agregar atributo Direccion al Cliente|Pendiente |  | |
-|R020 Agregar atributo Calificacion al Artista|Pendiente |  | |
+|R016 Agregar atributo “Material” a la camiseta|Pendiente |  | |
+|R017 Agregar atributo “Disponible para venta” a la estampa|Pendiente |  | |
+|R018 Agregar atributo “Descripción” a la estampa|Pendiente |  | |
+|R019 Agregar atributo “Calificación” a la estampa|Pendiente |  | |
+|R020 Agregar atributo “Popularidad” a la estampa|Pendiente |  | |
