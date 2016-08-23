@@ -1,7 +1,7 @@
 VISTA FUNCIONAL
 
 
-
+![](C:\Users\de.paniagua\Desktop\imagenes arquitectura\vista_funcional.jpg)
 
 
 Vista Funcional
