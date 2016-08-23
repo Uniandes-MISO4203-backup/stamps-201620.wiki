@@ -1,11 +1,11 @@
 
 
-Contexto
+## Contexto
 
 La personalización de prendas de vestir ha tomado gran importancia en los últimos años gracias al desarrollo del comercio electrónico y se convierte como una alternativa entre el mercado de las grandes cadenas de moda, donde priman los precios bajos a cambio de la estandarización de las piezas. Diferentes sitios web permiten customizar cualquier prenda, desde su color, tejido, tamaño, acabados, estilo y hasta los accesorios como botones, cremalleras, etc. En estos sitios, la experiencia del usuario cambia ya que los usuarios invierten su tiempo creando su propia ropa y no buscando por varias tiendas alguna prenda que le guste o le llame la atención.
 
 
-Necesidades
+## Necesidades
 
 La organización MISO-4203-201620 ha sido contratada para desarrollar un marketplace de camisetas estampadas. El objetivo del sistema es proporcionar un portal web que permita mediar transacciones de negocio entre artistas y las personas interesadas en sus camisetas o estampados. De manera general, el portal debe permitir a los artistas subir y administrar los diseños de sus estampas (subir, eliminar, hacer disponible para venta). Una estampa tiene un nombre, una descripción y puede estar conformada por varias imágenes. También debe permitir la venta de camisetas que hagan uso de las estampas diseñadas por los artistas a usuarios compradores. El comprador debe poder navegar por el catálogo de estampas, clasificado por temas, popularidad, rating y autor. Una vez seleccionada una estampa, debe poder seleccionar detalles de la camiseta: talla, color, material. 
 
@@ -16,13 +16,12 @@ Artistas: Crean estampas.
 Administradores: Configuran el sistema y garantizan la calidad de la información que en él se registra.
 
 
-PLAN GLOBAL
-
+## PLAN GLOBAL
 
 Con base en las necesidades del proyecto se definen los siguientes requerimientos por cada ciclo.
 
 
-Requerimientos Ciclo 1
+## Requerimientos Ciclo 1
 
 R016 Agregar atributo “Material” a la camiseta.
 R017 Agregar atributo “Disponible para venta” a la estampa.
@@ -31,7 +30,7 @@ R019 Agregar atributo “Calificación” a la estampa.
 R020 Agregar atributo “Popularidad” a la estampa.
 
 
-Requerimientos Ciclo 2
+## Requerimientos Ciclo 2
 
 R021 Agregar atributo “Teléfono” al Artista.
 R022 Agregar atributo “Teléfono” al Cliente.
@@ -40,7 +39,7 @@ R024 Agregar atributo “Dirección” al Cliente.
 R025 Agregar atributo “Calificación” al Artista.
 
 
-Requerimientos Ciclo 3
+## Requerimientos Ciclo 3
 
 R026 Agregar atributo “Popularidad” al Artista.
 R027 Habilitar que una estampa pueda estar conformada por varias imágenes.
@@ -49,7 +48,7 @@ R029 Agregar búsqueda en el catálogo de estampas por popularidad del artista.
 R030 Agregar búsqueda en el catálogo de estampas por popularidad de la estampa.
 
 
-Requerimientos Ciclo 4
+## Requerimientos Ciclo 4
 
 R031 Agregar búsqueda en el catálogo de estampas por calificación del artista.
 R032 Agregar búsqueda en el catálogo de estampas por calificación de la estampa.
