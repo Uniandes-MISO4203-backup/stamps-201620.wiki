@@ -25,7 +25,7 @@ Datos de Contacto:
 
 |Nombre| Telefono 1 | Telefono 2 | email
 |------|-----------|-------|-------|
-German Chica| 3115592395 whatssapp| 3125463288 para llamadas| gchicaduque@gmail.com
+German Chica| 3133571749 whatssapp| 3125463288 para llamadas| gchicaduque@gmail.com
 Mario Hernandez| 3046368111| | med.hernandez10@gmail.com
 David Saavedra| 3204889438| | david.aso28@gmail.com
 David Paniagua| 3112170591| | davidernestopaniagua@gmail.com
