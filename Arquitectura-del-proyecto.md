@@ -1,8 +1,7 @@
 VISTA FUNCIONAL
 
 
-![](C:\Users\de.paniagua\Desktop\imagenes arquitectura\vista_funcional.jpg)
-
+![](https://cacoo.com/diagrams/T6NHUv0eY0tfpweS-A61DC.png)
 
 Vista Funcional
 
