@@ -1,8 +1,8 @@
 1. Sí el equipo no tiene un entendimiento suficiente sobre la arquitectura y las tecnologías del proyecto, entonces habrá retrasos, mala calidad en lo que se entrega y poca motivación del equipo.
 
 **Acciones de mitigación:**
-Comenzar a estudiar la aplicación, generando el respectivo documento que especifique y explique en detalle la arquitectura del proyecto de manera que sea entendible para todos los miembros del equipo y tengan la posibilidad de aprender cómo funciona (su estructura e implementación). 
-Generar la documentación necesaria de las tecnologías que serán utilizadas en el desarrollo del proyecto para que los miembros del equipo puedan aprender a usarlas e implementarlas.
+*Comenzar a estudiar la aplicación, generando el respectivo documento que especifique y explique en detalle la arquitectura del proyecto de manera que sea entendible para todos los miembros del equipo y tengan la posibilidad de aprender cómo funciona (su estructura e implementación). 
+*Generar la documentación necesaria de las tecnologías que serán utilizadas en el desarrollo del proyecto para que los miembros del equipo puedan aprender a usarlas e implementarlas.
 
 2. Si el equipo no entiende los requerimientos, entonces se desarrollará una aplicación de mala calidad porque no va a satisfacer los requerimientos del cliente y todo el trabajo se perderá.
 
