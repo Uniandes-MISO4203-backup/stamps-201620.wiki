@@ -8,7 +8,7 @@ Git clone https://github.com/Uniandes-MISO4203/stamps-201620.git
 3.	Utilice el comando nvm –v para verificar la instalación (puede que necesite reiniciar la línea de comandos)
 4.	Instale Node utilizando el siguiente comando nvm install 4.4.0 64  es importante recalcar que este comando se utiliza para una arquitectura de 64 bit
 5.	Ejecute el siguiente comando nvm use 4.4.0 64 para indicar al sistema que la versión de Node que vamos a usar es la anteriormente instalada
-6.	 Use el siguiente comando para instalar bower npm install bower –g
+6.	 Use el siguiente comando para instalar bower npm install  –g bower
 
 ### Instalación de dependencias a través de Bower
 1.	En la ruta donde realizo el clone del proyecto en la carpeta stamps-api digite el siguiente comando bower install
