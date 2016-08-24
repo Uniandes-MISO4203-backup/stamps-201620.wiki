@@ -24,35 +24,52 @@ Con base en las necesidades del proyecto se definen los siguientes requerimiento
 ## Requerimientos Ciclo 1
 
 R016 Agregar atributo “Material” a la camiseta.
+
 R017 Agregar atributo “Disponible para venta” a la estampa.
+
 R018 Agregar atributo “Descripción” a la estampa.
+
 R019 Agregar atributo “Calificación” a la estampa.
+
 R020 Agregar atributo “Popularidad” a la estampa.
 
 
 ## Requerimientos Ciclo 2
 
 R021 Agregar atributo “Teléfono” al Artista.
+
 R022 Agregar atributo “Teléfono” al Cliente.
+
 R023 Agregar atributo “Dirección” al Artista.
+
 R024 Agregar atributo “Dirección” al Cliente.
+
 R025 Agregar atributo “Calificación” al Artista.
 
 
 ## Requerimientos Ciclo 3
 
 R026 Agregar atributo “Popularidad” al Artista.
+
 R027 Habilitar que una estampa pueda estar conformada por varias imágenes.
+
 R028 Agregar búsqueda en el catálogo de estampas por artista.
+
 R029 Agregar búsqueda en el catálogo de estampas por popularidad del artista.
+
 R030 Agregar búsqueda en el catálogo de estampas por popularidad de la estampa.
 
 
 ## Requerimientos Ciclo 4
 
 R031 Agregar búsqueda en el catálogo de estampas por calificación del artista.
+
 R032 Agregar búsqueda en el catálogo de estampas por calificación de la estampa.
+
 R033 Incluir el registro de usuarios nuevos.
+
 R034 Incluir el registro de artistas nuevos.
+
 R035 Incluir el login y logout de todos los usuarios.
+
 R036 Permitir que todos los usuarios puedan cambiar sus contraseñas.
