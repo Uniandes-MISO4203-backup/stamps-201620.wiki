@@ -6,8 +6,8 @@ Git clone https://github.com/Uniandes-MISO4203/stamps-201620.git
 1.	Descargar la última versión de NVM (Set up) que se encuentra comprimida en Zip desde el siguiente enlace https://github.com/coreybutler/nvm-windows/releases descomprimala.
 2.	Ejecute el instalador
 3.	Utilice el comando nvm –v para verificar la instalación (puede que necesite reiniciar la línea de comandos)
-4.	Instale Node utilizando el siguiente comando nvm install node 4.4.0 64  es importante recalcar que este comando se utiliza para una arquitectura de 64 bit
-5.	Ejecute el siguiente comando nvm use node 4.4.0 64 para indicar al sistema que la versión de Node que vamos a usar es la anteriormente instalada
+4.	Instale Node utilizando el siguiente comando nvm install 4.4.0 64  es importante recalcar que este comando se utiliza para una arquitectura de 64 bit
+5.	Ejecute el siguiente comando nvm use 4.4.0 64 para indicar al sistema que la versión de Node que vamos a usar es la anteriormente instalada
 6.	 Use el siguiente comando para instalar bower npm install bower –g
 
 ### Instalación de dependencias a través de Bower
