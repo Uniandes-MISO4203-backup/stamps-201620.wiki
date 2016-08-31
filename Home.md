@@ -33,7 +33,7 @@ Juan Carlos Arias Ramirez| 3012943104| | juanka29@gmail.com
 
 # Objetivos del Ciclo 1
 
-1. Lograr un entendimiento de:* 
+1. Lograr un entendimiento de:
 a) El enunciado del proyecto
 b) La aplicación actual
 c) El trabajo faltante para completar lo actual con respecto a las expectativas del cliente.
