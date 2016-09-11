@@ -1,6 +1,6 @@
 # Matriz de requerimientos 
 
-|Req|Estado|Desarrollado por|Descripcion|Fecha|
+|Req|Estado|Desarrollado por|Descripcion|Tipo de Usuario que ejecuta|
 |---------|--------|------------|------|------|
 |R016 Agregar atributo “Material” a la camiseta|Implementado||| 
 |R017 Agregar atributo “Disponible para venta” a la estampa|Implementado||| 
