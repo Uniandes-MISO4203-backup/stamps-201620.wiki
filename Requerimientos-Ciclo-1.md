@@ -1,9 +1,9 @@
 # Matriz de requerimientos 
 
-|Req|Estado|Desarrollado por|Descripcion|Tipo de Usuario que ejecuta|
+|Req |Estado |Desarrollado por |Descripcion |Tipo de Usuario que ejecuta |
 |---------|--------|------------|------|------|
-|R016 Agregar atributo “Material” a la camiseta|Implementado||| 
-|R017 Agregar atributo “Disponible para venta” a la estampa|Implementado||| 
-|R018 Agregar atributo “Descripción” a la estampa|Implementado|Juan Carlos Arias|| 
-|R019 Agregar atributo “Calificación” a la estampa|Implementado||| 
-|R020 Agregar atributo “Popularidad” a la estampa|Implementado||| 
+|R016 Agregar atributo “Material” a la camiseta |Implementado | | | 
+|R017 Agregar atributo “Disponible para venta” a la estampa |Implementado | | | 
+|R018 Agregar atributo “Descripción” a la estampa |Implementado |Juan Carlos Arias | | |
+|R019 Agregar atributo “Calificación” a la estampa |Implementado | | | 
+|R020 Agregar atributo “Popularidad” a la estampa |Implementado | | | 
