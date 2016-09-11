@@ -4,6 +4,6 @@
 |---------|--------|------------|------|------|
 |R016 Agregar atributo “Material” a la camiseta |Implementado | | | 
 |R017 Agregar atributo “Disponible para venta” a la estampa |Implementado | | | 
-|R018 Agregar atributo “Descripción” a la estampa |Implementado |Juan Carlos Arias |A cada estampa se le agrego el atributo descripcion | |
+|R018 Agregar atributo “Descripción” a la estampa |Implementado |Juan Carlos Arias |A cada estampa se le agrego el atributo descripcion | user1, Password1|
 |R019 Agregar atributo “Calificación” a la estampa |Implementado | | | 
 |R020 Agregar atributo “Popularidad” a la estampa |Implementado | | | 
