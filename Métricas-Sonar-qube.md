@@ -15,7 +15,7 @@ La confiabilidad mide el número de errores que posee el código analizado. En �
 
 
 
-La seguridad mide el número de vulnerabilidades encontradas en el código que pueden comprometer tanto la información accedida mediante el proyecto como el correcto funcionamiento del programa. En éste caso, el análisis registra 38 vulnerabilidades encontradas por lo que se obtiene una calificación de D, sin embargo el tiempo requerido de desarrollo para acatar las vulnerabilidades está estimado como 6 horas y 20 minutos, lo cual es bastante bajo. Entrando en detalle de los issues en el código fuente, se logra identificar que las vulnerabilidades tienen que ver con:
+La seguridad mide el número de vulnerabilidades encontradas en el código que pueden comprometer tanto la información accedida mediante el proyecto como el correcto funcionamiento del programa. En éste caso, el análisis registra 38 vulnerabilidades encontradas por lo que se obtiene una calificación de D, sin embargo el tiempo requerido de desarrollo para acatar las vulnerabilidades está estimado en 6 horas y 20 minutos, lo cual es bastante bajo. Entrando en detalle de los issues en el código fuente, se logra identificar que las vulnerabilidades tienen que ver con:
 Clases importadas que no son utilizadas
 Reescritura de métodos básicos en lugar de extenderlos
 
@@ -23,7 +23,7 @@ Reescritura de métodos básicos en lugar de extenderlos
 
 
 
-La mantenibilidad mide el nivel de dificultad requerido al momento en el que se desee corregir defectos, cumplir nuevos requerimientos, hacer que el mantenimiento futuro sea más sencillo o realizar cambios sobre un nuevo ambiente de desarrollo. Es éste caso se identifican 291 “Code Smells” que significan síntomas de que el código fuente del programa puede indicar un problema más profundo, sin embargo se obtiene una calificación de A, debido a que la deuda técnica es bastante baja (5 días y 5 horas).
+La mantenibilidad mide el nivel de dificultad requerido al momento en el que se desee corregir defectos, cumplir nuevos requerimientos, hacer que el mantenimiento futuro sea más sencillo o realizar cambios sobre un nuevo ambiente de desarrollo. En éste caso se identifican 291 “Code Smells” que significan síntomas de que el código fuente del programa puede indicar un problema más profundo, sin embargo se obtiene una calificación de A, debido a que la deuda técnica es bastante baja (5 días y 5 horas).
 
 ## Duplicados
 
