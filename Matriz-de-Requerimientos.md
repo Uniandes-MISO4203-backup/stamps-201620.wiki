@@ -3,20 +3,20 @@
 |Req |Estado |Revisado por |Comentarios | Fecha|
 |---------|--------|------------|------|------|
 |R001 Login|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
-|R002 Create an account|Implementado|  | |  
-|R003 View artist profile|Implementado|  | |  
-|R004 Edit artist profile|Implementado|  | |  
-|R005 Create stamp|Implementado|  | |  
-|R006 Edit stamp|Implementado|  | | 
-|R007 Delete stamp|Implementado|  | | 
-|R008 View detail stamp|Implementado|  | | 
+|R002 Create an account|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
+|R003 View artist profile|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
+|R004 Edit artist profile|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
+|R005 Create stamp|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
+|R006 Edit stamp|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
+|R007 Delete stamp|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
+|R008 View detail stamp|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R009 Create category|Implementado|  | | 
 |R010 Delete category|Implementado|  | |
 |R011 View detailcategory|Implementado|  | |
 |R012 Edit category|Implementado|  | | 
-|R013 Add items to wishList|Implementado|  | | 
-|R014 Delete items to wishList|Implementado|  | | 
-|R015 Get wishList|Implementado|  | | 
+|R013 Add items to wishList|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
+|R014 Delete items to wishList|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
+|R015 Get wishList|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R016 Agregar atributo “Material” a la camiseta|Pendiente|  | | 
 |R017 Agregar atributo “Disponible para venta” a la estampa|Pendiente|  | | 
 |R018 Agregar atributo “Descripción” a la estampa|Pendiente|  | | 
