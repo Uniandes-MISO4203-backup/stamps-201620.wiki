@@ -1,12 +1,6 @@
 VISTA FUNCIONAL
 
-
-![](https://cacoo.com/diagrams/T6NHUv0eY0tfpweS-A61DC.png)
-
-[vista funcional](https://cacoo.com/diagrams/T6NHUv0eY0tfpweS-A61DC.png)
-
-
-![](https://cacoo.com/diagrams/T6NHUv0eY0tfpweS-A61DC/png)
+![Vista Funcional](https://github.com/jarias915/StampImages/blob/master/01VistaFuncional.jpg)
 
 
 Vista Funcional
