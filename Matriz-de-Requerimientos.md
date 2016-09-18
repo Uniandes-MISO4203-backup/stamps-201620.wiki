@@ -2,7 +2,7 @@
 
 |Req |Estado |Revisado por |Comentarios | Fecha|
 |---------|--------|------------|------|------|
-|R001 Login|Implementado|  |  | | 
+|R001 Login|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R002 Create an account|Implementado |  | |  
 |R003 View artist profile|Implementado |  | |  
 |R004 Edit artist profile|Implementado |  | |  
