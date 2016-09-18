@@ -36,15 +36,25 @@ R020 Agregar atributo “Popularidad” a la estampa.
 
 ## Requerimientos Ciclo 2
 
-R021 Agregar atributo “Teléfono” al Artista.
+R021 Guardar la información de contacto (Dirección y teléfono) de clientes y artistas.
 
-R022 Agregar atributo “Teléfono” al Cliente.
+R022 Registrar Calificación y popularidad del artista
 
-R023 Agregar atributo “Dirección” al Artista.
+R023 Subir varias imágenes a la misma estampa
 
-R024 Agregar atributo “Dirección” al Cliente.
+R024 Pagar la compra
 
-R025 Agregar atributo “Calificación” al Artista.
+R025 Carrito de compras
+
+R026 Visualizar camisetas para agregar al carrito
+
+R027 Visualizar estampas para agregar al carrito
+
+R028 Visualizar carrito de compras
+
+R029 Interfaz gráfica
+
+R030 Agregar galería a lista de deseos
 
 
 ## Requerimientos Ciclo 3
