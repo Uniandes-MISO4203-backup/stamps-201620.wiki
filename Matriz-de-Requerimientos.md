@@ -18,7 +18,7 @@
 |R014 Delete items to wishList|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R015 Get wishList|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R016 Agregar atributo “Material” a la camiseta|Implementado|Mario Hernandez|OK|Sept 17 2016|
-|R017 Agregar atributo “Disponible para venta” a la estampa|Pendiente|  | | 
+|R017 Agregar atributo “Disponible para venta” a la estampa|Implementado|David Saavedra Orjuela|OK|Sept 17 2016|
 |R018 Agregar atributo “Descripción” a la estampa|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
-|R019 Agregar atributo “Calificación” a la estampa|Pendiente|  | | 
-|R020 Agregar atributo “Popularidad” a la estampa|Pendiente|  | | 
+|R019 Agregar atributo “Calificación” a la estampa|Implementado|Germán A. Chica Duque|OK|Sept 17 2016|
+|R020 Agregar atributo “Popularidad” a la estampa|Implementado|David Ernesto Paniagua|OK|Sept 17 2016|
