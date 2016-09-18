@@ -38,10 +38,10 @@ El proyecto Stamp consta de 3 proyectos: Proyecto Maven (Stamps), Proyecto API (
 
 Este proyecto contiene el archivo “pom.xml” que es el archivo general de la aplicación y en el cual se especifica que esta aplicación consta de dos módulos: stamps-logic y stamps-api.
 
-<modules>
-        <module>stamps-logic</module>
-        <module>stamps-api</module>
-</modules>
+    <modules>
+            <module>stamps-logic</module>
+            <module>stamps-api</module>
+    </modules>
 
 
 
