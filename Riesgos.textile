@@ -5,12 +5,14 @@
 
 *Generar la documentación necesaria de las tecnologías que serán utilizadas en el desarrollo del proyecto para que los miembros del equipo puedan aprender a usarlas e implementarlas.
 
+
 2. Si el equipo no entiende los requerimientos, entonces se desarrollará una aplicación de mala calidad porque no va a satisfacer los requerimientos del cliente y todo el trabajo se perderá.
 
 **Acciones de mitigación:**
 *Realizar un adecuado proceso de levantamiento y especificación de los requerimientos solicitados por el cliente para que sean correctamente entendidos por el equipo de trabajo que los implementará, haciendo énfasis en lograr la mayor y mejor funcionalidad posible.
 
 *Generar todos los documentos y artefactos necesarios para lograr la correcta especificación de los requerimientos enfocándose en lograr una funcionalidad en el aplicativo que proporcione la mayor satisfacción del cliente.
+
 
 3. Si el equipo no trabaja de manera organizada y coordinada, entonces: el proyecto no cumplirá los requerimientos, tendrá retrasos importantes, mala calidad y el equipo no estará motivado. 
 
