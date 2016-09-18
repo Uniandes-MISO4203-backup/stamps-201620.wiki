@@ -78,7 +78,7 @@ Este proyecto contiene los servicios RESTful y el FrontEnd de la aplicación (p�
 
 
 ![PaginasWeb](https://github.com/jarias915/StampImages/blob/master/05PaginasWebStampsAPI.jpg)
-Páginas Web Stamps.api
+
 
 
 En la carpeta “Web pages” se encuentran las respectivas páginas web para el artista, la categoría, el cliente, la lista de deseos de los clientes, las estampas y las camisetas.
@@ -88,7 +88,7 @@ En la carpeta “Web pages” se encuentran las respectivas páginas web para el
 
 
 ![PaquetesStampsAPI](https://github.com/jarias915/StampImages/blob/master/06PaquetesStampsAPI.jpg)
-Paquetes Stamps.api
+
 
 
 Dentro de los paquetes del proyecto Stamps.api se encuentran los siguientes:
@@ -100,7 +100,7 @@ Dentro de los paquetes del proyecto Stamps.api se encuentran los siguientes:
 
 
 ![Paquetes Pruebas Stamps API](https://github.com/jarias915/StampImages/blob/master/07PaquetesPruebasStampsAPI.jpg)
-Paquetes de Pruebas Stamps.api
+
 
 
 Dentro de los paquetes de pruebas del proyecto Stamps.api se encuentran los siguientes:
@@ -156,7 +156,7 @@ Este proyecto contiene los EJBs y la persistencia de la aplicación.
 
 
 ![Paquetes Stamps Logic](https://github.com/jarias915/StampImages/blob/master/08PaquetesStampsLogic.jpg)
-Paquetes Stamps.logic
+
 
 
 Dentro de los paquetes del proyecto Stamps.logic se encuentran los siguientes:
@@ -169,7 +169,7 @@ Dentro de los paquetes del proyecto Stamps.logic se encuentran los siguientes:
 
 
 ![Paquetes Pruebas Stamps Logic](https://github.com/jarias915/StampImages/blob/master/09PaquetesPruebasStampsLogic.jpg)
-Paquetes de Pruebas Stamps.logic
+
 
 
 Dentro de los paquetes de pruebas del proyecto Stamps.logic se encuentran los siguientes:
@@ -183,7 +183,7 @@ Dentro de los paquetes de pruebas del proyecto Stamps.logic se encuentran los si
 
 
 ![Despliegue](https://github.com/jarias915/StampImages/blob/master/10VistaDespliegue.jpg)
-Vista Despliegue.
+
 
 
 El servidor de aplicaciones y el servidor de base de datos se despliegan en el mismo servidor de aplicaciones. El cliente accederá a través de su navegador web a la aplicación usando protocolo HTTP.
