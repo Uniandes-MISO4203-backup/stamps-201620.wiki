@@ -22,3 +22,13 @@
 |R018 Agregar atributo “Descripción” a la estampa|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R019 Agregar atributo “Calificación” a la estampa|Implementado|Germán A. Chica Duque|OK|Sept 17 2016|
 |R020 Agregar atributo “Popularidad” a la estampa|Implementado|David Ernesto Paniagua|OK|Sept 17 2016|
+|R021 Guardar la información de contacto (Dirección y teléfono) de clientes y artistas|Pendiente||||
+|R022 Registrar Calificación y popularidad del artista|Pendiente||||
+|R023 Subir varias imágenes a la misma estampa|Pendiente||||
+|R024 Pagar la compra|Pendiente||||
+|R025 Carrito de compras|Pendiente||||
+|R026 Visualizar camisetas para agregar al carrito|Pendiente||||
+|R027 Visualizar estampas para agregar al carrito|Pendiente||||
+|R028 Visualizar carrito de compras|Pendiente||||
+|R029 Interfaz gráfica|Pendiente||||
+|R030 Agregar galería a lista de deseos|Pendiente||||
