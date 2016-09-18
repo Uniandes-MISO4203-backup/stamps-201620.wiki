@@ -26,7 +26,7 @@ VISTA DESARROLLO
 
 
 
-Vista Desarrollo
+![Vista Desarrollo](https://github.com/jarias915/StampImages/blob/master/02VistaDesarrollo.jpg)
 
 
 El proyecto Stamp consta de 3 proyectos: Proyecto Maven (Stamps), Proyecto API (Stamps.api) y Proyecto Logic (Stamps.logic).
@@ -47,10 +47,10 @@ Este proyecto contiene el archivo “pom.xml” que es el archivo general de la 
 
 
 
-Pom.xml
+![POM](https://github.com/jarias915/StampImages/blob/master/03POM.jpg)
 
 
-Pom.xml
+![POM](https://github.com/jarias915/StampImages/blob/master/04POM.jpg)
 
 
 
@@ -79,7 +79,7 @@ Proyecto API (Stamps.api)
 Este proyecto contiene los servicios RESTful y el FrontEnd de la aplicación (páginas web).
 
 
-
+![PaginasWeb](https://github.com/jarias915/StampImages/blob/master/05PaginasWebStampsAPI.jpg)
 Páginas Web Stamps.api
 
 
@@ -89,7 +89,7 @@ En la carpeta “Web pages” se encuentran las respectivas páginas web para el
 
 
 
-
+![PaquetesStampsAPI](https://github.com/jarias915/StampImages/blob/master/06PaquetesStampsAPI.jpg)
 Paquetes Stamps.api
 
 
@@ -101,7 +101,7 @@ co.edu.uniandes.csw.stamps.resources: Este paquete contiene clases que porporcio
 
 
 
-
+![Paquetes Pruebas Stamps API](https://github.com/jarias915/StampImages/blob/master/07PaquetesPruebasStampsAPI.jpg)
 Paquetes de Pruebas Stamps.api
 
 
@@ -157,7 +157,7 @@ Proyecto Logic (Stamps.logic)
 Este proyecto contiene los EJBs y la persistencia de la aplicación.
 
 
-
+![Paquetes Stamps Logic](https://github.com/jarias915/StampImages/blob/master/08PaquetesStampsLogic.jpg)
 Paquetes Stamps.logic
 
 
@@ -170,7 +170,7 @@ co.edu.uniandes.csw.stamps.exceptions: Este paquete contiene las excepciones par
 co.edu.uniandes.csw.stamps.persistence: Este paquete contiene las clases de persistencia de los EJBs.
 
 
-
+![Paquetes Pruebas Stamps Logic](https://github.com/jarias915/StampImages/blob/master/09PaquetesPruebasStampsLogic.jpg)
 Paquetes de Pruebas Stamps.logic
 
 
@@ -184,7 +184,7 @@ VISTA DESPLIEGUE
 
 
 
-
+![Despliegue](https://github.com/jarias915/StampImages/blob/master/10VistaDespliegue.jpg)
 Vista Despliegue.
 
 
