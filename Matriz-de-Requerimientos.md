@@ -25,7 +25,7 @@
 |R021 Guardar la información de contacto (Dirección y teléfono) de clientes y artistas|Pendiente||||
 |R022 Registrar Calificación y popularidad del artista|Pendiente||||
 |R023 Subir varias imágenes a la misma estampa|Pendiente||||
-|R024 Pagar la compra|Pendiente||||
+|R024 Agregar medios de pago|Pendiente||||
 |R025 Carrito de compras|Pendiente||||
 |R026 Visualizar camisetas para agregar al carrito|Pendiente||||
 |R027 Visualizar estampas para agregar al carrito|Pendiente||||
