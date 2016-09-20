@@ -46,9 +46,9 @@ R024 Pagar la compra
 
 R025 Carrito de compras
 
-R026 Visualizar camisetas para agregar al carrito
+R026 Compras realizadas
 
-R027 Visualizar estampas para agregar al carrito
+R027 Visualizar compras realizadas
 
 R028 Visualizar carrito de compras
 
