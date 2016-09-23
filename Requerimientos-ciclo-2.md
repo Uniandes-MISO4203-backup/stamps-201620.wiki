@@ -9,5 +9,5 @@
 |Visualizar camisetas para agregar al carrito|Finalizado|Mario Hernández|El sistema debe permitir la visualización de camisetas para agregar al carrito (Interfaz gráfica a tipo de tienda).|user1, Password1 (admin)|
 |Visualizar estampas para agregar al carrito|Finalizado|Mario Hernández|El sistema debe permitir la visualización de estampas para agregar al carrito (Interfaz gráfica a tipo de tienda).|user1, Password1 (admin)|
 |Visualizar carrito de compras|Finalizado|Mario Hernández|El sistema debe permitir la visialización del carrito de compras (Interfaz gráfica a tipo de resumen de compra).|user1, Password1 (admin)|
-|Interfaz gráfica| En proceso|David Saavedra orjuela|El sistema debe ser usable y su interfaz gráfica debe ser del agrado del cliente, de igual manera debe ser responsive y lucir bien en todos los navegadores|user1, password1 y user2,Password2|
+|Interfaz gráfica|Finalizado|David Saavedra orjuela|El sistema debe ser usable y su interfaz gráfica debe ser del agrado del cliente, de igual manera debe ser responsive y lucir bien en todos los navegadores|user1, password1 y user2,Password2|
 |Agregar galería a lista de deseos|Finalizado|David Ernesto Paniagua|El sistema debe presentar en forma de Galería, los productos ingresados a la lista de deseos|user1, Password1 y user2,Password2|
