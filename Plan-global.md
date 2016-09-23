@@ -48,6 +48,7 @@ R022 Registrar Calificación y popularidad del artista
 R023 Subir varias imágenes a la misma estampa
 
 R024 Agregar atributo ArtistComment a la estampa
+- Descripción: Implica adicionar en la clase Stamp el nuevo atributo "ArtistComment". Las actividades involucraron la modificacion de las respectivas clases para el DTO, para la entidad y para las vistas. De igual forma se agregaron las pruebas respectivas para Selenium, para la logica, para REST y para la persistencia.
 
 R025 Crear carrito de compras
 - Descripción: Implica adicionar en el modelo de clases de Client un nuevo ArrayList de Items, y adicionalmente hay que agregar al modelo de clases de Item el atributo "status" para diferenciar entre el wishList y la lista del carrito. Por último es necesario crear el servicio REST que trae la lista de items del carrito dado un cliente, lo que implica también la generación de los métodos desde las entidades. Igualmente se generaron las pruebas para probar los servicios en entidades, persistencia y REST.
