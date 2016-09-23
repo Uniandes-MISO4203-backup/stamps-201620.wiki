@@ -44,3 +44,16 @@ Se medirá el cumplimiento del objetivo a partir de la comparación en cada uno 
 
 3. Organizar el grupo de tal forma que cada uno entienda la importancia de su participación y tenga claridad sobre los mecanismos de comunicación, las entregas, la calidad de lo que reporte, las herramientas que se van a utilizar, las fechas, la planeación de su trabajo, la integración con los demás, etc.
 Se medirá el cumplimiento de este objetivo a partir de la participación que tiene cada uno en los mecanismos utilizados, es decir, cantidad de mensajes en whatup, skype, gmail.  De manera que se determine cuanto ayudo cada uno al grupo y quienes presentaron más problemas y requirieron apoyo adicional.
+
+
+# Objetivos del Ciclo 2
+
+1. Lograr un entendimiento de:
+a) Actividades del ciclo
+b) La aplicación actual con lo incluido en los requerimientos del Ciclo 1.
+c) Implementacion de pruebas automatizadas en cada una de las funcionalidades desarrolladas para este ciclo.
+
+2. Monitorear los riesgos del proyecto y haber refinado y seguido los planes de mitigación respectivos.
+
+3. Continuar trabajando en grupo de tal forma que cada uno entienda la importancia de su participación y tenga claridad sobre los mecanismos de comunicación, las entregas, la calidad de lo que reporte, las herramientas que se van a utilizar, las fechas, la planeación de su trabajo, la integración con los demás, etc.
+
