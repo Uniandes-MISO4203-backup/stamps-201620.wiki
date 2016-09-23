@@ -26,9 +26,9 @@
 |R022 Registrar Calificación y popularidad del artista|Pendiente||||
 |R023 Subir varias imágenes a la misma estampa|Pendiente||||
 |R024 Agregar medios de pago|Pendiente||||
-|R025 Carrito de compras|Pendiente||||
-|R026 Visualizar camisetas para agregar al carrito|Pendiente||||
-|R027 Visualizar estampas para agregar al carrito|Pendiente||||
-|R028 Visualizar carrito de compras|Pendiente||||
+|R025 Crear Carrito de compras|Implementado|Mario Hernández|OK|Sept 23 2016|
+|R026 Crear vista de visualización de carrito de compras|Implementado|Mario Hernández|OK|Sept 23 2016|
+|R027 Crear lista de items adquiridos|Implementado|Mario Hernández|OK|Sept 23 2016|
+|R028 Crear vista de visualización de lista de adquiridos|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R029 Interfaz gráfica|Pendiente||||
 |R030 Agregar galería a lista de deseos|Pendiente||||
