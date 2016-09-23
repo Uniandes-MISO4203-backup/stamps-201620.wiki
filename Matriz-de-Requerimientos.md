@@ -30,5 +30,5 @@
 |R026 Crear vista de visualización de carrito de compras|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R027 Crear lista de items adquiridos|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R028 Crear vista de visualización de lista de adquiridos|Implementado|Mario Hernández|OK|Sept 23 2016|
-|R029 Interfaz gráfica|Pendiente|Implementado|||
-|R030 Agregar galería a lista de deseos|Pendiente|Implementado|||
+|R029 Interfaz gráfica|Implementado||||
+|R030 Agregar galería a lista de deseos|Implementado||||
