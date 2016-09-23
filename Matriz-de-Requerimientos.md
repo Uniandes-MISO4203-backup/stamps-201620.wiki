@@ -10,10 +10,10 @@
 |R006 Edit stamp|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R007 Delete stamp|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R008 View detail stamp|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
-|R009 Create category|Implementado|  | | 
-|R010 Delete category|Implementado|  | |
-|R011 View detailcategory|Implementado|  | |
-|R012 Edit category|Implementado|  | | 
+|R009 Create category|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
+|R010 Delete category|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
+|R011 View detailcategory|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
+|R012 Edit category|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R013 Add items to wishList|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R014 Delete items to wishList|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R015 Get wishList|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
@@ -25,10 +25,10 @@
 |R021 Guardar la información de contacto (Dirección y teléfono) de clientes y artistas|Pendiente||||
 |R022 Registrar Calificación y popularidad del artista|Pendiente||||
 |R023 Subir varias imágenes a la misma estampa|Pendiente||||
-|R024 Agregar atributo "ArtistComment" a la estampa|Implementado||||
+|R024 Agregar atributo "ArtistComment" a la estampa|Implementado|Juan Carlos Arias|OK|Sept 23 2016|
 |R025 Crear Carrito de compras|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R026 Crear vista de visualización de carrito de compras|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R027 Crear lista de items adquiridos|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R028 Crear vista de visualización de lista de adquiridos|Implementado|Mario Hernández|OK|Sept 23 2016|
-|R029 Interfaz gráfica|Implementado||||
-|R030 Agregar galería a lista de deseos|Implementado||||
+|R029 Interfaz gráfica|Implementado|David Saavedra Orjuela|OK|Sept 23 2016|
+|R030 Agregar galería a lista de deseos|Implementado|David Ernesto Paniagua|OK|Sept 23 2016|
