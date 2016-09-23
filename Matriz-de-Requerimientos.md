@@ -25,10 +25,10 @@
 |R021 Guardar la información de contacto (Dirección y teléfono) de clientes y artistas|Pendiente||||
 |R022 Registrar Calificación y popularidad del artista|Pendiente||||
 |R023 Subir varias imágenes a la misma estampa|Pendiente||||
-|R024 Agregar medios de pago|Pendiente||||
+|R024 Agregar atributo "ArtistComment" a la estampa|Implementado||||
 |R025 Crear Carrito de compras|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R026 Crear vista de visualización de carrito de compras|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R027 Crear lista de items adquiridos|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R028 Crear vista de visualización de lista de adquiridos|Implementado|Mario Hernández|OK|Sept 23 2016|
-|R029 Interfaz gráfica|Pendiente||||
-|R030 Agregar galería a lista de deseos|Pendiente||||
+|R029 Interfaz gráfica|Pendiente|Implementado|||
+|R030 Agregar galería a lista de deseos|Pendiente|Implementado|||
