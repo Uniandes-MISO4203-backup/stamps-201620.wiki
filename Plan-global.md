@@ -24,19 +24,19 @@ Con base en las necesidades del proyecto se definen los siguientes requerimiento
 ## Requerimientos Ciclo 1
 
 R016 Agregar atributo “Material” a la camiseta.
-- Descripción: Implica adicionar en la clase TShirt el nuevo atributo "Material".
+- Descripción: Implica adicionar en la clase TShirt el nuevo atributo "Material". Las actividades involucraron la modificacion de las respectivas clases para el DTO, para la entidad y para las vistas.
 
 R017 Agregar atributo “Disponible para venta” a la estampa.
-- Descripción: Implica adicionar en la clase Stamp el nuevo atributo "Disponible para venta".
+- Descripción: Implica adicionar en la clase Stamp el nuevo atributo "Disponible para venta". Las actividades involucraron la modificacion de las respectivas clases para el DTO, para la entidad y para las vistas.
 
 R018 Agregar atributo “Descripción” a la estampa.
-- Descripción: Implica adicionar en la clase Stamp el nuevo atributo "Descripcion".
+- Descripción: Implica adicionar en la clase Stamp el nuevo atributo "Descripcion". Las actividades involucraron la modificacion de las respectivas clases para el DTO, para la entidad y para las vistas.
 
 R019 Agregar atributo “Calificación” a la estampa.
-- Descripción: Implica adicionar en la clase Stamp el nuevo atributo "Calificacion".
+- Descripción: Implica adicionar en la clase Stamp el nuevo atributo "Calificacion". Las actividades involucraron la modificacion de las respectivas clases para el DTO, para la entidad y para las vistas.
 
 R020 Agregar atributo “Popularidad” a la estampa.
-- Descripción: Implica adicionar en la clase Stamp el nuevo atributo "Popularidad".
+- Descripción: Implica adicionar en la clase Stamp el nuevo atributo "Popularidad". Las actividades involucraron la modificacion de las respectivas clases para el DTO, para la entidad y para las vistas.
 
 
 ## Requerimientos Ciclo 2
