@@ -22,9 +22,9 @@
 |R018 Agregar atributo “Descripción” a la estampa|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R019 Agregar atributo “Calificación” a la estampa|Implementado|Germán A. Chica Duque|OK|Sept 17 2016|
 |R020 Agregar atributo “Popularidad” a la estampa|Implementado|David Ernesto Paniagua|OK|Sept 17 2016|
-|R021 Guardar la información de contacto (Dirección y teléfono) de clientes y artistas|Pendiente||||
-|R022 Registrar Calificación y popularidad del artista|Pendiente||||
-|R023 Subir varias imágenes a la misma estampa|Pendiente||||
+|R021 Guardar la información de contacto (Dirección y teléfono) de clientes y artistas|Pendiente|Germán A. Chica Duque|||
+|R022 Registrar Calificación y popularidad del artista|Pendiente|Germán A. Chica Duque|||
+|R023 Subir varias imágenes a la misma estampa|Pendiente|Germán A. Chica Duque|||
 |R024 Agregar atributo "ArtistComment" a la estampa|Implementado|Juan Carlos Arias|OK|Sept 23 2016|
 |R025 Crear Carrito de compras|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R026 Crear vista de visualización de carrito de compras|Implementado|Mario Hernández|OK|Sept 23 2016|
