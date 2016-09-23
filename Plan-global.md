@@ -42,7 +42,7 @@ R022 Registrar Calificación y popularidad del artista
 
 R023 Subir varias imágenes a la misma estampa
 
-R024 Pagar la compra
+R024 Agregar atributo ArtistComment a la estampa
 
 R025 Crear carrito de compras
 - Descripción: Implica adicionar en el modelo de clases de Client un nuevo ArrayList de Items, y adicionalmente hay que agregar al modelo de clases de Item el atributo "status" para diferenciar entre el wishList y la lista del carrito. Por último es necesario crear el servicio REST que trae la lista de items del carrito dado un cliente, lo que implica también la generación de los métodos desde las entidades. Igualmente se generaron las pruebas para probar los servicios en entidades, persistencia y REST
