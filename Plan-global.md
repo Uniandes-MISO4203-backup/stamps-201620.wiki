@@ -44,13 +44,13 @@ R023 Subir varias imágenes a la misma estampa
 
 R024 Pagar la compra
 
-R025 Carrito de compras
+R025 Crear carrito de compras
 
-R026 Compras realizadas
+R026 Crear vista de visualización de carrito de compras
 
-R027 Visualizar compras realizadas
+R027 Crear lista de items adquiridos
 
-R028 Visualizar carrito de compras
+R028 Crear vista de visualización de lista de adquiridos
 
 R029 Interfaz gráfica
 
