@@ -43,8 +43,10 @@ R020 Agregar atributo “Popularidad” a la estampa.
 
 R021 Guardar la información de contacto (Dirección y teléfono) de clientes y artistas.
 - Descripción: Implica adicionar en la clase Artist y en la clase Client los nuevos atributos "Address" y "Telephone". Las actividades involucraron la modificacion de las respectivas clases para el DTO, para la entidad y para las vistas. De igual forma se agregaron las pruebas respectivas para Selenium, para la logica, para REST y para la persistencia.
+
 R022 Registrar Calificación y popularidad del artista
 - Descripción: Implica adicionar en la clase Artista los nuevos atributos "Qualification" y "Popularity". Las actividades involucraron la modificacion de las respectivas clases para el DTO, para la entidad y para las vistas. De igual forma se agregaron las pruebas respectivas para Selenium, para la logica, para REST y para la persistencia.
+
 R023 Subir varias imágenes a la misma estampa
 
 R024 Agregar atributo ArtistComment a la estampa
