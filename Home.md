@@ -3,12 +3,12 @@
 ## Integrantes
 
 |Nombre| Login uniandes |Rol | Area de Liderazgo|
-|------|-----------|-------|
-|Mario Hernandez      |me.hernandez10           |Desarrollador|
-|German Chica         |ga.chica10|Desarrollador|
-|Juan Carlos Arias Ramirez| j.arias915|Desarrollador|
-|David Saavedra|da.saavedra|Desarrollador|
-|David Ernesto Paniagua|de.paniagua|Lider|
+|------|-----------|-------|-------|
+|Mario Hernandez      |me.hernandez10           |Desarrollador| |
+|German Chica         |ga.chica10|Desarrollador| |
+|Juan Carlos Arias Ramirez| j.arias915|Desarrollador| |
+|David Saavedra|da.saavedra|Desarrollador| |
+|David Ernesto Paniagua|de.paniagua|Lider| |
 
 # Reglas de Funcionamiento del Grupo
 
