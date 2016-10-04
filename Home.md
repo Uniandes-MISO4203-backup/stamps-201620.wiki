@@ -2,7 +2,7 @@
 ## Grupo: TheArchitects
 ## Integrantes
 
-|Nombre| Login uniandes |Rol |
+|Nombre| Login uniandes |Rol | Area de Liderazgo|
 |------|-----------|-------|
 |Mario Hernandez      |me.hernandez10           |Desarrollador|
 |German Chica         |ga.chica10|Desarrollador|
@@ -60,6 +60,7 @@ c) Implementacion de pruebas automatizadas en cada una de las funcionalidades de
 
 # Lideres
 
-Lider de Planeacion
-Lider de Proceso y Calidad
-Lider de Desarrollo
+1. Lider de Planeacion.
+2. Lider de Proceso y Calidad.
+3. Lider de Desarrollo.
+4. Lider de Soporte.
