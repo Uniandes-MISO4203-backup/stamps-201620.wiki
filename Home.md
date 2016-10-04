@@ -57,3 +57,9 @@ c) Implementacion de pruebas automatizadas en cada una de las funcionalidades de
 
 3. Continuar trabajando en grupo de tal forma que cada uno entienda la importancia de su participación y tenga claridad sobre los mecanismos de comunicación, las entregas, la calidad de lo que reporte, las herramientas que se van a utilizar, las fechas, la planeación de su trabajo, la integración con los demás, etc.
 
+
+# Lideres
+
+Lider de Planeacion
+Lider de Proceso y Calidad
+Lider de Desarrollo
