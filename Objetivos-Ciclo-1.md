@@ -1,4 +1,4 @@
-# Objetivos del Ciclo 1
+## Objetivos del Ciclo 1
 
 1. Lograr un entendimiento de:
 a) El enunciado del proyecto
