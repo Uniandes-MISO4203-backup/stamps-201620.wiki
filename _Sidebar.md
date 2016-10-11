@@ -2,6 +2,7 @@
 ### Inicio
    * [Descripción global del proyecto](Descripción global)
    * [Modelo conceptual inicial](Modelo conceptual inicial)
+   * [Arquitectura Proyecto Stamps](Arquitectura Proyecto Stamps)
    * [Casos de Uso](Casos de Uso)
    * [Matriz req](Matriz de Requerimientos)
    * [Requerimientos Ciclo 1](Requerimientos Ciclo 1)
