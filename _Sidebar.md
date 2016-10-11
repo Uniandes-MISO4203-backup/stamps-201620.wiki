@@ -2,6 +2,7 @@
 ### Inicio
    * [Descripción global del proyecto](Descripción global)
    * [Modelo conceptual inicial](Modelo conceptual inicial)
+   * [Objetivos Ciclo 1](Objetivos Ciclo 1)
    * [Arquitectura Proyecto Stamps](Arquitectura Proyecto Stamps)
    * [Casos de Uso](Casos de Uso)
    * [Plan global](Plan global)
