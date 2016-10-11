@@ -6,6 +6,7 @@
    * [Casos de Uso](Casos de Uso)
    * [Matriz Requerimientos](Matriz de Requerimientos)
    * [Requerimientos Ciclo 1](Requerimientos Ciclo 1)
+   * [Métricas Sonar qube](Métricas Sonar qube)
    * [Instalación y puesta en marcha ](Instalación y puesta en marcha)
 
 ## Ciclo 2
