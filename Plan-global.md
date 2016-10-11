@@ -91,9 +91,9 @@ R040 El cliente debe tener la posibilidad de seleccionar la estampa según la ca
 
 R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas, compradas, deseadas, calificadas, por los clientes.
 
-R042 Agencia: Las estampas deben tener una  categoría (humor, naturaleza, música, , ...), una descripción (tamaño),  una lista de premios. Un precio.
+R042 Agencia: Las estampas deben tener una  categoría (humor, naturaleza, música, etc.), una descripción (tamaño),  una lista de premios. Un precio.
 
-R043 Agencia: Los artistas deben poder registrar su trayectoria, donde han expuesto, premios, ....para que los usuarios puedan verla.
+R043 Agencia: Los artistas deben poder registrar su trayectoria, donde han expuesto, premios, etc. Para que los usuarios puedan verla.
 
 
 ## Requerimientos Ciclo 4
