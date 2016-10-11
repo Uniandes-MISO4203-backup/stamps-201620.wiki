@@ -26,4 +26,4 @@
    * [Plan global](Plan global)
    * [Matriz Requerimientos](Matriz de Requerimientos)
    * [Requerimientos ciclo 3](Requerimientos ciclo 3)
-   * [Riesgos](Riesgos)
+   * [Reflexion, Riesgos y Estrategia Global](Reflexion, Riesgos y Estrategia Global)
