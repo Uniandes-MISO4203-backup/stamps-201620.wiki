@@ -32,7 +32,7 @@
 |R028 Crear vista de visualización de lista de adquiridos|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R029 Interfaz gráfica|Implementado|David Saavedra Orjuela|OK|Sept 23 2016|
 |R030 Agregar galería a lista de deseos|Implementado|David Ernesto Paniagua|OK|Sept 23 2016|
-|R031 Con respecto a los roles, debe haber un rol "visitante" que no necesite ingresar (login) para ver las obras de arte que vende la galería |En Proceso|David Ernesto Paniagua||Oct 10 2016|
+|R031 Agregar rol "visitante" |En Proceso|Pendiente||Oct 10 2016|
 
 
 
