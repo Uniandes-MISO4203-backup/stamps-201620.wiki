@@ -4,6 +4,7 @@
    * [Modelo conceptual inicial](Modelo conceptual inicial)
    * [Arquitectura Proyecto Stamps](Arquitectura Proyecto Stamps)
    * [Casos de Uso](Casos de Uso)
+   * [Plan global](Plan global)
    * [Matriz Requerimientos](Matriz de Requerimientos)
    * [Requerimientos Ciclo 1](Requerimientos Ciclo 1)
    * [Métricas Sonar qube](Métricas Sonar qube)
