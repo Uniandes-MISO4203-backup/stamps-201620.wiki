@@ -4,12 +4,12 @@
    * [Modelo conceptual inicial](Modelo conceptual inicial)
    * [Arquitectura Proyecto Stamps](Arquitectura Proyecto Stamps)
    * [Casos de Uso](Casos de Uso)
-   * [Matriz req](Matriz de Requerimientos)
+   * [Matriz Requerimientos](Matriz de Requerimientos)
    * [Requerimientos Ciclo 1](Requerimientos Ciclo 1)
    * [Instalación y puesta en marcha ](Instalación y puesta en marcha)
 
 ## Ciclo 2
 ### Inicio
    * [Plan global](Plan global)
-   * [Matriz req](Matriz de Requerimientos)
+   * [Matriz Requerimientos](Matriz de Requerimientos)
    * [Requerimientos ciclo 2](Requerimientos ciclo 2)
