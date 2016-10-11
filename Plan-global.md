@@ -69,29 +69,55 @@ R030 Agregar galería a lista de deseos
 
 ## Requerimientos Ciclo 3
 
-R023 Subir varias imágenes a la misma estampa
+R031 Con respecto a los roles, debe haber un rol "visitante" que no necesite ingresar (login) para ver las obras de arte que vende la galería. EL login es importante si se va a comprar o a ingresar algo en la lista de deseos. Decidir cuándo si se requiere login y cuándo no.
 
-R026 Agregar atributo “Popularidad” al Artista.
+R032 Debe haber Banner y Footer con información sobre la aplicación, la compañía (el grupo).
 
-R027 Habilitar que una estampa pueda estar conformada por varias imágenes.
+R033 Debe haber vistas que informen sobre nuevas adquisiciones, artistas reseñados, las estampas resaltadas del mes (sobre todo para el usuario visitante).
 
-R028 Agregar búsqueda en el catálogo de estampas por artista.
+R034 La información debe estar organizada adecuadamente pensando en el usuario que va a comprar una camiseta estampada. Completar la info que despliegan con reseñas de la estampa, con califiaciones de los usuarios y con una categoría (humor, naturaleza, música, ...) Estas categorías deben estar predefinidas. En la vista de detalle debe haber información complementaria. 
 
-R029 Agregar búsqueda en el catálogo de estampas por popularidad del artista.
+R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen).
 
-R030 Agregar búsqueda en el catálogo de estampas por popularidad de la estampa.
+R036 Debe tener la información de calificación y de comentarios de otros usuarios.
+
+R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas (debe estar logeado como cliente).
+
+R038 Cuando el usuario ve su perfil, debe ver su información básica (incluyendo sus medios de pago registrados), sus direcciones de envio de comprobantes y otros, y también sus compras por este sitio y su lista de deseos.
+
+R039 Crear datos iniciales de prueba (mockaro) para que cuando se ejecute la aplicación haya elementos de todos los conceptos.
+
+R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa o según el artista o ambas. Debe haber la opción de comprar una camiseta seleccionando el color el tamaño y con la estampa que escoge desde la galería.
+
+R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas, compradas, deseadas, calificadas, por los clientes.
+
+R042 Agencia: Las estampas deben tener una  categoría (humor, naturaleza, música, , ...), una descripción (tamaño),  una lista de premios. Un precio.
+
+R043 Agencia: Los artistas deben poder registrar su trayectoria, donde han expuesto, premios, ....para que los usuarios puedan verla.
 
 
 ## Requerimientos Ciclo 4
 
-R031 Agregar búsqueda en el catálogo de estampas por calificación del artista.
+R000 Subir varias imágenes a la misma estampa
 
-R032 Agregar búsqueda en el catálogo de estampas por calificación de la estampa.
+R000 Agregar atributo “Popularidad” al Artista.
 
-R033 Incluir el registro de usuarios nuevos.
+R000 Habilitar que una estampa pueda estar conformada por varias imágenes.
 
-R034 Incluir el registro de artistas nuevos.
+R000 Agregar búsqueda en el catálogo de estampas por artista.
 
-R035 Incluir el login y logout de todos los usuarios.
+R000 Agregar búsqueda en el catálogo de estampas por popularidad del artista.
 
-R036 Permitir que todos los usuarios puedan cambiar sus contraseñas.
+R000 Agregar búsqueda en el catálogo de estampas por popularidad de la estampa.
+
+R000 Agregar búsqueda en el catálogo de estampas por calificación del artista.
+
+R000 Agregar búsqueda en el catálogo de estampas por calificación de la estampa.
+
+R000 Incluir el registro de usuarios nuevos.
+
+R000 Incluir el registro de artistas nuevos.
+
+R000 Incluir el login y logout de todos los usuarios.
+
+R000 Permitir que todos los usuarios puedan cambiar sus contraseñas.
