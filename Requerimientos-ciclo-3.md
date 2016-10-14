@@ -22,7 +22,7 @@ P3 alto: 2
 
 aca van 10
 
-Para el ciclo 4 quedan 3.
+Para el ciclo 4 quedan 3. 38, 41 y 43.
 
 31 P1, 32 P1 y 37 P2 Juan Carlos.
 
@@ -32,4 +32,4 @@ Para el ciclo 4 quedan 3.
 
 33 P3 persona 1
 
-36 P2, 39 P1 persona 2
+39 P1, 40 P2 y 42 P2 persona 2
