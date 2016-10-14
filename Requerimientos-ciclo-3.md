@@ -18,4 +18,9 @@
 
 P1 bajo: 4
 P2 medio: 4
+P3 alto: 2
+
+aca van 10
+
+Para el ciclo 4 quedan 3.
 
