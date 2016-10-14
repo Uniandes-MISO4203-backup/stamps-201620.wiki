@@ -13,5 +13,5 @@
 |R039 Crear datos iniciales de prueba (mockaro) (C3) P1 bajo|En Proceso|Pendiente||user1, Password1|
 |R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa (C3) P2 medio|En Proceso|Pendiente||user1, Password1|
 |R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas (C4)|En Proceso|Pendiente||user1, Password1|
-|R042 Agencia: Las estampas deben tener una  categoría (C3) P3 alto|En Proceso|Pendiente||user1, Password1|
+|R042 Agencia: Las estampas deben tener una  categoría (C3) P2 medio|En Proceso|Pendiente||user1, Password1|
 |R043 Agencia: Los artistas deben poder registrar su trayectoria (C4)|En Proceso|Pendiente||user1, Password1|
