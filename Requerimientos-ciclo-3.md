@@ -32,4 +32,4 @@ Para el ciclo 4 quedan 3.
 
 33 P3 persona 1
 
-36 P2 persona 2
+36 P2, 39 P1 persona 2
