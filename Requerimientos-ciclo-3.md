@@ -17,3 +17,5 @@
 |R043 Agencia: Los artistas deben poder registrar su trayectoria (C4)|En Proceso|Pendiente||user1, Password1|
 
 P1 bajo: 4
+P2 medio: 4
+
