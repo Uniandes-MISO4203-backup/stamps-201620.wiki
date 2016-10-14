@@ -26,7 +26,7 @@ Para el ciclo 4 quedan 3.
 
 31 P1, 32 P1 y 37 P2 Juan Carlos.
 
-35 y 36 German.
+35 P1 y 36 P2 German.
 
-34 Mario
+34 P3 Mario
 
