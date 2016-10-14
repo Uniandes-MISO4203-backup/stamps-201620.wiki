@@ -26,5 +26,7 @@ Para el ciclo 4 quedan 3.
 
 31, 32 y 37 Juan Carlos.
 
+35 y 36 German.
+
 
 
