@@ -30,3 +30,5 @@ Para el ciclo 4 quedan 3.
 
 34 P3 Mario
 
+33 P3 persona 1
+
