@@ -16,20 +16,23 @@
 |R042 Agencia: Las estampas deben tener una  categoría (C3) P2 medio|En Proceso|Pendiente||user1, Password1|
 |R043 Agencia: Los artistas deben poder registrar su trayectoria (C4)|En Proceso|Pendiente||user1, Password1|
 
-P1 bajo: 4
-P2 medio: 4
-P3 alto: 2
 
-aca van 10
+P1 Bajo: 4 en total. Prioridad 1 Bajo.
 
-Para el ciclo 4 quedan 3. 38, 41 y 43.
+P2 Medio: 4 en total. Prioridad 2 Medio.
 
-31 P1, 32 P1 y 37 P2 Juan Carlos.
+P3 Alto: 2 en total. Prioridad 3 Alto.
 
-35 P1 y 36 P2 German.
+Para el ciclo 3 : 10 requerimientos.
 
-34 P3 Mario
+Para el ciclo 4 : Quedan 3 requerimientos, 38, 41 y 43.
 
-33 P3 persona 1
+31 P1, 32 P1 y 37 P2: Juan Carlos.
 
-39 P1, 40 P2 y 42 P2 persona 2
+35 P1 y 36 P2: German.
+
+34 P3: Mario
+
+33 P3: David Saavedra o David Paniagua.
+
+39 P1, 40 P2 y 42 P2: David Saavedra o David Paniagua.
