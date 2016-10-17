@@ -33,6 +33,6 @@ Para el ciclo 4 : Quedan 3 requerimientos, 38, 41 y 43.
 
 34 P3: Mario
 
-33 P3: David Saavedra o David Paniagua.
+33 P3: David Saavedra.
 
-39 P1, 40 P2 y 42 P2: David Saavedra o David Paniagua.
+39 P1, 40 P2 y 42 P2: David Paniagua.
