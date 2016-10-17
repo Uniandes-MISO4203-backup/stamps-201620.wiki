@@ -12,7 +12,15 @@ Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
 
 ## 4. Métricas de proceso
 
-[Metrica 1](https://github.com/jarias915/StampImages/blob/master/Grupo%203%20-%20DAVID%20SAAVEDRA%20-%2030%20September%202016.pdf)
+[Reporte de Proceso 1](https://github.com/jarias915/StampImages/blob/master/Grupo%203%20-%20DAVID%20SAAVEDRA%20-%2030%20September%202016.pdf)
+
+[Reporte de Proceso 2](https://github.com/jarias915/StampImages/blob/master/Grupo%203%20-%20David%20Ernesto%20Paniagua%20Garcia%20-%2030%20September%202016%20(1).pdf)
+
+[Reporte de Proceso 3](https://github.com/jarias915/StampImages/blob/master/Grupo%203%20-%20Mario%20Eduardo%20Hernandez%20Perez%20-%2030%20September%202016%20(4).pdf)
+
+[Reporte de Proceso 4](https://github.com/jarias915/StampImages/blob/master/Grupo%203%20-%20Task%20Report%20-%2026%20September%202016.pdf)
+
+[Reporte de Proceso 5](https://github.com/jarias915/StampImages/blob/master/Grupo%203%20-German%20Andres%20Chica%20Duque-%2030%20September%202016%20(2).pdf)
 
 ## 5. Reflexión estrella de mar individual y grupal
 
