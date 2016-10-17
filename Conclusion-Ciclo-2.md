@@ -12,7 +12,7 @@ Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
 
 ## 4. Métricas de proceso
 
-
+[Metrica 1](https://github.com/jarias915/StampImages/blob/master/Grupo%203%20-%20DAVID%20SAAVEDRA%20-%2030%20September%202016.pdf)
 
 ## 5. Reflexión estrella de mar individual y grupal
 
