@@ -24,10 +24,15 @@ Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
 
 ## 5. Reflexión estrella de mar individual y grupal
 
+### Juan Carlos Arias
 **Mas de:** Reuniones para seguimiento y coordinación de actividades.
-**Menos de:** Baja calidad de código lo cual genera mala calificación y problemas con Sonar
-**Dejar de hacer:** No revisar con anticipación las entregas correspondientes en cada ciclo, para no tener que hacer las cosas en el último minuto
+
+**Menos de:** Baja calidad de código lo cual genera mala calificación y problemas con Sonar.
+
+**Dejar de hacer:** No revisar con anticipación las entregas correspondientes en cada ciclo, para no tener que hacer las cosas en el último minuto.
+
 **Seguir Haciendo:** Auto-Gestión, Cada uno organiza su trabajo y se responsabiliza por la calidad y entrega según lo acordado por el grupo.
+
 **Empezar a hacer:** Revisar y comenzar a implementar las pruebas automatizadas de Selenimun.
 
 
