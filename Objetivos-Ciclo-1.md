@@ -11,3 +11,6 @@ Se medirá el cumplimiento del objetivo a partir de la comparación en cada uno 
 
 3. Organizar el grupo de tal forma que cada uno entienda la importancia de su participación y tenga claridad sobre los mecanismos de comunicación, las entregas, la calidad de lo que reporte, las herramientas que se van a utilizar, las fechas, la planeación de su trabajo, la integración con los demás, etc.
 Se medirá el cumplimiento de este objetivo a partir de la participación que tiene cada uno en los mecanismos utilizados, es decir, cantidad de mensajes en whatup, skype, gmail.  De manera que se determine cuanto ayudo cada uno al grupo y quienes presentaron más problemas y requirieron apoyo adicional.
+
+## Metricas
+
