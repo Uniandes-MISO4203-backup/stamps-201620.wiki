@@ -8,7 +8,7 @@ Cada uno realizo esta actividad individualmente.
 
 ## 3. Métricas de producto
 
-
+Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
 
 ## 4. Métricas de proceso
 
