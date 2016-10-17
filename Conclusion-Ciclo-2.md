@@ -4,7 +4,7 @@ Cada uno realizo la encuesta de los demas integrantes del grupo en el link envia
 
 ## 2. Análisis resultados de la encuestas (individual)
 
-
+Cada uno realizo esta actividad individualmente.
 
 ## 3. Métricas de producto
 
