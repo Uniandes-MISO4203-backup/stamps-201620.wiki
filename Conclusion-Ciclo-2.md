@@ -2,13 +2,16 @@
 
 Cada uno realizo la encuesta de los demas integrantes del grupo en el link enviado por el monitor de la clase.
 
+
 ## 2. Análisis resultados de la encuestas (individual)
 
 Cada uno realizo esta actividad individualmente.
 
+
 ## 3. Métricas de producto
 
 Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
+
 
 ## 4. Métricas de proceso
 
@@ -22,7 +25,9 @@ Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
 
 [Reporte de Proceso 5](https://github.com/jarias915/StampImages/blob/master/Grupo%203%20-German%20Andres%20Chica%20Duque-%2030%20September%202016%20(2).pdf)
 
+
 ## 5. Reflexión estrella de mar individual y grupal
+
 
 ### Juan Carlos Arias
 **Mas de:** Comunicacion y coordinacion con el equipo.
@@ -35,7 +40,10 @@ Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
 
 **Empezar a hacer:** Planeacion semanal y seguimiento.
 
+
 ### Reflexion Estrella de Mar Grupal
+
+
 
 ## 6. Plan de mejora
 
