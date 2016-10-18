@@ -28,6 +28,39 @@ Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
 
 ## 5. Reflexión estrella de mar individual y grupal
 
+### German Chica
+**Mas de:** .
+
+**Menos de:** .
+
+**Dejar de hacer:** .
+
+**Seguir Haciendo:** .
+
+**Empezar a hacer:** .
+
+### Mario Hernandez
+**Mas de:** .
+
+**Menos de:** .
+
+**Dejar de hacer:** .
+
+**Seguir Haciendo:** .
+
+**Empezar a hacer:** .
+
+### David Saavedra
+**Mas de:** .
+
+**Menos de:** .
+
+**Dejar de hacer:** .
+
+**Seguir Haciendo:** .
+
+**Empezar a hacer:** .
+
 ### David Paniagua
 **Mas de:** .
 
@@ -53,8 +86,12 @@ Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
 
 ### Reflexion Estrella de Mar Grupal
 
-
+Insertar aca imagen de la estrella grupal.
 
 ## 6. Plan de mejora
 
-
+1. sfsdfsd
+2. dsfsdfsdfs
+3. gfghfghf
+4. dfgdfgf
+5. fghgfhfgh
