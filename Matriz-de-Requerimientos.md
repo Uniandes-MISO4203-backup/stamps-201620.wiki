@@ -25,7 +25,7 @@
 |R021 Guardar la información de contacto (Dirección y teléfono) de clientes y artistas|Implementado|Germán A. Chica Duque|OK|Sept 23 2016|
 |R022 Registrar Calificación y popularidad del artista|Implementado|Germán A. Chica Duque|OK|Sept 23 2016|
 |R023 Subir varias imágenes a la misma estampa|Pendiente|Germán A. Chica Duque|||
-|R024 Agregar atributo "ArtistComment" a la estampa|Implementado|Juan Carlos Arias|OK|Sept 23 2016|
+|R024 Agregar atributo "ArtistComment" a la estampa [Caso de Uso](R024 Caso de Uso)|Implementado|Juan Carlos Arias|OK|Sept 23 2016|
 |R025 Crear Carrito de compras|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R026 Crear vista de visualización de carrito de compras|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R027 Crear lista de items adquiridos|Implementado|Mario Hernández|OK|Sept 23 2016|
