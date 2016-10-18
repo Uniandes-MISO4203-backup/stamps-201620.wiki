@@ -33,7 +33,7 @@ Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
 
 **Seguir Haciendo:** Organizar el trabajo, revisar las tareas, actualizar teamwork.
 
-**Empezar a hacer:** Revisar y comenzar a implementar las pruebas automatizadas de Selenimun.
+**Empezar a hacer:** Planeacion semanal y seguimiento.
 
 ### Reflexion Estrella de Mar Grupal
 
