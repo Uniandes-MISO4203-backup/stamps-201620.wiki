@@ -28,6 +28,16 @@ Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
 
 ## 5. Reflexión estrella de mar individual y grupal
 
+### David Paniagua
+**Mas de:** .
+
+**Menos de:** .
+
+**Dejar de hacer:** .
+
+**Seguir Haciendo:** .
+
+**Empezar a hacer:** .
 
 ### Juan Carlos Arias
 **Mas de:** Comunicacion y coordinacion con el equipo.
