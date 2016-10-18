@@ -94,4 +94,4 @@ Insertar aca imagen de la estrella grupal.
 2. Mario: .
 3. David S: .
 4. David P: .
-5. Juan Carlos.
+5. Revision y Asignacion semanal de las tareas.
