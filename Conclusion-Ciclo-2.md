@@ -90,8 +90,8 @@ Insertar aca imagen de la estrella grupal.
 
 ## 6. Plan de mejora
 
-1. sfsdfsd
-2. dsfsdfsdfs
-3. gfghfghf
-4. dfgdfgf
-5. fghgfhfgh
+1. German: .
+2. Mario: .
+3. David S: .
+4. David P: .
+5. Juan Carlos.
