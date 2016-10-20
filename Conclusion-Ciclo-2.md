@@ -92,6 +92,6 @@ Insertar aca imagen de la estrella grupal.
 
 1. German: .
 2. Mario: .
-3. David S: .
+3. Colaboración del grupo en el área técnica, revisar teamwork constantemente
 4. David P: .
 5. Revision y Asignacion semanal de las tareas.
