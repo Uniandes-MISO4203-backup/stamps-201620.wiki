@@ -2,17 +2,17 @@
 
 |Req |Estado |Desarrollado por |Descripción |Tipo de Usuario que ejecuta |
 |---------|--------|------------|------|------|
-|R031 Agregar rol "visitante" (C3) P1 bajo |En Proceso|Juan Carlos Arias||user1, Password1|
-|R032 Banner y Footer (C3) P1 bajo|En Proceso|Juan Carlos Arias||user1, Password1|
-|R033 Vistas de adquisiciones, artistas reseñados, estampas resaltadas (C3) P3 alto|En Proceso|David Saavedra||user1, Password1|
-|R034 Información organizada adecuadamente pensando en el usuario que va a comprar una camiseta estampada (C3) P3 alto|En Proceso|Mario Hernandez||user1, Password1|
-|R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen) (C3) P1 bajo|En Proceso|German Chica||user1, Password1|
-|R036 Debe tener la información de calificación y de comentarios de otros usuarios (C3) P2 medio|En Proceso|German Chica||user1, Password1|
-|R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas (C3) P2 medio|En Proceso|Juan Carlos Arias||user1, Password1|
+|R031 Agregar rol "visitante"|En Proceso|Juan Carlos Arias||user1, Password1|
+|R032 Banner y Footer|En Proceso|Juan Carlos Arias||user1, Password1|
+|R033 Vistas de adquisiciones, artistas reseñados, estampas resaltadas|En Proceso|David Saavedra||user1, Password1|
+|R034 Información organizada adecuadamente pensando en el usuario que va a comprar una camiseta estampada|En Proceso|Mario Hernandez||user1, Password1|
+|R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen)|En Proceso|German Chica||user1, Password1|
+|R036 Debe tener la información de calificación y de comentarios de otros usuarios|En Proceso|German Chica||user1, Password1|
+|R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas|En Proceso|Juan Carlos Arias||user1, Password1|
 |R038 Cuando el usuario ve su perfil, debe ver su información básica (C4)|En Proceso|Pendiente||user1, Password1|
-|R039 Crear datos iniciales de prueba (mockaro) (C3) P1 bajo|En Proceso|David Paniagua||user1, Password1|
-|R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa (C3) P2 medio|En Proceso|David Paniagua||user1, Password1|
+|R039 Crear datos iniciales de prueba (mockaro)|En Proceso|David Paniagua||user1, Password1|
+|R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa|En Proceso|David Paniagua||user1, Password1|
 |R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas (C4)|En Proceso|Pendiente||user1, Password1|
-|R042 Agencia: Las estampas deben tener una  categoría (C3) P2 medio|En Proceso|David Paniagua||user1, Password1|
+|R042 Agencia: Las estampas deben tener una  categoría|En Proceso|David Paniagua||user1, Password1|
 |R043 Agencia: Los artistas deben poder registrar su trayectoria (C4)|En Proceso|Pendiente||user1, Password1|
 
