@@ -51,15 +51,15 @@ Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
 **Empezar a hacer:** .
 
 ### David Saavedra
-**Mas de:** .
+**Mas de:**  Comunicación con el equipo, Planeación, responsabilidad de equipo .
 
-**Menos de:** .
+**Menos de:** Preocuparse por el requerimiento asignado y no en el producto.
 
-**Dejar de hacer:** .
+**Dejar de hacer:** Las cosas a ultima hora, suposiciones, Depender de los demás.
 
-**Seguir Haciendo:** .
+**Seguir Haciendo:**Manteniendo la calma en momentos de alta presión .
 
-**Empezar a hacer:** .
+**Empezar a hacer:**  Ser proactivos, estudio de las tecnologías.
 
 ### David Paniagua
 **Mas de:** .
