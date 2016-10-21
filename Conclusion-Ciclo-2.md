@@ -40,15 +40,15 @@ Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
 **Empezar a hacer:** .
 
 ### Mario Hernandez
-**Mas de:** .
+**Mas de:** Cumplir correctamente con las tareas asignadas
 
-**Menos de:** .
+**Menos de:** Reservar poco tiempo para la realización de las actividades asignadas
 
-**Dejar de hacer:** .
+**Dejar de hacer:** Trabajar en las tareas asignadas faltando poco tiempo para la entrega
 
-**Seguir Haciendo:** .
+**Seguir Haciendo:** Revisar la correcta estabilidad del código antes y después de agregar nuevos requerimientos
 
-**Empezar a hacer:** .
+**Empezar a hacer:** Colaborar conjuntamente con el equipo en el área técnica y de documentación
 
 ### David Saavedra
 **Mas de:**  Comunicación con el equipo, Planeación, responsabilidad de equipo .
@@ -91,7 +91,7 @@ Insertar aca imagen de la estrella grupal.
 ## 6. Plan de mejora
 
 1. German: .
-2. Mario: .
+2. Revisión constante de tareas sin completar, y apoyo a miembros del equipo en la integración de sus requerimientos asignados
 3. Colaboración del grupo en el área técnica, revisar teamwork constantemente
 4. David P: .
 5. Revision y Asignacion semanal de las tareas.
