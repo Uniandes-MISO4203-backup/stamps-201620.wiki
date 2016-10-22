@@ -1,0 +1,1 @@
+R032 Caso de Uso
