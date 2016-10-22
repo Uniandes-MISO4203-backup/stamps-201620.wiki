@@ -40,8 +40,8 @@
 |R036 Debe tener la información de calificación y de comentarios de otros usuarios [Caso de Uso](R036 Caso de Uso)|En Proceso|German Chica||Oct 10 2016|
 |R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas [Caso de Uso](R037 Caso de Uso)|En Proceso|Juan Carlos Arias||Oct 10 2016|
 |R038 Cuando el usuario ve su perfil, debe ver su información básica [Caso de Uso](R038 Caso de Uso)|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
-|R039 Crear datos iniciales de prueba (mockaro) [Caso de Uso](R039 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
-|R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa [Caso de Uso](R040 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R039 Crear datos iniciales de prueba (mockaro) [Caso de Uso](R039 Caso de Uso)|En Proceso|David Paniagua||Oct 10 2016|
+|R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa [Caso de Uso](R040 Caso de Uso)|En Proceso|David Paniagua||Oct 10 2016|
 |R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas [Caso de Uso](R041 Caso de Uso)|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
 |R042 Agencia: Las estampas deben tener una  categoría [Caso de Uso](R042 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
 |R043 Agencia: Los artistas deben poder registrar su trayectoria [Caso de Uso](R043 Caso de Uso)|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
