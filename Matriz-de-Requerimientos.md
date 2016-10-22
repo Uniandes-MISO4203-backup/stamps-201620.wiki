@@ -30,7 +30,7 @@
 |R026 Crear vista de visualización de carrito de compras [Caso de Uso](R026 Caso de Uso)|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R027 Crear lista de items adquiridos [Caso de Uso](R027 Caso de Uso)|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R028 Crear vista de visualización de lista de adquiridos [Caso de Uso](R028 Caso de Uso)|Implementado|Mario Hernández|OK|Sept 23 2016|
-|R029 Interfaz gráfica|Implementado [Caso de Uso](R029 Caso de Uso)|David Saavedra Orjuela|OK|Sept 23 2016|
+|R029 Interfaz gráfica [Caso de Uso](R029 Caso de Uso)|Implementado|David Saavedra Orjuela|OK|Sept 23 2016|
 |R030 Agregar galería a lista de deseos [Caso de Uso](R030 Caso de Uso)|Implementado|David Ernesto Paniagua|OK|Sept 23 2016|
 |R031 Agregar rol "visitante" |En Proceso|Pendiente||Oct 10 2016|
 |R032 Banner y Footer |En Proceso|Pendiente||Oct 10 2016|
