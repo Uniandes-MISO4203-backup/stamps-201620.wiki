@@ -35,7 +35,7 @@
 |R031 Agregar rol "visitante" [Caso de Uso](R031 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
 |R032 Banner y Footer [Caso de Uso](R032 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
 |R033 Vistas de adquisiciones, artistas reseñados, estampas resaltadas [Caso de Uso](R033 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
-|R034 Información organizada adecuadamente pensando en el usuario que va a comprar una camiseta estampada [Caso de Uso](R0304 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R034 Información organizada adecuadamente pensando en el usuario que va a comprar una camiseta estampada [Caso de Uso](R034 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
 |R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen) [Caso de Uso](R035 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
 |R036 Debe tener la información de calificación y de comentarios de otros usuarios [Caso de Uso](R036 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
 |R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas [Caso de Uso](R037 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
