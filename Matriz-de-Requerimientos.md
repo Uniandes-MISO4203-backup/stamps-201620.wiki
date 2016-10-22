@@ -32,19 +32,19 @@
 |R028 Crear vista de visualización de lista de adquiridos [Caso de Uso](R028 Caso de Uso)|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R029 Interfaz gráfica [Caso de Uso](R029 Caso de Uso)|Implementado|David Saavedra Orjuela|OK|Sept 23 2016|
 |R030 Agregar galería a lista de deseos [Caso de Uso](R030 Caso de Uso)|Implementado|David Ernesto Paniagua|OK|Sept 23 2016|
-|R031 Agregar rol "visitante" |En Proceso|Pendiente||Oct 10 2016|
-|R032 Banner y Footer |En Proceso|Pendiente||Oct 10 2016|
-|R033 Vistas de adquisiciones, artistas reseñados, estampas resaltadas |En Proceso|Pendiente||Oct 10 2016|
-|R034 Información organizada adecuadamente pensando en el usuario que va a comprar una camiseta estampada |En Proceso|Pendiente||Oct 10 2016|
-|R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen) |En Proceso|Pendiente||Oct 10 2016|
-|R036 Debe tener la información de calificación y de comentarios de otros usuarios |En Proceso|Pendiente||Oct 10 2016|
-|R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas |En Proceso|Pendiente||Oct 10 2016|
-|R038 Cuando el usuario ve su perfil, debe ver su información básica |Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
-|R039 Crear datos iniciales de prueba (mockaro) |En Proceso|Pendiente||Oct 10 2016|
-|R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa |En Proceso|Pendiente||Oct 10 2016|
-|R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas |Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
-|R042 Agencia: Las estampas deben tener una  categoría |En Proceso|Pendiente||Oct 10 2016|
-|R043 Agencia: Los artistas deben poder registrar su trayectoria |Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
+|R031 Agregar rol "visitante" [Caso de Uso](R031 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R032 Banner y Footer [Caso de Uso](R032 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R033 Vistas de adquisiciones, artistas reseñados, estampas resaltadas [Caso de Uso](R033 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R034 Información organizada adecuadamente pensando en el usuario que va a comprar una camiseta estampada [Caso de Uso](R0304 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen) [Caso de Uso](R035 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R036 Debe tener la información de calificación y de comentarios de otros usuarios [Caso de Uso](R036 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas [Caso de Uso](R037 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R038 Cuando el usuario ve su perfil, debe ver su información básica [Caso de Uso](R038 Caso de Uso)|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
+|R039 Crear datos iniciales de prueba (mockaro) [Caso de Uso](R039 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa [Caso de Uso](R040 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas [Caso de Uso](R041 Caso de Uso)|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
+|R042 Agencia: Las estampas deben tener una  categoría [Caso de Uso](R042 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R043 Agencia: Los artistas deben poder registrar su trayectoria [Caso de Uso](R043 Caso de Uso)|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
 
 
 
