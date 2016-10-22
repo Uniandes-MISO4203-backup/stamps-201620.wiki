@@ -32,13 +32,13 @@
 |R028 Crear vista de visualización de lista de adquiridos [Caso de Uso](R028 Caso de Uso)|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R029 Interfaz gráfica [Caso de Uso](R029 Caso de Uso)|Implementado|David Saavedra Orjuela|OK|Sept 23 2016|
 |R030 Agregar galería a lista de deseos [Caso de Uso](R030 Caso de Uso)|Implementado|David Ernesto Paniagua|OK|Sept 23 2016|
-|R031 Agregar rol "visitante" [Caso de Uso](R031 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
-|R032 Banner y Footer [Caso de Uso](R032 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R031 Agregar rol "visitante" [Caso de Uso](R031 Caso de Uso)|En Proceso|Juan Carlos Arias||Oct 10 2016|
+|R032 Banner y Footer [Caso de Uso](R032 Caso de Uso)|En Proceso|Juan Carlos Arias||Oct 10 2016|
 |R033 Vistas de adquisiciones, artistas reseñados, estampas resaltadas [Caso de Uso](R033 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
 |R034 Información organizada adecuadamente pensando en el usuario que va a comprar una camiseta estampada [Caso de Uso](R034 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
 |R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen) [Caso de Uso](R035 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
 |R036 Debe tener la información de calificación y de comentarios de otros usuarios [Caso de Uso](R036 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
-|R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas [Caso de Uso](R037 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
+|R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas [Caso de Uso](R037 Caso de Uso)|En Proceso|Juan Carlos Arias||Oct 10 2016|
 |R038 Cuando el usuario ve su perfil, debe ver su información básica [Caso de Uso](R038 Caso de Uso)|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
 |R039 Crear datos iniciales de prueba (mockaro) [Caso de Uso](R039 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
 |R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa [Caso de Uso](R040 Caso de Uso)|En Proceso|Pendiente||Oct 10 2016|
