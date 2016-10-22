@@ -17,21 +17,21 @@
 |R013 Add items to wishList|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R014 Delete items to wishList|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
 |R015 Get wishList|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
-|R016 Agregar atributo “Material” a la camiseta|Implementado|Mario Hernandez|OK|Sept 17 2016|
-|R017 Agregar atributo “Disponible para venta” a la estampa|Implementado|David Saavedra Orjuela|OK|Sept 17 2016|
+|R016 Agregar atributo “Material” a la camiseta [Caso de Uso](R016 Caso de Uso)|Implementado|Mario Hernandez|OK|Sept 17 2016|
+|R017 Agregar atributo “Disponible para venta” a la estampa [Caso de Uso](R017 Caso de Uso)|Implementado|David Saavedra Orjuela|OK|Sept 17 2016|
 |R018 Agregar atributo “Descripción” a la estampa [Caso de Uso](R018 Caso de Uso)|Implementado|Juan Carlos Arias|OK|Sept 17 2016|
-|R019 Agregar atributo “Calificación” a la estampa|Implementado|Germán A. Chica Duque|OK|Sept 17 2016|
-|R020 Agregar atributo “Popularidad” a la estampa|Implementado|David Ernesto Paniagua|OK|Sept 17 2016|
-|R021 Guardar la información de contacto (Dirección y teléfono) de clientes y artistas|Implementado|Germán A. Chica Duque|OK|Sept 23 2016|
-|R022 Registrar Calificación y popularidad del artista|Implementado|Germán A. Chica Duque|OK|Sept 23 2016|
-|R023 Subir varias imágenes a la misma estampa|Pendiente|Germán A. Chica Duque|||
+|R019 Agregar atributo “Calificación” a la estampa [Caso de Uso](R019 Caso de Uso)|Implementado|Germán A. Chica Duque|OK|Sept 17 2016|
+|R020 Agregar atributo “Popularidad” a la estampa [Caso de Uso](R020 Caso de Uso)|Implementado|David Ernesto Paniagua|OK|Sept 17 2016|
+|R021 Guardar la información de contacto (Dirección y teléfono) de clientes y artistas [Caso de Uso](R021 Caso de Uso)|Implementado|Germán A. Chica Duque|OK|Sept 23 2016|
+|R022 Registrar Calificación y popularidad del artista[Caso de Uso](R022 Caso de Uso)|Implementado|Germán A. Chica Duque|OK|Sept 23 2016|
+|R023 Subir varias imágenes a la misma estampa [Caso de Uso](R023 Caso de Uso)|Pendiente|Germán A. Chica Duque|||
 |R024 Agregar atributo "ArtistComment" a la estampa [Caso de Uso](R024 Caso de Uso)|Implementado|Juan Carlos Arias|OK|Sept 23 2016|
-|R025 Crear Carrito de compras|Implementado|Mario Hernández|OK|Sept 23 2016|
-|R026 Crear vista de visualización de carrito de compras|Implementado|Mario Hernández|OK|Sept 23 2016|
-|R027 Crear lista de items adquiridos|Implementado|Mario Hernández|OK|Sept 23 2016|
-|R028 Crear vista de visualización de lista de adquiridos|Implementado|Mario Hernández|OK|Sept 23 2016|
-|R029 Interfaz gráfica|Implementado|David Saavedra Orjuela|OK|Sept 23 2016|
-|R030 Agregar galería a lista de deseos|Implementado|David Ernesto Paniagua|OK|Sept 23 2016|
+|R025 Crear Carrito de compras [Caso de Uso](R025 Caso de Uso)|Implementado|Mario Hernández|OK|Sept 23 2016|
+|R026 Crear vista de visualización de carrito de compras [Caso de Uso](R026 Caso de Uso)|Implementado|Mario Hernández|OK|Sept 23 2016|
+|R027 Crear lista de items adquiridos [Caso de Uso](R027 Caso de Uso)|Implementado|Mario Hernández|OK|Sept 23 2016|
+|R028 Crear vista de visualización de lista de adquiridos [Caso de Uso](R028 Caso de Uso)|Implementado|Mario Hernández|OK|Sept 23 2016|
+|R029 Interfaz gráfica|Implementado [Caso de Uso](R029 Caso de Uso)|David Saavedra Orjuela|OK|Sept 23 2016|
+|R030 Agregar galería a lista de deseos [Caso de Uso](R030 Caso de Uso)|Implementado|David Ernesto Paniagua|OK|Sept 23 2016|
 |R031 Agregar rol "visitante" |En Proceso|Pendiente||Oct 10 2016|
 |R032 Banner y Footer |En Proceso|Pendiente||Oct 10 2016|
 |R033 Vistas de adquisiciones, artistas reseñados, estampas resaltadas |En Proceso|Pendiente||Oct 10 2016|
