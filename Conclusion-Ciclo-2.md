@@ -11,7 +11,17 @@ Cada uno realizo esta actividad individualmente.
 ## 3. Métricas de producto
 
 [[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar1.PNG|alt=octocat]]
+* Las vulnerabilidades no han aumentado con los cambios en el codigo
 
+[[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar2.PNG|alt=octocat]]
+* La deuda tecnica ha aumentado en 3 horas, a pesar de no ser mucho es necesario revisar el codigo en busca de malas practicas
+
+[[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar3.PNG|alt=octocat]]
+* Aumenta en poca medida el porcentaje de bloques duplicados, sin embargo es necesario realizar una revison para empaquetar codigo en funciones
+
+[[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar4.PNG|alt=octocat]]
+* El proyecto va aumentando en volumen de manera acelerada con cada ciclo que pasa
+ 
 
 
 ## 4. Métricas de proceso
