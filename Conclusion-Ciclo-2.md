@@ -10,7 +10,7 @@ Cada uno realizo esta actividad individualmente.
 
 ## 3. Métricas de producto
 
-[[https://github.com/Uniandes-MISO4203/stamps-201620/tree/master/imgs/sonar1.png|alt=octocat]]
+[[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar1.PNG|alt=octocat]]
 
 
 
