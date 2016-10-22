@@ -10,7 +10,8 @@ Cada uno realizo esta actividad individualmente.
 
 ## 3. Métricas de producto
 
-Mario revisar SonarQube y aca colocar algunas graficas y comentarios.
+[[https://github.com/Uniandes-MISO4203/stamps-201620/imgs/sonar1.png|alt=octocat]]
+
 
 
 ## 4. Métricas de proceso
