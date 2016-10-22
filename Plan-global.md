@@ -64,6 +64,8 @@ R028 Crear vista de visualización de lista de adquiridos
 
 R029 Interfaz gráfica
 
+-Descripción: Implica integrar una plantilla bootstrap y asegurar que todos los modulos del sistema funcione de manera correcta
+
 R030 Agregar galería a lista de deseos
 
 
