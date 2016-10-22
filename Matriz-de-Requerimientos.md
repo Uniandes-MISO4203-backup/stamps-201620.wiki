@@ -39,12 +39,12 @@
 |R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen) |En Proceso|Pendiente||Oct 10 2016|
 |R036 Debe tener la información de calificación y de comentarios de otros usuarios |En Proceso|Pendiente||Oct 10 2016|
 |R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas |En Proceso|Pendiente||Oct 10 2016|
-|R038 Cuando el usuario ve su perfil, debe ver su información básica |En Proceso|Pendiente||Oct 10 2016|
+|R038 Cuando el usuario ve su perfil, debe ver su información básica |Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
 |R039 Crear datos iniciales de prueba (mockaro) |En Proceso|Pendiente||Oct 10 2016|
 |R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa |En Proceso|Pendiente||Oct 10 2016|
-|R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas |En Proceso|Pendiente||Oct 10 2016|
+|R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas |Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
 |R042 Agencia: Las estampas deben tener una  categoría |En Proceso|Pendiente||Oct 10 2016|
-|R043 Agencia: Los artistas deben poder registrar su trayectoria |En Proceso|Pendiente||Oct 10 2016|
+|R043 Agencia: Los artistas deben poder registrar su trayectoria |Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
 
 
 
