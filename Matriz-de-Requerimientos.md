@@ -23,7 +23,7 @@
 |R019 Agregar atributo “Calificación” a la estampa [Caso de Uso](R019 Caso de Uso)|Implementado|Germán A. Chica Duque|OK|Sept 17 2016|
 |R020 Agregar atributo “Popularidad” a la estampa [Caso de Uso](R020 Caso de Uso)|Implementado|David Ernesto Paniagua|OK|Sept 17 2016|
 |R021 Guardar la información de contacto (Dirección y teléfono) de clientes y artistas [Caso de Uso](R021 Caso de Uso)|Implementado|Germán A. Chica Duque|OK|Sept 23 2016|
-|R022 Registrar Calificación y popularidad del artista[Caso de Uso](R022 Caso de Uso)|Implementado|Germán A. Chica Duque|OK|Sept 23 2016|
+|R022 Registrar Calificación y popularidad del artista [Caso de Uso](R022 Caso de Uso)|Implementado|Germán A. Chica Duque|OK|Sept 23 2016|
 |R023 Subir varias imágenes a la misma estampa [Caso de Uso](R023 Caso de Uso)|Pendiente|Germán A. Chica Duque|||
 |R024 Agregar atributo "ArtistComment" a la estampa [Caso de Uso](R024 Caso de Uso)|Implementado|Juan Carlos Arias|OK|Sept 23 2016|
 |R025 Crear Carrito de compras [Caso de Uso](R025 Caso de Uso)|Implementado|Mario Hernández|OK|Sept 23 2016|
