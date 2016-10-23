@@ -1,6 +1,6 @@
 ## 1. Encuestas evaluación de pares
 
-PENDIENTE.
+PENDIENTE. TAREA PARA TODOS.
 
 ## 2. Análisis resultados de la encuestas (individual)
 
@@ -101,3 +101,6 @@ Insertar aca imagen de la estrella grupal.
 1. .
 2. .
 3. .
+
+## 7. Presentacion del Producto
+
