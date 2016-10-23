@@ -1,6 +1,6 @@
 ## 1. Encuestas evaluación de pares
 
-PENDIENTE. TAREA PARA TODOS.
+Cada uno realizo la encuesta de los demas integrantes del grupo en el link enviado por el monitor de la clase.
 
 ## 2. Análisis resultados de la encuestas (individual)
 
