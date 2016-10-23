@@ -11,7 +11,9 @@ Cada uno realizo esta actividad individualmente.
 MARIO
 
 1 Totalizar las líneas de código incluidas en el nuevo ciclo separándolas por front, servicios, back y pruebas de cada capa.
+
 2 Reportar el porcentaje de requerimientos completos implementados
+
 3 Reportar el cumbimiento de las pruebas
 
 ## 4. Métricas de proceso
@@ -19,6 +21,7 @@ MARIO
 JUAN CARLOS
 
 1 Reportar el análisis de valor ganado
+
 2 Reportar la productividad el equipo
 
 ## 5. Reflexión estrella de mar individual y grupal
