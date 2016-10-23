@@ -71,39 +71,37 @@ JUAN CARLOS
 **Empezar a hacer:** .
 
 ### Juan Carlos Arias
-**Mas de:** Comunicacion y coordinacion con el equipo.
+**Mas de:** Seguir mejorando la comunicacion y coordinacion con el equipo.
 
-**Menos de:** Poco uso del teamwork.
+**Menos de:** Poca planeacion.
 
 **Dejar de hacer:** No dejar todo para ultimo minuto.
 
-**Seguir Haciendo:** Organizar el trabajo, revisar las tareas, actualizar teamwork.
+**Seguir Haciendo:** Organizar el trabajo, revisar las tareas, actualizar teamwork, registrar tiempo de las actividades y continuar revisando la productividad y valor ganado del equipo.
 
-**Empezar a hacer:** Planeacion semanal y seguimiento.
+**Empezar a hacer:** Planeacion semanal, seguimiento, mejora de las estimaciones.
 
 ### Reflexion sobre cambios en la interfaz usuario
 
-
+DAVID SAAVEDRA
 
 ### Reflexion sobre trazabilidad de los requerimientos
 
-
+DAVID PANIAGUA
 
 ### Reflexion sobre planeación y seguimiento del ciclo
 
-
+JUAN CARLOS
 
 ### Reflexion Estrella de Mar Grupal
 
-JUAN CARLOS
-
-Insertar aca imagen de la estrella grupal.
+JUAN CARLOS Insertar aca imagen de la estrella grupal.
 
 ## 6. Plan de mejora para el ciclo 4
 
-1. .
-2. .
-3. .
+1. Constante comunicacion del equipo.
+2. Hacer aun todavia mas uso del TeamWork y seguir haciendo el registro de tiempos usados de las actividades.
+3. Constante revision de los requerimientos y de las metricas de SonarQube.
 
 ## 7. Presentacion del Producto
 
