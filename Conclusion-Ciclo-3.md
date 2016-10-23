@@ -78,6 +78,17 @@ JUAN CARLOS
 
 **Empezar a hacer:** Planeacion semanal y seguimiento.
 
+### Reflexion sobre cambios en la interfaz usuario
+
+
+
+### Reflexion sobre trazabilidad de los requerimientos
+
+
+
+### Reflexion sobre planeación y seguimiento del ciclo
+
+
 
 ### Reflexion Estrella de Mar Grupal
 
@@ -85,7 +96,7 @@ JUAN CARLOS
 
 Insertar aca imagen de la estrella grupal.
 
-## 6. Plan de mejora
+## 6. Plan de mejora para el ciclo 4
 
 1. .
 2. .
