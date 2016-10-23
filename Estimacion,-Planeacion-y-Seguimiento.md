@@ -1,4 +1,4 @@
-### Planeacion
+## Planeacion
 
 [Planeacion Semana 1](https://github.com/jarias915/StampImages/blob/master/Grupo%203-stamps%20-%20Task%20Report%20-%20Semana%201.pdf)
 
@@ -6,7 +6,7 @@
 
 [Planeacion Semana 3](https://github.com/jarias915/StampImages/blob/master/Grupo%203-stamps%20-%20Task%20Report%20-%20Semana%203.pdf)
 
-### Reconstruccion de Historicos del Ciclo y Ciclo 2
+## Reconstruccion de Historicos del Ciclo y Ciclo 2
 
 * Archivos: Puntos de funcion sin ajuste 84
 * Transacciones: Puntos de funcion sin ajuste 100
