@@ -105,3 +105,4 @@ JUAN CARLOS Insertar aca imagen de la estrella grupal.
 
 ## 7. Presentacion del Producto
 
+[Presentacion Ciclo 3](https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/Presentacion%20Producto%20Ciclo%203%20-%20Grupo%203.pptx)
