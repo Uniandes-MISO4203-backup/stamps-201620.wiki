@@ -1,7 +1,7 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R035 |
-|Nombre caso de uso:| Ver información detallada de la estampa|
+|Nombre caso de uso:| Details Stamp |
 |Autor: | MISO 4203 |
 |Actor:| Artist, Client, Usuario no registrado|
 |Resumen:| El actor al hacer click sobre la imagen de la estampa se le muestran todos los relacionados con la estampa tanto los datos del artista como de la estampa |
