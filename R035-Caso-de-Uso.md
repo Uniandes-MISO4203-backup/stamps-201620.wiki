@@ -3,7 +3,7 @@
 |Id caso de uso:| R035 |
 |Nombre caso de uso:| Crear enlace Detalles estampa |
 |Autor: | MISO 4203 |
-|Actor:| Artist, Client, Usuario no registrado|
+|Actor:| Artista, Cliente, Usuario no registrado|
 |Resumen:| El actor al hacer click sobre la imagen de la estampa se le muestran todos lo relacionado con la estampa tanto los datos del artista como de la estampa |
 |Precondición: | El usuario debe estar en la vista galeria de estampas |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación o hace click sobre la imagen STAMPS |
