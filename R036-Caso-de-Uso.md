@@ -1,7 +1,7 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R036 |
-|Nombre caso de uso:| Ver comentario/calificacion Estampa|
+|Nombre caso de uso:| Ver comentarios/calificacion Estampa|
 |Autor: | MISO 4203 |
 |Actor:| Artist, Client, User, |
 |Resumen:| El actor crea una cuenta en la aplicación |
