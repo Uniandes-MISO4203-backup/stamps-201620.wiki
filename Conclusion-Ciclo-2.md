@@ -40,15 +40,15 @@ Cada uno realizo esta actividad individualmente.
 ## 5. Reflexión estrella de mar individual y grupal
 
 ### German Chica
-**Mas de:** .
+**Mas de:** Participacion y comunicacion.
 
-**Menos de:** .
+**Menos de:** Tareas atrasadas.
 
-**Dejar de hacer:** .
+**Dejar de hacer:** Retrasos en las entregas.
 
-**Seguir Haciendo:** .
+**Seguir Haciendo:** Dedicacion a las actividades.
 
-**Empezar a hacer:** .
+**Empezar a hacer:** Seguimiento.
 
 ### Mario Hernandez
 **Mas de:** Cumplir correctamente con las tareas asignadas
@@ -73,15 +73,15 @@ Cada uno realizo esta actividad individualmente.
 **Empezar a hacer:**  Ser proactivos, estudio de las tecnologías.
 
 ### David Paniagua
-**Mas de:** .
+**Mas de:** Actividades de coordinacion del grupo.
 
-**Menos de:** .
+**Menos de:** Poca comunicacion.
 
-**Dejar de hacer:** .
+**Dejar de hacer:** No planear.
 
-**Seguir Haciendo:** .
+**Seguir Haciendo:** Ayuda para el grupo.
 
-**Empezar a hacer:** .
+**Empezar a hacer:** Mas colaboracion con el equipo.
 
 ### Juan Carlos Arias
 **Mas de:** Comunicacion y coordinacion con el equipo.
