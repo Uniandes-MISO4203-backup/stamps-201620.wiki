@@ -1,7 +1,7 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R035 |
-|Nombre caso de uso:| Create Link Details Stamp |
+|Nombre caso de uso:| Crear enlace Detalles estampa |
 |Autor: | MISO 4203 |
 |Actor:| Artist, Client, Usuario no registrado|
 |Resumen:| El actor al hacer click sobre la imagen de la estampa se le muestran todos lo relacionado con la estampa tanto los datos del artista como de la estampa |
