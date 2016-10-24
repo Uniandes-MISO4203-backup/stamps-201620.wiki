@@ -16,3 +16,4 @@
 * [R014 Delete items to wishList](R014 Delete items to wishList)
 * [R015 Get wishList](R015 Get wishList)
 * [R016 Agregar atributo “Material” a la camiseta](R016 Caso de Uso)
+* [R019 Agregar atributo “Calificación” a la Estampa](R019 Create/edit/detail stamp)
