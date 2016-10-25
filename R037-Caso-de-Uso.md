@@ -2,7 +2,7 @@
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R037 |
 |Nombre caso de uso:| Create an account |
-|Autor: | MISO 4203 |
+|Autor: | Germán Andrés Chica Duque |
 |Actor:| Artist, Client|
 |Resumen:| El actor crea una cuenta en la aplicación |
 |Precondición: | El usuario debe llenar todos los campos del formulario de registro |
