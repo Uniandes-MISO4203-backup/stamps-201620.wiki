@@ -27,20 +27,20 @@ JUAN CARLOS
 ## 5. Reflexión estrella de mar individual y grupal
 
 ### German Chica
-**Mas de:** .
+**Mas de:** Seguimiento y calidad.
 
-**Menos de:** .
+**Menos de:** Poca comunicacion con el equipo.
 
-**Dejar de hacer:** .
+**Dejar de hacer:** Resolver inquietudes antes de la entrega final.
 
-**Seguir Haciendo:** .
+**Seguir Haciendo:** Integracion con el equipo.
 
 **Empezar a hacer:** Proactividad del equipo.
 
 ### Mario Hernandez
 **Mas de:** Sincronizacion con el equipo.
 
-**Menos de:** 
+**Menos de:** Actividades a pocos momentos antes de la entrega final.
 
 **Dejar de hacer:** 
 
