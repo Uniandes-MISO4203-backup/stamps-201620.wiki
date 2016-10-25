@@ -36,7 +36,7 @@ JUAN CARLOS
 
 1 Reportar el análisis de valor ganado
 
-2 Reportar la productividad el equipo
+**Productividad el equipo:** 128 horas para 176 puntos de funcion.
 
 ## 5. Reflexión estrella de mar individual y grupal
 
