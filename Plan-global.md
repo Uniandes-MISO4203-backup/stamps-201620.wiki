@@ -83,8 +83,6 @@ R035 Al hacer click en la imagen debe llevarme a la información de detalle (no 
 
 R036 Debe tener la información de calificación y de comentarios de otros usuarios.
 
-R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas (debe estar logeado como cliente).
-
 R039 Crear datos iniciales de prueba (mockaro) para que cuando se ejecute la aplicación haya elementos de todos los conceptos.
 
 R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa o según el artista o ambas. Debe haber la opción de comprar una camiseta seleccionando el color el tamaño y con la estampa que escoge desde la galería.
@@ -92,6 +90,8 @@ R040 El cliente debe tener la posibilidad de seleccionar la estampa según la ca
 R042 Agencia: Las estampas deben tener una  categoría (humor, naturaleza, música, etc.), una descripción (tamaño),  una lista de premios. Un precio.
 
 ## Requerimientos Ciclo 4
+
+R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas (debe estar logeado como cliente).
 
 R038 Cuando el usuario ve su perfil, debe ver su información básica (incluyendo sus medios de pago registrados), sus direcciones de envio de comprobantes y otros, y también sus compras por este sitio y su lista de deseos.
 
