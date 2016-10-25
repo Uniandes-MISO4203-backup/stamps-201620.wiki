@@ -97,12 +97,12 @@ Cada uno realizo esta actividad individualmente.
 
 ### Reflexion Estrella de Mar Grupal
 
-Insertar aca imagen de la estrella grupal.
+![estrella de mar](https://github.com/jarias915/StampImages/blob/master/EstrelladeMarCiclo2.jpg)
 
 ## 6. Plan de mejora
 
-1. German: .
+1. Mejoras en las entregas y en los tiempos de entrega.
 2. Revisión constante de tareas sin completar, y apoyo a miembros del equipo en la integración de sus requerimientos asignados
 3. Colaboración del grupo en el área técnica, revisar teamwork constantemente
-4. David P: .
+4. Seguimiento y colaboracion grupal.
 5. Revision y Asignacion semanal de las tareas.
