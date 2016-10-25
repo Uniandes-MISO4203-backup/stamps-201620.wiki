@@ -31,5 +31,5 @@ Como grupo se deben seguir realizando las actividades que han funcionado en el g
 
 * Planeacion
 * Seguimiento
-* Comuncacion
+* Comunicacion
 * Cumplimiento
