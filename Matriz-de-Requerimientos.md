@@ -32,8 +32,8 @@
 |R028 Crear vista de visualización de lista de adquiridos [Caso de Uso](R028 Caso de Uso)|Implementado|Mario Hernández|OK|Sept 23 2016|
 |R029 Interfaz gráfica [Caso de Uso](R029 Caso de Uso)|Implementado|David Saavedra Orjuela|OK|Sept 23 2016|
 |R030 Agregar galería a lista de deseos [Caso de Uso](R030 Caso de Uso)|Implementado|David Ernesto Paniagua|OK|Sept 23 2016|
-|R031 Agregar rol "visitante" [Caso de Uso](R031 Caso de Uso)|En Proceso|Juan Carlos Arias||Oct 10 2016|
-|R032 Banner y Footer [Caso de Uso](R032 Caso de Uso)|En Proceso|Juan Carlos Arias||Oct 10 2016|
+|R031 Agregar rol "visitante" [Caso de Uso](R031 Caso de Uso)|Implementado|Juan Carlos Arias|OK|Oct 10 2016|
+|R032 Banner y Footer [Caso de Uso](R032 Caso de Uso)|Implementado|Juan Carlos Arias|OK|Oct 10 2016|
 |R033 Vistas de adquisiciones, artistas reseñados, estampas resaltadas [Caso de Uso](R033 Caso de Uso)|En Proceso|David Saavedra||Oct 10 2016|
 |R034 Información organizada adecuadamente pensando en el usuario que va a comprar una camiseta estampada [Caso de Uso](R034 Caso de Uso)|En Proceso|Mario Hernandez||Oct 10 2016|
 |R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen) [Caso de Uso](R035 Caso de Uso)|En Proceso|German Chica||Oct 10 2016|
