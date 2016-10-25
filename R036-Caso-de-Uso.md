@@ -8,5 +8,5 @@
 |Precondición: | El usuario debe ingresar a la vista detalle de la estampa |
 |Curso básico de eventos:| 1. El usuario ingresa a la vista detalle de la estampa simplemente haciendo click sobre la imagen de la estampa. |
 |                        | 2. EL usuario visualiza la informacion completa de la estampa, incluyendo los comentarios realizados por los usuarios y la calificación recibida. |
-|Postcondición:| Se puede realizar acciones sobre la estampa dependiendo los permisos y el perfil respectivo |
+|Postcondición:| Se puede realizar acciones sobre la estampa dependiendo los permisos y el perfil respectivo. |
 |Caminos de excepción: ||
