@@ -2,7 +2,7 @@
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R036 |
 |Nombre caso de uso:| Ver comentarios/calificacion Estampa|
-|Autor: | MISO 4203 |
+|Autor: | Germán Andrés Chica Duque|
 |Actor:| Artista, Cliente, Usuario no registrado |
 |Resumen:| El actor visualiza los comentarios y la calificación recibida de la estampa seleccionada |
 |Precondición: | El usuario debe ingresar a la vista detalle de la estampa |
