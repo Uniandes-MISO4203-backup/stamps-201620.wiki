@@ -4,7 +4,7 @@
 |---------|--------|------------|------|------|
 |R031 Agregar rol "visitante"|Finalizado|Juan Carlos Arias|OK|user1, Password1|
 |R032 Banner y Footer|Finalizado|Juan Carlos Arias|OK|user1, Password1|
-|R033 Vistas de adquisiciones, artistas reseñados, estampas resaltadas|Finalizado|David Saavedra||user1, Password1|
+|R033 Vistas de adquisiciones, artistas reseñados, estampas resaltadas|Finalizado|David Saavedra|OK|user1, Password1|
 |R034 Información organizada adecuadamente pensando en el usuario que va a comprar una camiseta estampada|En Proceso|Mario Hernandez|OK|user1, Password1|
 |R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen)|En Proceso|German Chica||user1, Password1|
 |R036 Debe tener la información de calificación y de comentarios de otros usuarios|En Proceso|German Chica||user1, Password1|
