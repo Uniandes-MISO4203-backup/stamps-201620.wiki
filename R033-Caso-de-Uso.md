@@ -1,14 +1,14 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R033 |
-|Nombre caso de uso:| Create an account |
+|Nombre caso de uso:| Vistas de adquisiciones, artistas reseñados, estampas resaltadas |
 |Autor: | MISO 4203 |
-|Actor:| Artist, Client|
-|Resumen:| El actor crea una cuenta en la aplicación |
-|Precondición: | El usuario debe llenar todos los campos del formulario de registro |
-|Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login. |
-|                        | 2. EL usuario selecciona la opción de _Create account_ el formulario de registro se despliega. |
-|                        | 3. El usuario digita su información seleccionando la opción de rol y da continuidad a la validación del registro. |
-|                        | 4. La cuenta ha sido creada en la aplicación |
-|Postcondición:| Se puede acceder a la aplicación con el caso de uso R001 |
+|Actor:| Visitante|
+|Resumen:| El usuario visitante puede ver las 4 nuevas estampas, 4 mejores artistas artistas según calificación, 4 mejores estampas según calificación |
+|Precondición: |  |
+|Curso básico de eventos:| 1. El usuario ingresa a la aplicación y visualiza las 4 obras mejor calificadas. |
+|                        | 2. EL usuario selecciona el icono new y visualiza las 4 estampas nuevas. |
+|                        | 3. El usuario selecciona el icono de davinci (artista) y ve los 4 mejores artistas y su informacion. |
+|                        |  |
+|Postcondición:| |
 |Caminos de excepción: ||
