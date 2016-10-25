@@ -32,3 +32,12 @@ Puntos de Funcion = 176.64
 
 ## Valor Ganado
 
+[Estimacion y Valor Ganado](https://github.com/jarias915/StampImages/blob/master/Estimaci%C3%B3n%20Actividades%20-%20Valor%20Ganado%20-%20STAMPS.xlsx)
+
+![valor ganado planeacion](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneacion.jpg)
+
+![valor ganado real](https://github.com/jarias915/StampImages/blob/master/ValorGanadoReal.jpg)
+
+![valor ganado planeado vs ganado](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneadoVsGanado.jpg)
+
+![vaor ganado planeado vs estimado](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneadoVsEstimado.jpg)
