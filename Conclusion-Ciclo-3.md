@@ -40,7 +40,7 @@ MARIO
 
 ![valor ganado planeado vs ganado](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneadoVsGanado.jpg)
 
-![vaor ganado planeado vs estimado](https://github.com/jarias915/StampImages/blob/master
+![valor ganado planeado vs estimado](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneadoVsEstimado.jpg)
 
 **Productividad del equipo Ciclo 2:** 128 horas para 176 puntos de funcion.
 
