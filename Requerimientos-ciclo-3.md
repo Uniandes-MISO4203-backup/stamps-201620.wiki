@@ -5,7 +5,7 @@
 |R031 Agregar rol "visitante"|Finalizado|Juan Carlos Arias|OK|user1, Password1|
 |R032 Banner y Footer|Finalizado|Juan Carlos Arias|OK|user1, Password1|
 |R033 Vistas de adquisiciones, artistas reseñados, estampas resaltadas|En Proceso|David Saavedra||user1, Password1|
-|R034 Información organizada adecuadamente pensando en el usuario que va a comprar una camiseta estampada|En Proceso|Mario Hernandez||user1, Password1|
+|R034 Información organizada adecuadamente pensando en el usuario que va a comprar una camiseta estampada|En Proceso|Mario Hernandez|OK|user1, Password1|
 |R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen)|En Proceso|German Chica||user1, Password1|
 |R036 Debe tener la información de calificación y de comentarios de otros usuarios|En Proceso|German Chica||user1, Password1|
 |R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas|Pendiente Ciclo 4|Juan Carlos Arias Pendiente Ciclo 4|Pendiente Ciclo 4|user1, Password1|
