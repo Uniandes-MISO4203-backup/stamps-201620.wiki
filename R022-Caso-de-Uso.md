@@ -2,7 +2,7 @@
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R022 |
 |Nombre caso de uso:| Registrar Calificación/popularidad del Artista |
-|Autor: | MISO 4203 |
+|Autor: | Germán Andrés Chica Duque |
 |Actor:| Sistema|
 |Resumen:| El actor determinará la calificación (según la última calificación recibida y la calificación actual) y la popularidad del artista (según la cantidad de estampas que le fueron compradas) |
 |Precondición: | El artista debe ser calificado previamente o alguna de sus estampas debieron ser compradas. |
