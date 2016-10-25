@@ -30,3 +30,6 @@ Como grupo se deben seguir realizando las actividades que han funcionado en el g
 ## Estrategia Global
 
 * Planeacion
+* Seguimiento
+* Comuncacion
+* Cumplimiento
