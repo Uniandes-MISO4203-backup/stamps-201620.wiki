@@ -67,6 +67,7 @@ R029 Interfaz gráfica
 -Descripción: Implica integrar una plantilla bootstrap y asegurar que todos los modulos del sistema funcione de manera correcta
 
 R030 Agregar galería a lista de deseos
+
 -Descripción: Con el fin de mejorar mejorar la usabilidad y la presentación gráfica de la aplicación, se modifica la forma de presentación de elmementos en la lista de deseos para que no sea visualizada en forma de registro de solo texto, sino con la imagen de la estampa y la información relacionada, de forma similar a la galería de estámpas.
 
 ## Requerimientos Ciclo 3
