@@ -1,14 +1,13 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R022 |
-|Nombre caso de uso:| Create an account |
+|Nombre caso de uso:| Registrar Calificación/popularidad del Artista |
 |Autor: | MISO 4203 |
-|Actor:| Artist, Client|
-|Resumen:| El actor crea una cuenta en la aplicación |
-|Precondición: | El usuario debe llenar todos los campos del formulario de registro |
-|Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login. |
-|                        | 2. EL usuario selecciona la opción de _Create account_ el formulario de registro se despliega. |
-|                        | 3. El usuario digita su información seleccionando la opción de rol y da continuidad a la validación del registro. |
-|                        | 4. La cuenta ha sido creada en la aplicación |
-|Postcondición:| Se puede acceder a la aplicación con el caso de uso R001 |
+|Actor:| Sistema|
+|Resumen:| El actor determinará la calificación (según la última calificación recibida y la calificación actual) y la popularidad del artista (según la cantidad de estampas que le fueron compradas) |
+|Precondición: | El artista debe ser calificado previamente o alguna de sus estampas debieron ser compradas. |
+|Curso básico de eventos:| 1. Algún cliente califica al artista o compra alguna de sus estampa. |
+|                        | 2. El sistema guarda el promedio de la última calificación recibida con la calificación actual, si ésta última no existe guarda la última calificación recibida |
+|                        | 3. Cada vez que algún cliente compra una estampa de un artista el sistema aumenta el valor de la popularidad del artista en 1 y guarda ese valor en la base de datos. |
+|Postcondición:| Los campos de calificación y popularidad del artista son modificados por el sistema. |
 |Caminos de excepción: ||
