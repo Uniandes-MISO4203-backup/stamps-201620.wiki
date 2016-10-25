@@ -36,7 +36,9 @@ JUAN CARLOS
 
 1 Reportar el análisis de valor ganado
 
-**Productividad el equipo:** 128 horas para 176 puntos de funcion.
+**Productividad del equipo Ciclo 2:** 128 horas para 176 puntos de funcion.
+
+**Productividad del equipo Ciclo 3:** 87 horas para 100 puntos de funcion.
 
 ## 5. Reflexión estrella de mar individual y grupal
 
