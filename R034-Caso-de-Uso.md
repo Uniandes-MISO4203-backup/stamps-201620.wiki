@@ -1,14 +1,13 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R034 |
-|Nombre caso de uso:| Create an account |
+|Nombre caso de uso:| Visualize and filter in store |
 |Autor: | MISO 4203 |
-|Actor:| Artist, Client|
-|Resumen:| El actor crea una cuenta en la aplicación |
-|Precondición: | El usuario debe llenar todos los campos del formulario de registro |
-|Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login. |
-|                        | 2. EL usuario selecciona la opción de _Create account_ el formulario de registro se despliega. |
-|                        | 3. El usuario digita su información seleccionando la opción de rol y da continuidad a la validación del registro. |
-|                        | 4. La cuenta ha sido creada en la aplicación |
-|Postcondición:| Se puede acceder a la aplicación con el caso de uso R001 |
+|Actor:| Artist, Client, Admin, Invited |
+|Resumen:| Cualquier ususario puede dirigirse a la tienda de estampas, ver precios y filtrar las estampas por cualquier parámetro |
+|Precondición: | N/A |
+|Curso básico de eventos:| 1. El usuario ingresa a la aplicación |
+|                        | 2. EL usuario se dirige a la tienda (scroll abajo) para visualizar las estampas disponibles |
+|                        | 3. El usuario puede filtrar las estampas en el campo por cualquier parámetro |
+|Postcondición:| N/A |
 |Caminos de excepción: ||
