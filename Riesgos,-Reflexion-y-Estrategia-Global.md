@@ -25,5 +25,8 @@
 
 ## Reflexion 
 
+Como grupo se deben seguir realizando las actividades que han funcionado en el grupo como es la colaboracion entre todos. La planeacion y cumplimiento de las entregas se debe mejorar y cada uno debe ser parte activa de este proceso.
+
 ## Estrategia Global
 
+* Planeacion
