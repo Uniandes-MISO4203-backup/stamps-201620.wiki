@@ -40,6 +40,8 @@ JUAN CARLOS
 
 **Productividad del equipo Ciclo 3:** 87 horas para 100 puntos de funcion.
 
+[Estimacion con Regresion](https://github.com/jarias915/StampImages/blob/master/HistoricosPuntosFuncionProyectosSimilaresSTAMPS.xlsx)
+
 ## 5. Reflexión estrella de mar individual y grupal
 
 ### German Chica
