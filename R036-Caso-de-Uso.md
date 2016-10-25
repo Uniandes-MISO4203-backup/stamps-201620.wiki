@@ -3,12 +3,11 @@
 |Id caso de uso:| R036 |
 |Nombre caso de uso:| Ver comentarios/calificacion Estampa|
 |Autor: | MISO 4203 |
-|Actor:| Artist, Client, User, |
-|Resumen:| El actor crea una cuenta en la aplicación |
-|Precondición: | El usuario debe llenar todos los campos del formulario de registro |
-|Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login. |
-|                        | 2. EL usuario selecciona la opción de _Create account_ el formulario de registro se despliega. |
-|                        | 3. El usuario digita su información seleccionando la opción de rol y da continuidad a la validación del registro. |
-|                        | 4. La cuenta ha sido creada en la aplicación |
-|Postcondición:| Se puede acceder a la aplicación con el caso de uso R001 |
+|Actor:| Artista, Cliente, Usuario no registrado |
+|Resumen:| El actor visualiza los comentarios y la calificación recibida de la estampa seleccionada |
+|Precondición: | El usuario debe ingresar a la vista detalle de la estampa |
+|Curso básico de eventos:| 1. El usuario ingresa a la vista detalle de la estampa simplemente haciendo click sobre la imagen de la estampa. |
+|                        | 2. EL usuario visualiza la informacion completa de la estampa, incluyendo los comentarios realizados por los usuarios y la calificación recibida. |
+
+|Postcondición:| Se puede realizar acciones sobre la estampa dependiendo los permisos y el perfil respectivo |
 |Caminos de excepción: ||
