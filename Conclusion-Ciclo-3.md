@@ -40,20 +40,20 @@ JUAN CARLOS
 ### Mario Hernandez
 **Mas de:** Sincronizacion con el equipo.
 
-**Menos de:** Actividades a pocos momentos antes de la entrega final.
+**Menos de:** Reservar poco tiempo para la realización de las actividades asignadas.
 
-**Dejar de hacer:** 
+**Dejar de hacer:** Trabajar en las tareas asignadas faltando poco tiempo para la entrega.
 
-**Seguir Haciendo:** Revisiones del codigo y metricas, registro de tiempos.
+**Seguir Haciendo:** Revisiones del codigo y metricas, registro de tiempos, coordinacion tecnica del equipo.
 
 **Empezar a hacer:** Proactividad del equipo.
 
 ### David Saavedra
 **Mas de:**  Continuar con la calidad de las entregas.
 
-**Menos de:** .
+**Menos de:** Suposiciones.
 
-**Dejar de hacer:** .
+**Dejar de hacer:** Depender de los demas.
 
 **Seguir Haciendo:** Mejoras visuales del sitio.
 
