@@ -35,40 +35,40 @@ JUAN CARLOS
 
 **Seguir Haciendo:** .
 
-**Empezar a hacer:** .
+**Empezar a hacer:** Proactividad del equipo.
 
 ### Mario Hernandez
-**Mas de:** 
+**Mas de:** Sincronizacion con el equipo.
 
 **Menos de:** 
 
 **Dejar de hacer:** 
 
-**Seguir Haciendo:** 
+**Seguir Haciendo:** Revisiones del codigo y metricas, registro de tiempos.
 
-**Empezar a hacer:** 
+**Empezar a hacer:** Proactividad del equipo.
 
 ### David Saavedra
-**Mas de:**  
-
-**Menos de:** 
-
-**Dejar de hacer:** 
-
-**Seguir Haciendo:**
-
-**Empezar a hacer:**
-
-### David Paniagua
-**Mas de:** .
+**Mas de:**  Continuar con la calidad de las entregas.
 
 **Menos de:** .
 
 **Dejar de hacer:** .
 
-**Seguir Haciendo:** .
+**Seguir Haciendo:** Mejoras visuales del sitio.
 
-**Empezar a hacer:** .
+**Empezar a hacer:** Proactividad del equipo.
+
+### David Paniagua
+**Mas de:** Coordinacion.
+
+**Menos de:** Actividades de ultimo minuto.
+
+**Dejar de hacer:** Actividades de ultimo minuto.
+
+**Seguir Haciendo:** Comunicacion con el equipo.
+
+**Empezar a hacer:** Proactividad del equipo.
 
 ### Juan Carlos Arias
 **Mas de:** Seguir mejorando la comunicacion y coordinacion con el equipo.
