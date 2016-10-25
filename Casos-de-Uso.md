@@ -17,3 +17,4 @@
 * [R015 Get wishList](R015 Get wishList)
 * [R016 Agregar atributo “Material” a la camiseta](R016 Caso de Uso)
 * [R019 Agregar atributo “Calificación” a la Estampa](R019 Caso de Uso)
+* [R020 Agregar atributo “Popularidad” a la Estampa](R020 Caso de Uso)
