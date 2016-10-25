@@ -83,15 +83,15 @@ JUAN CARLOS
 
 ### Reflexion sobre cambios en la interfaz usuario
 
-DAVID SAAVEDRA
+Se hicieron los cambios respectivos en las vistas de la aplicacion para mejorar visualmente la experiencia del usuario. Los cambios son bastante buenos y le dieron una vista totalmente diferente y mejorada al sitio de las estampas.
 
 ### Reflexion sobre trazabilidad de los requerimientos
 
-DAVID PANIAGUA
+Se han seguido las herramientas como la matriz de requerimientos, el plan global y el teamwork para poder seguir los requerimientos que fueron parte de este ciclo.
 
 ### Reflexion sobre planeación y seguimiento del ciclo
 
-JUAN CARLOS
+La planeacion mejoro para este ciclo pero se puede mejorar aun mas con actividades mas continuas de seguimiento y control de los registros y actividades en teamwork. Se debe seguir mejorando.
 
 ### Reflexion Estrella de Mar Grupal
 
