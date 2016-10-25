@@ -95,7 +95,7 @@ JUAN CARLOS
 
 ### Reflexion Estrella de Mar Grupal
 
-JUAN CARLOS Insertar aca imagen de la estrella grupal.
+![estrella de mar](https://github.com/jarias915/StampImages/blob/master/EstrelladeMarCiclo3.jpg)
 
 ## 6. Plan de mejora para el ciclo 4
 
