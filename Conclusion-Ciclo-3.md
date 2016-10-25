@@ -32,9 +32,15 @@ MARIO
 
 ## 4. Métricas de proceso
 
-JUAN CARLOS
+[Estimacion y Valor Ganado](https://github.com/jarias915/StampImages/blob/master/Estimaci%C3%B3n%20Actividades%20-%20Valor%20Ganado%20-%20STAMPS.xlsx)
 
-1 Reportar el análisis de valor ganado
+![valor ganado planeacion](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneacion.jpg)
+
+![valor ganado real](https://github.com/jarias915/StampImages/blob/master/ValorGanadoReal.jpg)
+
+![valor ganado planeado vs ganado](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneadoVsGanado.jpg)
+
+![vaor ganado planeado vs estimado](https://github.com/jarias915/StampImages/blob/master
 
 **Productividad del equipo Ciclo 2:** 128 horas para 176 puntos de funcion.
 
