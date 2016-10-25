@@ -8,7 +8,6 @@ Cada uno realizo esta actividad individualmente.
 
 ## 3. Métricas de producto
 
-MARIO
 
 [[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar3/1.PNG|alt=octocat]]
 * Las vulnerabilidades no han aumentado con los cambios en el codigo
