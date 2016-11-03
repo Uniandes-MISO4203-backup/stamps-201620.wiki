@@ -9,3 +9,10 @@
 |R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa|Pendiente Ciclo 4|David Paniagua|Pendiente Ciclo 4|user1, Password1|
 |R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
 |R043 Agencia: Los artistas deben poder registrar su trayectoria|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
+
+Reqs:
+
+Paginacion
+Hover de Stamps que no muestre todas las camisetas (TShirts)
+
+
