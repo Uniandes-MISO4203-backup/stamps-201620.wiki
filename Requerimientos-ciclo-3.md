@@ -12,7 +12,7 @@
 |R038 Cuando el usuario ve su perfil, debe ver su información básica|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
 |R039 Crear datos iniciales de prueba (mockaro)|Finalizado|David Paniagua||user1, Password1|
 |R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa|Pendiente Ciclo 4|David Paniagua|Pendiente Ciclo 4|user1, Password1|
-|R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas|Finalizado|||user1, Password1|
+|R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
 |R042 Agencia: Las estampas deben tener una  categoría|Pendiente|David Paniagua||user1, Password1|
 |R043 Agencia: Los artistas deben poder registrar su trayectoria|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
 
