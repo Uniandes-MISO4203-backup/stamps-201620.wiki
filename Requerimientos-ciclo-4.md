@@ -13,7 +13,13 @@
 Reqs:
 
 Paginacion.
+
 Hover de Stamps que no muestre todas las camisetas (TShirts).
+
 Best Sales : quitarlo o dejarlo funcionando bien , escoger alguna.
+
+Error: en stamps se ve el detalle de un stamp, pero mas abajo sale la galeria y al dar click en otra estampa el link no funciona.
+
+
 
 
