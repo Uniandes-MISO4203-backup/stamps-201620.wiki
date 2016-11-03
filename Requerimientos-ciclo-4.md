@@ -14,5 +14,6 @@ Reqs:
 
 Paginacion
 Hover de Stamps que no muestre todas las camisetas (TShirts)
+Best Sales : quitarlo ???
 
 
