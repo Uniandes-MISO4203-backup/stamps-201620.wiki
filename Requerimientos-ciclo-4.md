@@ -12,8 +12,8 @@
 
 Reqs:
 
-Paginacion
-Hover de Stamps que no muestre todas las camisetas (TShirts)
-Best Sales : quitarlo ???
+Paginacion.
+Hover de Stamps que no muestre todas las camisetas (TShirts).
+Best Sales : quitarlo o dejarlo funcionando bien , escoger alguna.
 
 
