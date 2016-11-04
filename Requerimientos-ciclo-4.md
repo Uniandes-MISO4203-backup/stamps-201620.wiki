@@ -12,20 +12,18 @@
 
 Reqs:
 
-Paginacion.
+Paginacion. (S1)
 
-Hover de Stamps que no muestre todas las camisetas (TShirts).
+Hover de Stamps que no muestre todas las camisetas (TShirts). (S1)
 
 Best Sales : Ajustar la funcionalidad para que se relacione con el carrito de compras.
 
-Al hacer click sobre una estampa de la galeria debe presentar la página del detalle de la misma.
+Al hacer click sobre una estampa de la galeria debe presentar la página del detalle de la misma. (S1)
 
 Crear un nuevo botón que presente las best stamps.
 
-Error: en los grids a veces se muestran espacios en donde deberia ir una imagen de una estampa. Por ejemplo, si la fila es de 3 estampas entonces a veces solo se muestra una imagen, o a veces solo dos, o a veces solo una, en vez de mostrarse las 3 imagenes en la fila.
+Error: en los grids a veces se muestran espacios en donde deberia ir una imagen de una estampa. Por ejemplo, si la fila es de 3 estampas entonces a veces solo se muestra una imagen, o a veces solo dos, o a veces solo una, en vez de mostrarse las 3 imagenes en la fila. (S1)
 
-Error: TShirt, cuando se crea una saca un error de 401 unauthorized.
+Asociar carrito de compras correctamente 
 
-Asociar carrito de compras correctamente
-
-Agregar estilos al filtro por categorías
+Agregar estilos al filtro por categorías (S1)
