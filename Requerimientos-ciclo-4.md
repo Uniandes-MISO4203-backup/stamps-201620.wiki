@@ -28,3 +28,4 @@ Error: TShirt, cuando se crea una saca un error de 401 unauthorized.
 
 Asociar carrito de compras correctamente
 
+Agregar estilos al filtro por categorías
