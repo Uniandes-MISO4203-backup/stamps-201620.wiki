@@ -27,5 +27,5 @@ Error: home, ir a stamp, best stamp, y en el buscador el filtro no esta funciona
 
 Error: TShirt, cuando se crea una saca un error de 401 unauthorized.
 
-
+Asociar carrito de compras correctamente
 
