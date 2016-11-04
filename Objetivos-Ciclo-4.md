@@ -1,23 +1,16 @@
-Plan de mejora ciclo 4
-
-
-    Constante comunicacion del equipo.
-    Hacer aun todavia mas uso del TeamWork y seguir haciendo el registro de tiempos usados de las actividades.
-    Constante revision de los requerimientos y de las metricas de SonarQube.
-
-
 Objetivos Ciclo 4
 
-Defectos
+1. Mantener o disminuir la deuda técnica. Actualmente se se encuentra en 5 días. 
+Métrica: Deuda técnica calculada por Sonar.
 
-Mantener o aumentar el cubrimiento de las pruebas, en el momento esta en el 77%.
+2. Construir la aplicación con buena calidad.
+Métrica: Mejorar el porcentaje de cobertura de las pruebas. 
 
-usabilidad
+3. Cumplir con todas las tareas asignadas en el teamwork.
+Métrica: El reporte de actividades pendientes por desarrollar del ciclo cuatro no debe presentar ningún item en estado "pendiente por desarrollar"
 
-proyecto gestionado de manera adecuada, mejoras de la planeacion, 
-cada integrante sabe lo que tiene que hacer ?
-planeacion balanceada: numero de horas iguales para todo
+4. Disminuir la desviación entre el tiempo planeado para desarrollar cada actividad versus el tiempo realmente ejecutado, de tal forma que no sea superior a un 15%.
+Métrica: El porcentaje de la desviación por actividad no debe ser superior al 15%.
 
-comunicacion
-
-
+5. Desarrollar la aplicación con por lo menos un 80% de satisfacción en cuanto a la usabilidad.
+Métrica: La calificación asignada por el grupo que efectúa las pruebas de usabilidad debe ser igual o superior al 80%.
