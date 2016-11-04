@@ -2,7 +2,6 @@
 
 |Req |Estado |Desarrollado por |Descripción |Tipo de Usuario que ejecuta |
 |---------|--------|------------|------|------|
-|R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen)|Finalizado|German Chica||user1, Password1|
 |R036 Debe tener la información de calificación y de comentarios de otros usuarios|Pendiente|German Chica||user1, Password1|
 |R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas|Pendiente Ciclo 4|Juan Carlos Arias Pendiente Ciclo 4|Pendiente Ciclo 4|user1, Password1|
 |R038 Cuando el usuario ve su perfil, debe ver su información básica|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
