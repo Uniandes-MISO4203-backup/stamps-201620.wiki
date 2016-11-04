@@ -20,6 +20,8 @@ Best Sales : quitarlo o dejarlo funcionando bien , escoger alguna.
 
 Error: en stamps se ve el detalle de un stamp, pero mas abajo sale la galeria y al dar click en otra estampa el link no funciona.
 
+Error: en los grids a veces se muestran espacios en donde deberia ir una imagen de una estampa. Por ejemplo, si la fila es de 3 estampas entonces a veces solo se muestra una imagen, o a veces solo dos, o a veces solo una, en vez de mostrarse las 3 imagenes en la fila.
+
 
 
 
