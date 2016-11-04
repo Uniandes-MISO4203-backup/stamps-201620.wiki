@@ -16,9 +16,11 @@ Paginacion.
 
 Hover de Stamps que no muestre todas las camisetas (TShirts).
 
-Best Sales : quitarlo o dejarlo funcionando bien , escoger alguna.
+Best Sales : Ajustar la funcionalidad para que se relacione con el carrito de compras.
 
-Error: en stamps se ve el detalle de un stamp, pero mas abajo sale la galeria y al dar click en otra estampa el link no funciona.
+Al hacer click sobre una estampa de la galeria debe presentar la página del detalle de la misma.
+
+Crear un nuevo botón que presente las best stamps.
 
 Error: en los grids a veces se muestran espacios en donde deberia ir una imagen de una estampa. Por ejemplo, si la fila es de 3 estampas entonces a veces solo se muestra una imagen, o a veces solo dos, o a veces solo una, en vez de mostrarse las 3 imagenes en la fila.
 
