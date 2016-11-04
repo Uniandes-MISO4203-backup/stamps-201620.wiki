@@ -14,16 +14,16 @@ Reqs:
 
 Paginacion. (S1) Mario
 
-Hover de Stamps que no muestre todas las camisetas (TShirts). (S1) 
+Hover de Stamps que no muestre todas las camisetas (TShirts). (S1) Mario
 
 Best Sales : Ajustar la funcionalidad para que se relacione con el carrito de compras.
 
-Al hacer click sobre una estampa de la galeria debe presentar la página del detalle de la misma. (S1)
+Al hacer click sobre una estampa de la galeria debe presentar la página del detalle de la misma. (S1) David S
 
 Crear un nuevo botón que presente las best stamps.
 
-Error: en los grids a veces se muestran espacios en donde deberia ir una imagen de una estampa. Por ejemplo, si la fila es de 3 estampas entonces a veces solo se muestra una imagen, o a veces solo dos, o a veces solo una, en vez de mostrarse las 3 imagenes en la fila. (S1)
+Error: en los grids a veces se muestran espacios en donde deberia ir una imagen de una estampa. Por ejemplo, si la fila es de 3 estampas entonces a veces solo se muestra una imagen, o a veces solo dos, o a veces solo una, en vez de mostrarse las 3 imagenes en la fila. (S1) Mario
 
 Asociar carrito de compras correctamente 
 
-Agregar estilos al filtro por categorías (S1)
+Agregar estilos al filtro por categorías (S1) David P
