@@ -10,6 +10,7 @@
 |R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
 |R043 Agencia: Los artistas deben poder registrar su trayectoria|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
 
+
 Reqs:
 
 Paginacion.
@@ -23,6 +24,8 @@ Error: en stamps se ve el detalle de un stamp, pero mas abajo sale la galeria y 
 Error: en los grids a veces se muestran espacios en donde deberia ir una imagen de una estampa. Por ejemplo, si la fila es de 3 estampas entonces a veces solo se muestra una imagen, o a veces solo dos, o a veces solo una, en vez de mostrarse las 3 imagenes en la fila.
 
 Error: home, ir a stamp, best stamp, y en el buscador el filtro no esta funcionando y cuando salen las imagenes de la busqueda el link que lleva al detail de la estampa no esta funcionando.
+
+Error: TShirt, cuando se crea una saca un error de 401 unauthorized.
 
 
 
