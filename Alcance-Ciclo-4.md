@@ -1,5 +1,5 @@
 # Alcance Ciclo 4
-### fsdfsdf
+
 Para este ciclo se han definido las siguientes mejoras generales en la aplicacion de las estampas, de acuerdo a las siguientes categorias:
 
 
@@ -9,6 +9,7 @@ Para este ciclo se han definido las siguientes mejoras generales en la aplicacio
 
 3. Culminación de los requerimientos planteados, junto con su integración, pruebas y mejoras identificadas en el estudio de usabilidad.
 
+# Listado de Requerimientos
 
 - Agencia: Los artistas deben poder registrar su trayectoria.
 
