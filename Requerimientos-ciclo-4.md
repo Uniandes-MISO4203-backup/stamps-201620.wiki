@@ -50,6 +50,10 @@ Hito Semana 3: Culminación de los requerimientos planteados, junto con su integ
 |R041 Los artistas registran sus estampas en este sitio para que puedan ser vistas. Al iniciar sesión como artista, la navegabilidad debe permitir crear directamente la estampa.|Pendiente semana 2|Mario Hernandez||user1, Password1|
 |R043 Agencia: Los artistas deben poder registrar su trayectoria|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|Pendiente Ciclo 4|
 
+|R036 Debe tener la información de calificación y de comentarios de otros usuarios|Pendiente semana 2|German Chica||user1, Password1|
+
+|R036 Debe tener la información de calificación y de comentarios de otros usuarios|Pendiente semana 2|German Chica||user1, Password1|
+
 
 Reqs:
 
