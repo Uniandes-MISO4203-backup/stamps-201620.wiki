@@ -1,5 +1,13 @@
 # Alcance Ciclo 4
 
+Para este ciclo se han definido las siguientes mejoras generales en la aplicacion de las estampas, de acuerdo a las siguientes categorias:
+
+
+1. Mejorar la presentación gráfica de la aplicación.
+2. Incremetar la funcionalidad de la aplicación mediante nuevos requerimientos.
+3. Culminación de los requerimientos planteados, junto con su integración, pruebas y mejoras identificadas en el estudio de usabilidad.
+
+
 - Agencia: Los artistas deben poder registrar su trayectoria.
 
 - Agregar paginación para la vista de tienda.
@@ -27,10 +35,3 @@
 - Crear un nuevo botón que presente las best stamps.
 
 - Relacionar la tienda con el carrito de compras y poder comprar.
-
-
-Hito Semana 1: Mejorar la presentación gráfica de la aplicación. Se encuentra compuesto por los siguientes requerimientos:
-
-Hito Semana 2: Incremetar la funcionalidad de la aplicación mediante los siguientes requerimientos:.
-
-Hito Semana 3: Culminación de los requerimientos planteados, junto con su integración, pruebas y mejoras identificadas en el estudio de usabilidad.
