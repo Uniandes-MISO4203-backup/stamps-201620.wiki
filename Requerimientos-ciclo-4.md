@@ -59,11 +59,11 @@ Hito Semana 3: Culminación de los requerimientos planteados, junto con su integ
 
 Reqs:
 
-Best Sales : Ajustar la funcionalidad para que se relacione con el carrito de compras.
+1 Best Sales : Ajustar la funcionalidad para que se relacione con el carrito de compras. Complicado, para semana 3. Juan Carlos Arias.
 
-Crear un nuevo botón que presente las best stamps.
+2 Crear un nuevo botón que presente las best stamps. Semana 3, Juan Carlos Arias.
 
-Asociar carrito de compras correctamente 
+3 Relacionar la tienda con el carrito de compras y poder comprar. Semana 3, Juan Carlos Arias.
 
 Hito Semana 1: Mejorar la presentación gráfica de la aplicación. Se encuentra compuesto por los siguientes requerimientos:
 
