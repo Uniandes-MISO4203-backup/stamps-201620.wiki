@@ -56,16 +56,17 @@ Hito Semana 3: Culminación de los requerimientos planteados, junto con su integ
 |R036 Agregar estilos al filtro por categorías|Pendiente semana 1|David Paniagua||user1, Password1|
 
 
+
 Reqs:
+
 Best Sales : Ajustar la funcionalidad para que se relacione con el carrito de compras.
+
 Crear un nuevo botón que presente las best stamps.
+
 Asociar carrito de compras correctamente 
 
 Hito Semana 1: Mejorar la presentación gráfica de la aplicación. Se encuentra compuesto por los siguientes requerimientos:
 
-
 Hito Semana 2: Incremetar la funcionalidad de la aplicación mediante los siguientes requerimientos:.
 
-
 Hito Semana 3: Culminación de los requerimientos planteados, junto con su integración, pruebas y mejoras identificadas en el estudio de usabilidad.
-
