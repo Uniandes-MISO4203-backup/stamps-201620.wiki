@@ -7,7 +7,7 @@ Métrica: Deuda técnica calculada por Sonar.
 Métrica: Mejorar el porcentaje de cobertura de las pruebas. 
 
 3. Cumplir con todas las tareas asignadas en el teamwork.
-Métrica: El reporte de actividades pendientes por desarrollar del ciclo cuatro no debe presentar ningún item en estado "pendiente por desarrollar"
+Métrica: El reporte de actividades pendientes por desarrollar del ciclo cuatro no debe presentar ningún item en estado "pendiente por desarrollar".
 
 4. Disminuir la desviación entre el tiempo planeado para desarrollar cada actividad versus el tiempo realmente ejecutado, de tal forma que no sea superior a un 15%.
 Métrica: El porcentaje de la desviación por actividad no debe ser superior al 15%.
