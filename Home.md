@@ -1,7 +1,3 @@
-
-> No encontré los objetivos ni métricas del ciclo 4
-
-
 # Proyecto: Stamps201620
 ## Grupo: TheArchitects
 ## Integrantes
