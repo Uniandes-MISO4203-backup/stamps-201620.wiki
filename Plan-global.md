@@ -86,14 +86,17 @@ R042 Agencia: Las estampas deben tener una  categoría (humor, naturaleza, músi
 
 ## Requerimientos Ciclo 4
 
-R036 Debe tener la información de calificación y de comentarios de otros usuarios.
-
-R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas (debe estar logeado como cliente).
-
-R038 Cuando el usuario ve su perfil, debe ver su información básica (incluyendo sus medios de pago registrados), sus direcciones de envio de comprobantes y otros, y también sus compras por este sitio y su lista de deseos.
-
-R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa o según el artista o ambas. Debe haber la opción de comprar una camiseta seleccionando el color el tamaño y con la estampa que escoge desde la galería.
-
-R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas, compradas, deseadas, calificadas, por los clientes.
-
-R043 Agencia: Los artistas deben poder registrar su trayectoria, donde han expuesto, premios, etc. Para que los usuarios puedan verla.
+R043 Agencia: Los artistas deben poder registrar su trayectoria
+R044 Agregar paginación para la vista de tienda
+R045 Hover de Stamps que no muestre todas las camisetas (TShirts)
+R046 Al hacer click sobre una estampa de la galeria debe presentar la página del detalle de la misma
+R047 Mostrar 3 imagenes de estampas por fila en la vista de tienda
+R048 Agregar estilos al filtro por categorías
+R049 Debe tener la información de calificación y de comentarios de otros usuarios
+R050 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas
+R051 Cuando el usuario ve su perfil, debe ver su información básica
+R052 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa en el carrito y la galería
+R053 Los artistas registran sus estampas en este sitio para que puedan ser vistas. Al iniciar sesión como artista, la navegabilidad debe permitir crear directamente la estampa.
+R054 Ajustar la funcionalidad para que se relacione con el carrito de compras
+R055 Crear un nuevo botón que presente las best stamps
+R056 Relacionar la tienda con el carrito de compras y poder comprar
