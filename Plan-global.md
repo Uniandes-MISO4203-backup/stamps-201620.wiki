@@ -82,8 +82,6 @@ R035 Al hacer click en la imagen debe llevarme a la información de detalle (no 
 
 R039 Crear datos iniciales de prueba (mockaro) para que cuando se ejecute la aplicación haya elementos de todos los conceptos.
 
-R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa o según el artista o ambas. Debe haber la opción de comprar una camiseta seleccionando el color el tamaño y con la estampa que escoge desde la galería.
-
 R042 Agencia: Las estampas deben tener una  categoría (humor, naturaleza, música, etc.), una descripción (tamaño),  una lista de premios. Un precio.
 
 ## Requerimientos Ciclo 4
@@ -94,30 +92,8 @@ R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a p
 
 R038 Cuando el usuario ve su perfil, debe ver su información básica (incluyendo sus medios de pago registrados), sus direcciones de envio de comprobantes y otros, y también sus compras por este sitio y su lista de deseos.
 
+R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa o según el artista o ambas. Debe haber la opción de comprar una camiseta seleccionando el color el tamaño y con la estampa que escoge desde la galería.
+
 R041 Agencia: Los artistas registran sus estampas en este sitio para que puedan ser vistas, compradas, deseadas, calificadas, por los clientes.
 
 R043 Agencia: Los artistas deben poder registrar su trayectoria, donde han expuesto, premios, etc. Para que los usuarios puedan verla.
-
-R000 Subir varias imágenes a la misma estampa
-
-R000 Agregar atributo “Popularidad” al Artista.
-
-R000 Habilitar que una estampa pueda estar conformada por varias imágenes.
-
-R000 Agregar búsqueda en el catálogo de estampas por artista.
-
-R000 Agregar búsqueda en el catálogo de estampas por popularidad del artista.
-
-R000 Agregar búsqueda en el catálogo de estampas por popularidad de la estampa.
-
-R000 Agregar búsqueda en el catálogo de estampas por calificación del artista.
-
-R000 Agregar búsqueda en el catálogo de estampas por calificación de la estampa.
-
-R000 Incluir el registro de usuarios nuevos.
-
-R000 Incluir el registro de artistas nuevos.
-
-R000 Incluir el login y logout de todos los usuarios.
-
-R000 Permitir que todos los usuarios puedan cambiar sus contraseñas.
