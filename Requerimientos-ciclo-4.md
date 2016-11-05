@@ -14,15 +14,9 @@
 |R052 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa en el carrito y la galería|Pendiente semana 2|David Paniagua||user1, Password1|
 |R053 Los artistas registran sus estampas en este sitio para que puedan ser vistas. Al iniciar sesión como artista, la navegabilidad debe permitir crear directamente la estampa.|Pendiente semana 2|Mario Hernandez||user1, Password1|
 
-
-
-Reqs:
-
-1 Best Sales : Ajustar la funcionalidad para que se relacione con el carrito de compras. Complicado, para semana 3. Juan Carlos Arias.
-
-2 Crear un nuevo botón que presente las best stamps. Semana 3, Juan Carlos Arias.
-
-3 Relacionar la tienda con el carrito de compras y poder comprar. Semana 3, Juan Carlos Arias.
+|R053 Ajustar la funcionalidad para que se relacione con el carrito de compras|Pendiente semana 3|Juan Carlos Arias||user1, Password1|
+|R054 Crear un nuevo botón que presente las best stamps|Pendiente semana 3|Juan Carlos Arias||user1, Password1|
+|R055 Relacionar la tienda con el carrito de compras y poder comprar|Pendiente semana 3|Juan Carlos Arias||user1, Password1|
 
 Hito Semana 1: Mejorar la presentación gráfica de la aplicación. Se encuentra compuesto por los siguientes requerimientos:
 
