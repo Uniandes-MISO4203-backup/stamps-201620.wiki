@@ -1,4 +1,4 @@
-## Objetivos Ciclo 4
+# Objetivos Ciclo 4
 
 1. Mantener o disminuir la deuda técnica. Actualmente se se encuentra en 5 días. 
 Métrica: Deuda técnica calculada por Sonar.
