@@ -63,12 +63,10 @@ R028 Crear vista de visualización de lista de adquiridos
 - Descripción: Implica adicionar una nueva vista y dirección en el modelo del Client, la cual se redirige y reutiliza la vista de ListItems, con el cambio de que se cargan los items correctos consumiendo el servicio REST de traer items adquiridos.
 
 R029 Interfaz gráfica
-
--Descripción: Implica integrar una plantilla bootstrap y asegurar que todos los modulos del sistema funcione de manera correcta
+- Descripción: Implica integrar una plantilla bootstrap y asegurar que todos los modulos del sistema funcione de manera correcta
 
 R030 Agregar galería a lista de deseos
-
--Descripción: Con el fin de mejorar mejorar la usabilidad y la presentación gráfica de la aplicación, se modifica la forma de presentación de elmementos en la lista de deseos para que no sea visualizada en forma de registro de solo texto, sino con la imagen de la estampa y la información relacionada, de forma similar a la galería de estámpas.
+- Descripción: Con el fin de mejorar mejorar la usabilidad y la presentación gráfica de la aplicación, se modifica la forma de presentación de elmementos en la lista de deseos para que no sea visualizada en forma de registro de solo texto, sino con la imagen de la estampa y la información relacionada, de forma similar a la galería de estámpas.
 
 ## Requerimientos Ciclo 3
 
@@ -82,8 +80,6 @@ R034 La información debe estar organizada adecuadamente pensando en el usuario 
 
 R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen).
 
-R036 Debe tener la información de calificación y de comentarios de otros usuarios.
-
 R039 Crear datos iniciales de prueba (mockaro) para que cuando se ejecute la aplicación haya elementos de todos los conceptos.
 
 R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa o según el artista o ambas. Debe haber la opción de comprar una camiseta seleccionando el color el tamaño y con la estampa que escoge desde la galería.
@@ -91,6 +87,8 @@ R040 El cliente debe tener la posibilidad de seleccionar la estampa según la ca
 R042 Agencia: Las estampas deben tener una  categoría (humor, naturaleza, música, etc.), una descripción (tamaño),  una lista de premios. Un precio.
 
 ## Requerimientos Ciclo 4
+
+R036 Debe tener la información de calificación y de comentarios de otros usuarios.
 
 R037 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas (debe estar logeado como cliente).
 
