@@ -54,7 +54,6 @@ Hito Semana 3: Culminación de los requerimientos planteados, junto con su integ
 |R036 Al hacer click sobre una estampa de la galeria debe presentar la página del detalle de la misma|Pendiente semana 1|David Saavedra||user1, Password1|
 |R036 Mostrar 3 imagenes de estampas por fila|Pendiente semana 1|Mario Hernandez||user1, Password1|
 |R036 Agregar estilos al filtro por categorías|Pendiente semana 1|David Paniagua||user1, Password1|
-|R036 Paginacion|Pendiente semana 1|Mario Hernandez||user1, Password1|
 
 
 Reqs:
