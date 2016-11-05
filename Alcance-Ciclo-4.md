@@ -4,7 +4,9 @@ Para este ciclo se han definido las siguientes mejoras generales en la aplicacio
 
 
 1. Mejorar la presentación gráfica de la aplicación.
+
 2. Incremetar la funcionalidad de la aplicación mediante nuevos requerimientos.
+
 3. Culminación de los requerimientos planteados, junto con su integración, pruebas y mejoras identificadas en el estudio de usabilidad.
 
 
