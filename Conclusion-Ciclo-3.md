@@ -128,4 +128,4 @@ La planeacion mejoro para este ciclo pero se puede mejorar aun mas con actividad
 
 ## 7. Presentacion del Producto
 
-[Presentacion Ciclo 3](https://github.com/jarias915/StampImages/blob/master/Presentacion%20Producto%20Ciclo%203%20-%20Grupo%203.pptx)
+[Presentacion Ciclo 3](https://github.com/jarias915/StampImages/blob/master/Presentacion%20Producto%20Ciclo%203%20-%20Grupo%203_Final.pptx)
