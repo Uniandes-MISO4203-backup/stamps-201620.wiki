@@ -46,13 +46,11 @@
 |R046 Al hacer click sobre una estampa de la galeria debe presentar la página del detalle de la misma|En proceso|David Saavedra||Nov 1|
 |R047 Mostrar 3 imagenes de estampas por fila en la vista de tienda|En proceso|Mario Hernandez||Nov 1|
 |R048 Agregar estilos al filtro por categorías|En proceso|David Paniagua||Nov 1|
-
-|R049 Debe tener la información de calificación y de comentarios de otros usuarios|Pendiente semana 2|German Chica||user1, Password1|
-|R050 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas|Pendiente semana 2|Juan Carlos Arias||user1, Password1|
-|R051 Cuando el usuario ve su perfil, debe ver su información básica|Pendiente semana 2|David Saavedra||user1, Password1|
-|R052 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa en el carrito y la galería|Pendiente semana 2|David Paniagua||user1, Password1|
-|R053 Los artistas registran sus estampas en este sitio para que puedan ser vistas. Al iniciar sesión como artista, la navegabilidad debe permitir crear directamente la estampa.|Pendiente semana 2|Mario Hernandez||user1, Password1|
-
-|R054 Ajustar la funcionalidad para que se relacione con el carrito de compras|Pendiente semana 3|Juan Carlos Arias||user1, Password1|
-|R055 Crear un nuevo botón que presente las best stamps|Pendiente semana 3|Juan Carlos Arias||user1, Password1|
-|R056 Relacionar la tienda con el carrito de compras y poder comprar|Pendiente semana 3|Juan Carlos Arias||user1, Password1|
+|R049 Debe tener la información de calificación y de comentarios de otros usuarios|En proceso|German Chica||Nov 8|
+|R050 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas|En proceso|Juan Carlos Arias||Nov 8|
+|R051 Cuando el usuario ve su perfil, debe ver su información básica|En proceso|David Saavedra||Nov 8|
+|R052 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa en el carrito y la galería|En proceso|David Paniagua||Nov 8|
+|R053 Los artistas registran sus estampas en este sitio para que puedan ser vistas. Al iniciar sesión como artista, la navegabilidad debe permitir crear directamente la estampa.|En proceso|Mario Hernandez||Nov 8|
+|R054 Ajustar la funcionalidad para que se relacione con el carrito de compras|En proceso|Juan Carlos Arias||Nov 15|
+|R055 Crear un nuevo botón que presente las best stamps|En proceso|Juan Carlos Arias||Nov 15|
+|R056 Relacionar la tienda con el carrito de compras y poder comprar|En proceso|Juan Carlos Arias||Nov 15|
