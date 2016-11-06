@@ -1,10 +1,10 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R043 |
-|Nombre caso de uso:| Create an account |
-|Autor: | MISO 4203 |
-|Actor:| Artist, Client|
-|Resumen:| El actor crea una cuenta en la aplicación |
+|Nombre caso de uso:| Los artistas deben poder registrar su trayectoria |
+|Autor: | Juan Carlos Arias Ramirez |
+|Actor:| Artist |
+|Resumen:| El actor registra la trayectoria en la aplicación |
 |Precondición: | El usuario debe llenar todos los campos del formulario de registro |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login. |
 |                        | 2. EL usuario selecciona la opción de _Create account_ el formulario de registro se despliega. |
