@@ -36,9 +36,9 @@
 |R032 Banner y Footer [Caso de Uso](R032 Caso de Uso)|Implementado|Juan Carlos Arias|OK|Oct 10 2016|
 |R033 Vistas de adquisiciones, artistas reseñados, estampas resaltadas [Caso de Uso](R033 Caso de Uso)|Implementado|David Saavedra|OK|Oct 10 2016|
 |R034 Información organizada adecuadamente pensando en el usuario que va a comprar una camiseta estampada [Caso de Uso](R034 Caso de Uso)|Implementado|Mario Hernandez|OK|Oct 10 2016|
-|R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen) [Caso de Uso](R035 Caso de Uso)|En Proceso|German Chica||Oct 10 2016|
-|R039 Crear datos iniciales de prueba (mockaro) [Caso de Uso](R039 Caso de Uso)|OK|David Paniagua||Oct 10 2016|
-|R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa [Caso de Uso](R040 Caso de Uso)|OK|David Paniagua||Oct 10 2016|
-|R042 : Las estampas deben tener una  categoría [Caso de Uso](R042 Caso de Uso)|OK|David Paniagua||Oct 10 2016|
+|R035 Al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen) [Caso de Uso](R035 Caso de Uso)|Implementado|German Chica||Oct 10 2016|
+|R039 Crear datos iniciales de prueba (mockaro) [Caso de Uso](R039 Caso de Uso)|Implementado|David Paniagua|OK|Oct 10 2016|
+|R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa [Caso de Uso](R040 Caso de Uso)|Implementado|David Paniagua|OK|Oct 10 2016|
+|R042 Las estampas deben tener una  categoría [Caso de Uso](R042 Caso de Uso)|Implementado|David Paniagua|OK|Oct 10 2016|
 
 
