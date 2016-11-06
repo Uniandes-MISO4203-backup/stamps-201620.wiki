@@ -16,10 +16,3 @@
 |R054 Ajustar la funcionalidad para que se relacione con el carrito de compras|Pendiente semana 3|Juan Carlos Arias||user1, Password1|
 |R055 Crear un nuevo botón que presente las best stamps|Pendiente semana 3|Juan Carlos Arias||user1, Password1|
 |R056 Relacionar la tienda con el carrito de compras y poder comprar|Pendiente semana 3|Juan Carlos Arias||user1, Password1|
-
-
-Hito Semana 1: Mejorar la presentación gráfica de la aplicación. Se encuentra compuesto por los siguientes requerimientos:
-
-Hito Semana 2: Incremetar la funcionalidad de la aplicación mediante los siguientes requerimientos:.
-
-Hito Semana 3: Culminación de los requerimientos planteados, junto con su integración, pruebas y mejoras identificadas en el estudio de usabilidad.
