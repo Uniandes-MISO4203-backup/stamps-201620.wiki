@@ -6,7 +6,7 @@ Mejorar la presentación gráfica de la aplicación.
 
 ### Hito Semana 2 - Noviembre 2 a Noviembre 8
 
-Incremetar la funcionalidad de la aplicación mediante los nuevos requerimientos del ciclo 4.
+Incrementar la funcionalidad de la aplicación mediante los nuevos requerimientos del ciclo 4.
 
 ### Hito Semana 3 - Noviembre 9 a Noviembre 15
 
