@@ -11,7 +11,7 @@ Para este ciclo se han definido las siguientes mejoras generales en la aplicacio
 
 # Listado de Requerimientos
 
-- Agencia: Los artistas deben poder registrar su trayectoria.
+- Los artistas deben poder registrar su trayectoria.
 
 - Agregar paginación para la vista de tienda.
 
