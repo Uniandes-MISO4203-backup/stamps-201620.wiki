@@ -9,7 +9,7 @@ Cada uno realizo esta actividad individualmente.
 ## 3. Métricas de producto
 
 
-MARIO VOLVER A ACTUALIZAR ESTOS DATOS CON LO DEL CICLO 4
+**MARIO VOLVER A ACTUALIZAR ESTOS DATOS CON LO DEL CICLO 4**
 
 
 [[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar3/1.PNG|alt=octocat]]
@@ -33,13 +33,13 @@ MARIO VOLVER A ACTUALIZAR ESTOS DATOS CON LO DEL CICLO 4
 * Porcentaje de cubrimiento de pruebas: 77.5%
 
 
-JUAN CARLOS REPORTAR ACA LO DE LOS COSTOS DE CALIDAD
+**JUAN CARLOS REPORTAR ACA LO DE LOS COSTOS DE CALIDAD**
 
 
 ## 4. Métricas de proceso
 
 
-JUAN CARLOS VOLVER A ACTUALIZAR ESTOS DATOS CON LO DEL CICLO 4
+**JUAN CARLOS VOLVER A ACTUALIZAR ESTOS DATOS CON LO DEL CICLO 4**
 
 
 [Estimacion y Valor Ganado](https://github.com/jarias915/StampImages/blob/master/Estimaci%C3%B3n%20Actividades%20-%20Valor%20Ganado%20-%20STAMPS.xlsx)
@@ -117,7 +117,7 @@ JUAN CARLOS VOLVER A ACTUALIZAR ESTOS DATOS CON LO DEL CICLO 4
 
 ### Reflexion sobre control de cambios
 
-pendiente.
+**pendiente**.
 
 ### Reflexion sobre trazabilidad de los requerimientos
 
@@ -125,22 +125,26 @@ Se han seguido las herramientas como la matriz de requerimientos, el plan global
 
 ### Reflexion sobre programacion de las pruebas
 
-pendiente.
+**pendiente**.
 
 ### Reflexion Estrella de Mar Grupal
 
 
-JUAN CARLOS PENDIENTE HACER Y SUBIR NUEVA IMAGEN DE LA ESTRELLA GRUPAL
+**JUAN CARLOS PENDIENTE HACER Y SUBIR NUEVA IMAGEN DE LA ESTRELLA GRUPAL**
 
 
 ![estrella de mar](https://github.com/jarias915/StampImages/blob/master/EstrelladeMarCiclo3.jpg)
 
 ## 6. Lecciones aprendidas y aspectos de mejora generales del equipo, de los individuos y del curso
 
+**PENDIENTE**
+
 1. Constante comunicacion del equipo.
 2. Hacer aun todavia mas uso del TeamWork y seguir haciendo el registro de tiempos usados de las actividades.
 3. Constante revision de los requerimientos y de las metricas de SonarQube.
 
 ## 7. Presentacion del Producto
+
+**PENDIENTE**
 
 [Presentacion Ciclo 4](https://github.com/jarias915/StampImages/blob/master/Presentacion%20Producto%20Ciclo%203%20-%20Grupo%203_Final.pptx)
