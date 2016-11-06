@@ -1,14 +1,13 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R043 |
-|Nombre caso de uso:| Los artistas deben poder registrar su trayectoria |
+|Nombre caso de uso:| Los artistas deben poder registrar su trayectoria (Artistic Career) |
 |Autor: | Juan Carlos Arias Ramirez |
-|Actor:| Artist |
-|Resumen:| El actor registra la trayectoria en la aplicación |
-|Precondición: | El usuario debe llenar todos los campos del formulario de registro |
-|Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login. |
-|                        | 2. EL usuario selecciona la opción de _Create account_ el formulario de registro se despliega. |
-|                        | 3. El usuario digita su información seleccionando la opción de rol y da continuidad a la validación del registro. |
-|                        | 4. La cuenta ha sido creada en la aplicación |
-|Postcondición:| Se puede acceder a la aplicación con el caso de uso R001 |
+|Actor:| Admin, Artist |
+|Resumen:| El actor agrega el atributo trayectoria a los campos del artista |
+|Precondición: | El usuario debe llenar todos los campos del formulario de registro de estampas |
+|Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login.|
+|                        | 2. El usuario selecciona la opción Artist del menu de navegacion.|
+|                        | 3. En la lista de artistas el usuario da click en el boton Edit para modificar los campos de la estampa, incluyendo el campo "Artistic Career". |
+|Postcondición:|El campo "Artistic Career" se agrego a los campos del artista|
 |Caminos de excepción: ||
