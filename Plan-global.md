@@ -86,7 +86,7 @@ R042 Agencia: Las estampas deben tener una  categoría (humor, naturaleza, músi
 
 ## Requerimientos Ciclo 4
 
-R043 Agencia: Los artistas deben poder registrar su trayectoria.
+R043 Los artistas deben poder registrar su trayectoria.
 
 R044 Agregar paginación para la vista de tienda.
 
