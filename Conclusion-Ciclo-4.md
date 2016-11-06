@@ -8,7 +8,9 @@ Cada uno realizo esta actividad individualmente.
 
 ## 3. Métricas de producto
 
+
 MARIO VOLVER A ACTUALIZAR ESTOS DATOS CON LO DEL CICLO 4
+
 
 [[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar3/1.PNG|alt=octocat]]
 * Las vulnerabilidades no han aumentado con los cambios en el codigo
@@ -30,11 +32,15 @@ MARIO VOLVER A ACTUALIZAR ESTOS DATOS CON LO DEL CICLO 4
 
 * Porcentaje de cubrimiento de pruebas: 77.5%
 
+
 JUAN CARLOS REPORTAR ACA LO DE LOS COSTOS DE CALIDAD
+
 
 ## 4. Métricas de proceso
 
+
 JUAN CARLOS VOLVER A ACTUALIZAR ESTOS DATOS CON LO DEL CICLO 4
+
 
 [Estimacion y Valor Ganado](https://github.com/jarias915/StampImages/blob/master/Estimaci%C3%B3n%20Actividades%20-%20Valor%20Ganado%20-%20STAMPS.xlsx)
 
@@ -123,7 +129,9 @@ pendiente.
 
 ### Reflexion Estrella de Mar Grupal
 
+
 JUAN CARLOS PENDIENTE HACER Y SUBIR NUEVA IMAGEN DE LA ESTRELLA GRUPAL
+
 
 ![estrella de mar](https://github.com/jarias915/StampImages/blob/master/EstrelladeMarCiclo3.jpg)
 
