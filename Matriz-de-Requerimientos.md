@@ -40,7 +40,7 @@
 |R039 Crear datos iniciales de prueba (mockaro) [Caso de Uso](R039 Caso de Uso)|Implementado|David Paniagua|OK|Oct 10 2016|
 |R040 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa [Caso de Uso](R040 Caso de Uso)|Implementado|David Paniagua|OK|Oct 10 2016|
 |R042 Las estampas deben tener una  categoría [Caso de Uso](R042 Caso de Uso)|Implementado|David Paniagua|OK|Oct 10 2016|
-|R043 Agencia: Los artistas deben poder registrar su trayectoria|En proceso|Juan Carlos Arias||Nov 1|
+|R043 Agencia: Los artistas deben poder registrar su trayectoria [Caso de Uso](R043 Caso de Uso)|En proceso|Juan Carlos Arias||Nov 1|
 |R044 Agregar paginación para la vista de tienda|En proceso|Mario Hernandez||Nov 1|
 |R045 Hover de Stamps que no muestre todas las camisetas (TShirts)|En proceso|Mario Hernandez||Nov 1|
 |R046 Al hacer click sobre una estampa de la galeria debe presentar la página del detalle de la misma|En proceso|David Saavedra||Nov 1|
