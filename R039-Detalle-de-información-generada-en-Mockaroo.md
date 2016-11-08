@@ -20,7 +20,7 @@ Este requerimiento consiste en asegurar que tras el despliegue de la aplicación
 |Postcondición:| Se puede acceder a la aplicación con el caso de uso R001 |
 |Caminos de excepción: ||
 
-| || |
+| || 
 |------------------|------------|-------------------------------------------|
 ||Campo|Tipo de datos|Reglas de información generada|
 |ID|Numérico|Se genera un número único, consecutivo, iniciando en 1, utilizando el parámetro Row Number de Mockaro|
