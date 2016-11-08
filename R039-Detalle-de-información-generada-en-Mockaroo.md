@@ -4,7 +4,7 @@ Este requerimiento consiste en asegurar que tras el despliegue de la aplicación
 
 ## Artistentity
 
-|  | |
+|  
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R039 |
 |Nombre caso de uso:| Create an account |
