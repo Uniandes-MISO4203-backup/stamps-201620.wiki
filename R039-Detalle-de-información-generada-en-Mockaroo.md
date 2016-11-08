@@ -48,3 +48,23 @@ Este requerimiento consiste en asegurar que tras el despliegue de la aplicación
 |PRICE|Number|Para establecer el precio en Dolares de la estampa se utiliza el parámetro Number de Mockaroo, en un rango entre 5 y 50|
 |QUALIFICATION|Number|Corresponde a la calificación dada por los clientes a la estampa. Se genera utilizando el parámetro Number de Mockaroo, en un rango entre 1 y 5.|
 ARTIST_ID|Number|Este es una llave foránea de la entidad ArtistEntity. Para generar su contenido se descargó la información generada para la entidad ArtistEntity y posteriormente, se creó un DataSet cargando el archivo generado. Esto se hace para establecer una relación entre la estampa y el artista.||
+
+## STAMPENTITY_CATEGORYENTITY
+
+| || |
+|------------------|------------|-------------------------------------------|
+|**Campo**|**Tipo de datos**|**Reglas de información generada**|
+|STAMPENTITY_ID|Numérico|Corresponde a una llave foránea de la entidad StampEntity. Para generarlo se utilizó el parámetro DataSet Column de Mockaroo, creando un dataset con los datos descargados de la entidad StampEntity.|
+|CATEGORYENTITY_ID|Numérico|Corresponde a una llave foránea de la entidad CategoryEntity. Para generarlo se utilizó el parámetro DataSet Column de Mockaroo, creando un dataset con los datos descargados de la entidad CategoryEntity.||
+
+## TSHIRTENTITY
+
+| || |
+|------------------|------------|-------------------------------------------|
+|**Campo**|**Tipo de datos**|**Reglas de información generada**|
+|ID|Numérico|Se genera un número único, consecutivo, iniciando en 1, utilizando el parámetro Row Number de Mockaro|
+|COLOR|String|Hace referencia al color de la camiseta. Para generarlo se utilizó el parámetro Color de Mockaroo|
+|MATERIAL|String|Para generar información más fácil de comprender y relacionada con el contenido real de la entidad, se utilizó el parámetro Custom List, definiéndolo con una lista de materiales comunes de camisetas e indicando que su asignación debía realizarse de forma aleatoria|
+|NAME|String|Corresponde al nombre de la camiseta. Para generarlo se utilizó el parámetro App Name para obtener un nombre más real.|
+|PRICE|Numeric|Considerando que el campo es numérico, se utilizó como parámetro de generación en Mockaroo, el Number, con un rango entre 1 y 100 ya que Money se genera con el signo de Pesos, lo cual impediría que coincidiera con el tipo de datos.| 
+|SIZE|String|Corresponde a la talla de la camiseta. Se genera utilizando el parámetro Shirt size de Mockaroo||
