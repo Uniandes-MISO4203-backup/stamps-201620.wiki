@@ -5,8 +5,7 @@ Este requerimiento consiste en asegurar que tras el despliegue de la aplicación
 ## Artistentity
 
 
-
-|------------------|------------|-------------------------------------------|
+| || |
 |Campo|Tipo de datos|Reglas de información generada|
 |ID|Numérico|Se genera un número único, consecutivo, iniciando en 1, utilizando el parámetro Row Number de Mockaro|
 |ADDRESS|String|Dirección de residencia/correspondencia del artista. Se genera utilizando el parámetro Street Address de Mockaroo|
