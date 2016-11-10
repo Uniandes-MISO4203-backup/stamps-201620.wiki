@@ -3,10 +3,10 @@
 |Req |Estado |Desarrollado por |Descripción |Tipo de Usuario que ejecuta |
 |---------|--------|------------|------|------|
 |R043 Los artistas deben poder registrar su trayectoria|Finalizado|Juan Carlos Arias|OK|user1, Password1|
-|R044 Agregar paginación para la vista de tienda|Pendiente|Mario Hernandez||user1, Password1|
-|R045 Hover de Stamps que no muestre todas las camisetas (TShirts)|Pendiente|Mario Hernandez||user1, Password1|
+|R044 Agregar paginación para la vista de tienda|Finalizado|Mario Hernandez|OK|user1, Password1|
+|R045 Hover de Stamps que no muestre todas las camisetas (TShirts)|Finalizado|Mario Hernandez|OK|user1, Password1|
 |R046 Al hacer click sobre una estampa de la galeria debe presentar la página del detalle de la misma|Pendiente|David Saavedra||user1, Password1|
-|R047 Mostrar 3 imagenes de estampas por fila en la vista de tienda|Pendiente|Mario Hernandez||user1, Password1|
+|R047 Mostrar 3 imagenes de estampas por fila en la vista de tienda|Finalizado|Mario Hernandez|OK|user1, Password1|
 |R048 Agregar estilos al filtro por categorías|Finalizado|David Paniagua|OK|user1, Password1|
 |R049 Debe tener la información de calificación y de comentarios de otros usuarios|Pendiente|German Chica||user1, Password1|
 |R050 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas|Pendiente|Juan Carlos Arias||user1, Password1|
