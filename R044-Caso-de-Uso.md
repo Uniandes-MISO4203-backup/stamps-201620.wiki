@@ -1,14 +1,13 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R044 |
-|Nombre caso de uso:| Create an account |
+|Nombre caso de uso:| Navigate store through pagination|
 |Autor: | MISO 4203 |
-|Actor:| Artist, Client|
-|Resumen:| El actor crea una cuenta en la aplicación |
-|Precondición: | El usuario debe llenar todos los campos del formulario de registro |
-|Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login. |
-|                        | 2. EL usuario selecciona la opción de _Create account_ el formulario de registro se despliega. |
-|                        | 3. El usuario digita su información seleccionando la opción de rol y da continuidad a la validación del registro. |
-|                        | 4. La cuenta ha sido creada en la aplicación |
-|Postcondición:| Se puede acceder a la aplicación con el caso de uso R001 |
+|Actor:| Artist, Client, Admin, Invited|
+|Resumen:| El usuario ingresa al sitio web y puede explorar las estampas disponibles en la tienda por medio de paginacion |
+|Precondición: | N/A |
+|Curso básico de eventos:| 1. El usuario ingresa a la aplicación |
+|                        | 2. EL usuario se dirige a la tienda |
+|                        | 3. El usuario explora toda la tienda mediante los controles de paginacion |
+|Postcondición:| N/A |
 |Caminos de excepción: ||
