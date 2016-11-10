@@ -1,22 +1,15 @@
-1. Sí el equipo no tiene un entendimiento suficiente sobre la arquitectura y las tecnologías del proyecto, entonces habrá retrasos, mala calidad en lo que se entrega y poca motivación del equipo.
+1. El equipo no logra implementar satisfactoriamente todos los requerimientos solicitados por el cliente entonces el aplicativo no tendrá todas las funcionalidades deseadas y se tendrá un sistema que no cumple con los criterios de funcionalidad mínima y de calidad del producto.
+Plan de mitigación
+- Revisar la planeación de cada una de las actividades necesarias para lograr la implementación exitosa de todos los requerimientos faltantes, determinando las actividades que se encuentran retrasadas o subestimadas y enfocando todos los recursos de tiempo y personal para conseguir terminarlas a tiempo. 
+- Revisar detalladamente cada uno de los requerimientos exigidos por el cliente, desde los que se comienzan a realizar hasta aquellos que no se han implementado correcta o completamente, asegurándose mediante este proceso que toda la funcionalidad pedida por el cliente se haya implementado plenamente.
 
-**Acciones de mitigación:**
-*Comenzar a estudiar la aplicación, generando el respectivo documento que especifique y explique en detalle la arquitectura del proyecto de manera que sea entendible para todos los miembros del equipo y tengan la posibilidad de aprender cómo funciona (su estructura e implementación). 
+2. El equipo no realiza una correcta planeación del tiempo y las actividades correspondientes al ciclo respectivo entonces el proceso de desarrollo del software se verá afectado y por lo tanto algunas de las actividades planeadas en la fase de pruebas o incluso de implementación no serán realizadas.
+ Plan de mitigación
+- Evaluar la planificación realizada, al comienzo y durante el ciclo correspondiente, para determinar si los tiempos y las actividades planeadas están correctamente ajustadas de manera que la planificación en cada una de las semanas restantes pueda ser modificada para ajustarse mejor a la cantidad de trabajo faltante.  
+- Realizar reuniones semanales para observar el desempeño de cada uno de los miembros del equipo y determinar si hay retrasos en alguno de ellos, modificando la planificación realizada hasta el momento para ajustarse a estas eventualidades y tomar decisiones que permitan corregir el retraso detectado.
 
-*Generar la documentación necesaria de las tecnologías que serán utilizadas en el desarrollo del proyecto para que los miembros del equipo puedan aprender a usarlas e implementarlas.
-
-
-2. Si el equipo no entiende los requerimientos, entonces se desarrollará una aplicación de mala calidad porque no va a satisfacer los requerimientos del cliente y todo el trabajo se perderá.
-
-**Acciones de mitigación:**
-*Realizar un adecuado proceso de levantamiento y especificación de los requerimientos solicitados por el cliente para que sean correctamente entendidos por el equipo de trabajo que los implementará, haciendo énfasis en lograr la mayor y mejor funcionalidad posible.
-
-*Generar todos los documentos y artefactos necesarios para lograr la correcta especificación de los requerimientos enfocándose en lograr una funcionalidad en el aplicativo que proporcione la mayor satisfacción del cliente.
-
-
-3. Si el equipo no trabaja de manera organizada y coordinada, entonces: el proyecto no cumplirá los requerimientos, tendrá retrasos importantes, mala calidad y el equipo no estará motivado. 
-
-**Acciones de mitigación:**
-*Planificar la manera en que el equipo organizará y coordinará cada una de las actividades necesarias para el desarrollo del proyecto, determinando con antelación cuando realizar las reuniones, los medios a utilizar para contactarse (whatsapp, email, celular…), que medios se usarán para coordinar y facilitar el trabajo en equipo (github, google drive, hangout,…), medidas alternativas que se implementarán en caso de presentarse problemas con miembros del equipo y todos aquellos aspectos del proyecto que necesiten coordinarse.
-
-*Generar el plan para gestionar los recursos humanos del proyecto, estableciendo roles y responsabilidades, y  estudiando y estableciendo las competencias y los conocimientos que tiene cada uno de los miembros del equipo de trabajo para de esta manera determinar que actividades y responsabilidades son más adecuadas para el, estableciendo quienes requieren algún tipo de tutoría y aquellos que pueden brindarla. 
+3. El equipo no tiene el tiempo suficiente para realizar todas las actividades propuestas desde el comienzo, durante o al finalizar el ciclo debido a que se propuso modificaciones muy complejas o largas o porque se presentaron eventualidades entonces el aplicativo tendrá características no solicitadas por el cliente y le faltarán funcionalidades exigidas por éste último.
+Plan de mitigación
+- Priorizar las actividades a realizar enfocándose en terminar primero los requerimientos funcionales más importantes y luego aquellos de menor importancia, asegurándose de que lo implementado cumpla con la funcionalidad mínima exigida por el cliente, y dejando para el final los requerimientos no funcionales y aquellos que le dan valor o calidad al aplicativo entregado.
+- Generar una versión preliminar del aplicativo que cumpla con todos los requerimientos mínimos exigidos por el cliente, para asegurar una entrega viable del producto que cumpla con lo mínimo esperado y pactado.
+- Establecer un plan de contingencia que debe planificarse y crearse por lo menos 2 días antes del plazo de entrega que permita reorganizar todos los recursos disponibles tanto en las actividades asignadas como el tiempo disponible para hacerlas de manera que se reduzcan la complejidad del requerimiento y la cantidad de actividades necesarias para terminarlo o se asignen más personas para terminar aquellos requerimientos que se encuentran retrasados.
