@@ -12,7 +12,7 @@
 
 3. El equipo no tiene el tiempo suficiente para realizar todas las actividades propuestas desde el comienzo, durante o al finalizar el ciclo debido a que se propuso modificaciones muy complejas o largas o porque se presentaron eventualidades entonces el aplicativo tendrá características no solicitadas por el cliente y le faltarán funcionalidades exigidas por éste último.
 
-**Plan de mitigación: **
+**Plan de mitigación:**
 - Priorizar las actividades a realizar enfocándose en terminar primero los requerimientos funcionales más importantes y luego aquellos de menor importancia, asegurándose de que lo implementado cumpla con la funcionalidad mínima exigida por el cliente, y dejando para el final los requerimientos no funcionales y aquellos que le dan valor o calidad al aplicativo entregado.
 - Generar una versión preliminar del aplicativo que cumpla con todos los requerimientos mínimos exigidos por el cliente, para asegurar una entrega viable del producto que cumpla con lo mínimo esperado y pactado.
 - Establecer un plan de contingencia que debe planificarse y crearse por lo menos 2 días antes del plazo de entrega que permita reorganizar todos los recursos disponibles tanto en las actividades asignadas como el tiempo disponible para hacerlas de manera que se reduzcan la complejidad del requerimiento y la cantidad de actividades necesarias para terminarlo o se asignen más personas para terminar aquellos requerimientos que se encuentran retrasados.
