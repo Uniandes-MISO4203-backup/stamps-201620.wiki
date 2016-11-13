@@ -28,3 +28,5 @@ El equipo no tiene el tiempo suficiente para realizar todas las actividades prop
 
 - Generar una versión preliminar del aplicativo que cumpla con todos los requerimientos mínimos exigidos por el cliente, para asegurar una entrega viable del producto que cumpla con lo mínimo esperado y pactado.
 - Establecer un plan de contingencia que debe planificarse y crearse por lo menos 2 días antes del plazo de entrega que permita reorganizar todos los recursos disponibles tanto en las actividades asignadas como el tiempo disponible para hacerlas de manera que se reduzcan la complejidad del requerimiento y la cantidad de actividades necesarias para terminarlo o se asignen más personas para terminar aquellos requerimientos que se encuentran retrasados.
+
+**Nota: Los riesgos tambien han quedado registrados en el TeamWork.**
