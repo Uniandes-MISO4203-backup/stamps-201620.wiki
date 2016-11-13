@@ -32,8 +32,9 @@ Cada uno realizo esta actividad individualmente.
 
 * Porcentaje de cubrimiento de pruebas: 77.5%
 
+* Conclusion Costos de Calidad:
 
-**JUAN CARLOS REPORTAR ACA LO DE LOS COSTOS DE CALIDAD**
+![Costos de Calidad](https://github.com/jarias915/StampImages/blob/master/Costos%20de%20Calidad.jpg)
 
 
 ## 4. Métricas de proceso
