@@ -40,24 +40,21 @@ Cada uno realizo esta actividad individualmente.
 ## 4. Métricas de proceso
 
 
-**JUAN CARLOS VOLVER A ACTUALIZAR ESTOS DATOS CON LO DEL CICLO 4**
+[Estimacion y Valor Ganado](https://github.com/jarias915/StampImages/blob/master/Estimaci%C3%B3n%20Actividades%20-%20Valor%20Ganado%20-%20STAMPS%20-%20Ciclo%204.xlsx)
 
+![valor ganado planeacion](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneacionCiclo4.jpg)
 
-[Estimacion y Valor Ganado](https://github.com/jarias915/StampImages/blob/master/Estimaci%C3%B3n%20Actividades%20-%20Valor%20Ganado%20-%20STAMPS.xlsx)
+![valor ganado real](https://github.com/jarias915/StampImages/blob/master/ValorGanadoRealCiclo4.jpg)
 
-![valor ganado planeacion](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneacion.jpg)
+![valor ganado planeado vs ganado](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneadoVsGanadoCiclo4.jpg)
 
-![valor ganado real](https://github.com/jarias915/StampImages/blob/master/ValorGanadoReal.jpg)
-
-![valor ganado planeado vs ganado](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneadoVsGanado.jpg)
-
-![valor ganado planeado vs estimado](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneadoVsEstimado.jpg)
+![vaor ganado planeado vs estimado](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneadoVsEstimadoCiclo4.jpg)
 
 **Productividad del equipo Ciclo 2:** 128 horas para 176 puntos de funcion.
 
 **Productividad del equipo Ciclo 3:** 87 horas para 100 puntos de funcion.
 
-[Estimacion con Regresion](https://github.com/jarias915/StampImages/blob/master/HistoricosPuntosFuncionProyectosSimilaresSTAMPS.xlsx)
+[Estimacion con Regresion](https://github.com/jarias915/StampImages/blob/master/HistoricosPuntosFuncionProyectosSimilaresSTAMPSCiclo4.xlsx)
 
 ## 5. Reflexión estrella de mar individual y grupal
 
