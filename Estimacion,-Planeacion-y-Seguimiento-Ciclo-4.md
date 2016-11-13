@@ -32,12 +32,12 @@ Puntos de Funcion = 176.64
 
 ## Valor Ganado
 
-[Estimacion y Valor Ganado](https://github.com/jarias915/StampImages/blob/master/Estimaci%C3%B3n%20Actividades%20-%20Valor%20Ganado%20-%20STAMPS.xlsx)
+[Estimacion y Valor Ganado](https://github.com/jarias915/StampImages/blob/master/Estimaci%C3%B3n%20Actividades%20-%20Valor%20Ganado%20-%20STAMPS%20-%20Ciclo%204.xlsx)
 
-![valor ganado planeacion](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneacion.jpg)
+![valor ganado planeacion](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneacionCiclo4.jpg)
 
-![valor ganado real](https://github.com/jarias915/StampImages/blob/master/ValorGanadoReal.jpg)
+![valor ganado real](https://github.com/jarias915/StampImages/blob/master/ValorGanadoRealCiclo4.jpg)
 
-![valor ganado planeado vs ganado](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneadoVsGanado.jpg)
+![valor ganado planeado vs ganado](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneadoVsGanadoCiclo4.jpg)
 
-![vaor ganado planeado vs estimado](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneadoVsEstimado.jpg)
+![vaor ganado planeado vs estimado](https://github.com/jarias915/StampImages/blob/master/ValorGanadoPlaneadoVsEstimadoCiclo4.jpg)
