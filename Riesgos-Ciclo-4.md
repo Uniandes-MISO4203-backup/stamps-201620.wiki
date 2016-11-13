@@ -1,8 +1,8 @@
-# Riesgo 1
+## Riesgo 1
 
 1. El equipo no logra implementar satisfactoriamente todos los requerimientos solicitados por el cliente entonces el aplicativo no tendrá todas las funcionalidades deseadas y se tendrá un sistema que no cumple con los criterios de funcionalidad mínima y de calidad del producto.
 
-**Plan de mitigación:**
+### Plan de mitigación:
 
 - Revisar la planeación de cada una de las actividades necesarias para lograr la implementación exitosa de todos los requerimientos faltantes, determinando las actividades que se encuentran retrasadas o subestimadas y enfocando todos los recursos de tiempo y personal para conseguir terminarlas a tiempo. 
 
