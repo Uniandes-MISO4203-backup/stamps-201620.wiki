@@ -22,7 +22,7 @@ Factor de Complejidad de Procesamiento =  0.65 + (0.01 x Puntos de Complejidad d
 
 Puntos de Funcion = 176.64
 
-[Conteo Puntos de Funcion](https://github.com/jarias915/StampImages/blob/master/Conteo%20Puntos%20de%20Funcion%20Grupo%203.xlsx)
+[Conteo Puntos de Funcion](https://github.com/jarias915/StampImages/blob/master/Conteo%20Puntos%20de%20Funcion%20Grupo%203%20-%20Ciclo%204.xlsx)
 
 ## Estimacion con Regresion
 
