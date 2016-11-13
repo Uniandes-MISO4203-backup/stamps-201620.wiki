@@ -16,6 +16,8 @@ Para estos costos trabajamos en las siguientes dos actividades:
 
 En estos costos tenemos en cuenta los costos relacionados con las correcciones del codigo, el diseño del codigo y el tiempo necesitado para corregir errores dentro de la aplicacion.
 
+## Conclusion Costos de Calidad
 
+![Costos de Calidad](https://github.com/jarias915/StampImages/blob/master/Costos%20de%20Calidad.jpg)
 
 
