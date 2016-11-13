@@ -38,3 +38,6 @@ Para este ciclo se han definido las siguientes mejoras generales en la aplicacio
 - Crear un nuevo botón que presente las best stamps.
 
 - Relacionar la tienda con el carrito de compras y poder comprar.
+
+
+**Nota: Este alcance tambien esta definido en el TeamWork en el Notebook respectivo.**
