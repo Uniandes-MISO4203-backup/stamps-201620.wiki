@@ -118,7 +118,7 @@ Cada uno realizo esta actividad individualmente.
 
 ### Reflexion sobre control de cambios
 
-**pendiente**.
+Hicimos uso de la herramienta dada en clase para el control de cambios y la implementamos en las actividades del ciclo, cada una de las actividades del control de cambios esta relacionada con actividades en la wiki y en el teamwork que han sido debidamente registradas.
 
 ### Reflexion sobre trazabilidad de los requerimientos
 
