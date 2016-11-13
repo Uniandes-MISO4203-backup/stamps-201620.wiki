@@ -1,4 +1,4 @@
-### Riesgo 1
+# Riesgo 1
 
 1. El equipo no logra implementar satisfactoriamente todos los requerimientos solicitados por el cliente entonces el aplicativo no tendrá todas las funcionalidades deseadas y se tendrá un sistema que no cumple con los criterios de funcionalidad mínima y de calidad del producto.
 
