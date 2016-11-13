@@ -8,7 +8,7 @@ Para la lista de chequeo utilizamos el esquema ya propuesto por dzone.com:
 
 Para estos costos trabajamos en las siguientes dos actividades:
 
-**1. Actividades de Prevencion:** Especificamente nos enfocamos en revision de requerimientos e inspeccion de codigo.
+**1. Actividades de Prevencion:** Especificamente nos enfocamos en revision de requerimientos e inspeccion de codigo utilizando la lista de chequeo.
 
 **2. Actividades de Deteccion:** Especificamente nos enfocamos en revision de los requerimientos en cada uno de los ambientes de desarrollo de cada integrante del grupo antes de hacer el Push definitivo al repositorio de GitHub.
 
