@@ -6,7 +6,7 @@
 
 [Planeacion Semana 3](https://github.com/jarias915/StampImages/blob/master/Grupo%203-stamps%20-%20Task%20Report%20-%20Semana%203%20-%20Ciclo%204.pdf)
 
-## Reconstruccion de Historicos del Ciclo y Ciclo 2
+## Reconstruccion de Historicos del Ciclo 1, Ciclo 2 y Ciclo 3
 
 * Archivos: Puntos de funcion sin ajuste 84
 * Transacciones: Puntos de funcion sin ajuste 100
