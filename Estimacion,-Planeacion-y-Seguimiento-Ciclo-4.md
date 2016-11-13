@@ -28,7 +28,7 @@ Puntos de Funcion = 176.64
 
 100 puntos de funcion por 87 horas de trabajo. Rango de mas o menos 30 horas.
 
-[Estimacion con Regresion](https://github.com/jarias915/StampImages/blob/master/HistoricosPuntosFuncionProyectosSimilaresSTAMPS.xlsx)
+[Estimacion con Regresion](https://github.com/jarias915/StampImages/blob/master/HistoricosPuntosFuncionProyectosSimilaresSTAMPSCiclo4.xlsx)
 
 ## Valor Ganado
 
