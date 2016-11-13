@@ -1,8 +1,11 @@
-Lista de chequeo de los errores mas criticos
+## Lista de chequeo de los errores mas criticos
 
-costos de conformidad
 
-costos de no conformidad
+## Costos de conformidad
 
-actividades de revision + correccion de errores
+
+## Costos de no conformidad
+
+
+## actividades de revision + correccion de errores
 
