@@ -43,12 +43,12 @@
 |R043 Los artistas deben poder registrar su trayectoria [Caso de Uso](R043 Caso de Uso)|Implementado|Juan Carlos Arias|OK|Nov 1|
 |R044 Agregar paginación para la vista de tienda [Caso de Uso](R044 Caso de Uso)|Implementado|Mario Hernandez|OK|Nov 1|
 |R045 Hover de Stamps que no muestre todas las camisetas (TShirts) [Caso de Uso](R045 Caso de Uso)|Implementado|Mario Hernandez|OK|Nov 1|
-|R046 Al hacer click sobre una estampa de la galeria debe presentar la página del detalle de la misma [Caso de Uso](R046 Caso de Uso)|Implementado|David Saavedra||Nov 1|
+|R046 Al hacer click sobre una estampa de la galeria debe presentar la página del detalle de la misma [Caso de Uso](R046 Caso de Uso)|Implementado|David Saavedra|OK|Nov 1|
 |R047 Mostrar 3 imagenes de estampas por fila en la vista de tienda [Caso de Uso](R047 Caso de Uso)|Implementado|Mario Hernandez|OK|Nov 1|
 |R048 Agregar estilos al filtro por categorías [Caso de Uso](R048 Caso de Uso)|En proceso|David Paniagua||Nov 1|
 |R049 Debe tener la información de calificación y de comentarios de otros usuarios [Caso de Uso](R049 Caso de Uso)|En proceso|German Chica||Nov 8|
 |R050 la creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas [Caso de Uso](R050 Caso de Uso)|En proceso|Juan Carlos Arias||Nov 8|
-|R051 Cuando el usuario ve su perfil, debe ver su información básica [Caso de Uso](R051 Caso de Uso)|En proceso|David Saavedra||Nov 8|
+|R051 Cuando el usuario ve su perfil, debe ver su información básica [Caso de Uso](R051 Caso de Uso)|Implementado|David Saavedra|Ok|Nov 8|
 |R052 El cliente debe tener la posibilidad de seleccionar la estampa según la categoría de la estampa en el carrito y la galería [Caso de Uso](R052 Caso de Uso)|En proceso|David Paniagua||Nov 8|
 |R053 Los artistas registran sus estampas en este sitio para que puedan ser vistas. Al iniciar sesión como artista, la navegabilidad debe permitir crear directamente la estampa. [Caso de Uso](R053 Caso de Uso)|En proceso|Mario Hernandez||Nov 8|
 |R054 Ajustar la funcionalidad para que se relacione con el carrito de compras [Caso de Uso](R054 Caso de Uso)|En proceso|Juan Carlos Arias||Nov 15|
