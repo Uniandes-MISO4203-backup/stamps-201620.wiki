@@ -81,15 +81,15 @@ Cada uno realizo esta actividad individualmente.
 **Empezar a hacer:** .
 
 ### David Saavedra
-**Mas de:**  .
+**Mas de:**  Comunicación de equipo y planeación.
 
-**Menos de:** .
+**Menos de:** Preguntar a ultima hora.
 
-**Dejar de hacer:** .
+**Dejar de hacer:** Los requerimientos tarde.
 
-**Seguir Haciendo:** .
+**Seguir Haciendo:** Mejoras en la planeación, aportes en el desarrollo, manifestando nuestros inconformismos, mejorando el look & feel de la aplicación.
 
-**Empezar a hacer:** .
+**Empezar a hacer:** Alinearnos con los objetivos propuestos a principio del ciclo.
 
 ### David Paniagua
 **Mas de:** .
