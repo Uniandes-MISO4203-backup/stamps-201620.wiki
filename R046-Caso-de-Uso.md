@@ -1,14 +1,13 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R046 |
-|Nombre caso de uso:| Create an account |
+|Nombre caso de uso:| Al hacer click sobre una estampa de la galeria debe presentar la página del detalle de la misma  |
 |Autor: | MISO 4203 |
-|Actor:| Artist, Client|
-|Resumen:| El actor crea una cuenta en la aplicación |
-|Precondición: | El usuario debe llenar todos los campos del formulario de registro |
-|Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login. |
-|                        | 2. EL usuario selecciona la opción de _Create account_ el formulario de registro se despliega. |
-|                        | 3. El usuario digita su información seleccionando la opción de rol y da continuidad a la validación del registro. |
-|                        | 4. La cuenta ha sido creada en la aplicación |
-|Postcondición:| Se puede acceder a la aplicación con el caso de uso R001 |
+|Actor:|Client, artist admin|
+|Resumen:| El actor selecciona cualquier stamp ylo dirige al detalle de la misma |
+|Precondición: | Ingresar a la página |
+|Curso básico de eventos:| 1. El usuario ingresa a la aplicación . |
+|                        | 2. Selecciona una estampa |
+|                        | 3.Se visualiza el detalle de la estampa|
+|Postcondición:| Se puede visualizar el detalle de la estampa |
 |Caminos de excepción: ||
