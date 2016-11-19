@@ -1,6 +1,6 @@
 # Objetivos y Metricas Ciclo 4
 
-1. Mantener o disminuir la deuda técnica. Actualmente se se encuentra en 5 días. 
+1. Mantener o disminuir la deuda técnica. Actualmente se encuentra en 5 días. 
 Métrica: Deuda técnica calculada por Sonar.
 
 2. Construir la aplicación con buena calidad.
