@@ -1,3 +1,7 @@
+## Plan de Calidad
+
+Para este ciclo definimos explicitamente en la planeacion de TeamWork las tareas relacionadas con el plan de calidad que consideramos debian ser agregadas en nuestro proyecto. Todas las tareas que tienen la etiqueta "Calidad" y la etiqueta "Pruebas" hacen parte integral de nuestro plan de calidad.
+
 ## Lista de chequeo
 
 Para la lista de chequeo utilizamos el esquema ya propuesto por dzone.com:
