@@ -59,26 +59,26 @@ Cada uno realizo esta actividad individualmente.
 ## 5. Reflexión estrella de mar individual y grupal
 
 ### German Chica
-**Mas de:** .
+**Mas de:** Comunicacion con el equipo, plan de calidad.
 
-**Menos de:** .
+**Menos de:** Entregas sin verificacion.
 
-**Dejar de hacer:** .
+**Dejar de hacer:** Comunicaciones tardias.
 
-**Seguir Haciendo:** .
+**Seguir Haciendo:** Participando en conjunto con el equipo para la solucion de problemas.
 
-**Empezar a hacer:** .
+**Empezar a hacer:** Proactividad.
 
 ### Mario Hernandez
-**Mas de:** .
+**Mas de:** Revision del producto final.
 
-**Menos de:** .
+**Menos de:** Doble revision de las entregas de los demas.
 
-**Dejar de hacer:** .
+**Dejar de hacer:** Resolver inquietudes de los demas antes de la entrega final.
 
-**Seguir Haciendo:** .
+**Seguir Haciendo:** Liderazgo del desarrollo en el equipo, coordinacion tecnica.
 
-**Empezar a hacer:** .
+**Empezar a hacer:** Alineacion de los objetivos.
 
 ### David Saavedra
 **Mas de:**  Comunicación de equipo y planeación.
@@ -92,15 +92,15 @@ Cada uno realizo esta actividad individualmente.
 **Empezar a hacer:** Alinearnos con los objetivos propuestos a principio del ciclo.
 
 ### David Paniagua
-**Mas de:** .
+**Mas de:** Liderazgo del grupo.
 
-**Menos de:** .
+**Menos de:** Comunicaciones tardias.
 
-**Dejar de hacer:** .
+**Dejar de hacer:** Entregas tardias.
 
-**Seguir Haciendo:** .
+**Seguir Haciendo:** Integracion en el equipo.
 
-**Empezar a hacer:** .
+**Empezar a hacer:** Planeacion grupal.
 
 ### Juan Carlos Arias
 **Mas de:** Seguir mejorando la comunicacion y coordinacion con el equipo.
@@ -111,7 +111,7 @@ Cada uno realizo esta actividad individualmente.
 
 **Seguir Haciendo:** Organizar el trabajo, revisar las tareas, actualizar teamwork, registrar tiempo de las actividades y continuar revisando la productividad y valor ganado del equipo.
 
-**Empezar a hacer:** Planeacion semanal, seguimiento, mejora de las estimaciones.
+**Empezar a hacer:** Planeacion semanal y desglose de actividades, seguimiento, mejora de las estimaciones.
 
 ### Reflexion sobre control de cambios
 
@@ -123,23 +123,19 @@ Se han seguido las herramientas como la matriz de requerimientos, el plan global
 
 ### Reflexion sobre programacion de las pruebas
 
-**pendiente**.
+La programacion de las pruebas en el transcurso del curso nos ha demostrado su efectividad en los esfuerzos de calidad del producto que se ha venido desarrollando. De todas formas encontramos unos casos en los cuales esta programacion se hacia mas dificil e incluso a veces no supimos como hacer la programacion de las mismas.
 
 ### Reflexion Estrella de Mar Grupal
 
-
-**JUAN CARLOS PENDIENTE HACER Y SUBIR NUEVA IMAGEN DE LA ESTRELLA GRUPAL**
-
-
-![estrella de mar](https://github.com/jarias915/StampImages/blob/master/EstrelladeMarCiclo3.jpg)
+![estrella de mar](https://github.com/jarias915/StampImages/blob/master/EstrelladeMarCiclo4.jpg)
 
 ## 6. Lecciones aprendidas y aspectos de mejora generales del equipo, de los individuos y del curso
-
-**PENDIENTE**
 
 1. Constante comunicacion del equipo.
 2. Hacer aun todavia mas uso del TeamWork y seguir haciendo el registro de tiempos usados de las actividades.
 3. Constante revision de los requerimientos y de las metricas de SonarQube.
+4. Integracion grupal teniendo como objetivo la mejora en las relaciones de los integrantes del grupo.
+5. Uso de la integracion continua como mejora en los procesos de desarrollo de los cuales hacemos parte.
 
 ## 7. Presentacion del Producto
 
