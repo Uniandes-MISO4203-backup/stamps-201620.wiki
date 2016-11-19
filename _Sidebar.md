@@ -41,7 +41,7 @@
    * [Matriz Requerimientos](Matriz de Requerimientos)
    * [Requerimientos ciclo 4](Requerimientos ciclo 4)
    * [Control de Cambios](Control de Cambios)
-   * [Costos de Calidad](Costos de Calidad)
+   * [Plan y Costos de Calidad](Plan y Costos de Calidad)
    * [Estimacion, Planeacion y Seguimiento Ciclo 4](Estimacion, Planeacion y Seguimiento Ciclo 4)
    * [Riesgos Ciclo 4](Riesgos Ciclo 4)
    * [Conclusion Ciclo 4](Conclusion Ciclo 4)
