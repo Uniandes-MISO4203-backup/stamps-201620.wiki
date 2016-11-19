@@ -141,4 +141,4 @@ La programacion de las pruebas en el transcurso del curso nos ha demostrado su e
 
 **PENDIENTE**
 
-[Presentacion Ciclo 4](https://github.com/jarias915/StampImages/blob/master/Presentacion%20Producto%20Ciclo%203%20-%20Grupo%203_Final.pptx)
+[Presentacion Ciclo 4](https://github.com/jarias915/StampImages/blob/master/Presentacion%20Producto%20Ciclo%204%20-%20Grupo%203.pptx)
