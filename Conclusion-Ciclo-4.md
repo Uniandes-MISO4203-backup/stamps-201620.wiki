@@ -19,7 +19,7 @@ Cada uno realizo esta actividad individualmente.
 * La deuda tecnica ha aumentado en 10 minutos, a pesar de no ser mucho es necesario revisar el codigo en busca de malas practicas
 
 [[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar3/3.PNG|alt=octocat]]
-* Se reduce el porcentaje de bloques publicados en un 0.3%, lo que significa que poco a poco se van corrigiendo las malas practicas
+* Se mantiene el porcentaje de bloques publicados respecto al ciclo anterior, lo que significa que a pesar de que no se ha empeorado en términos de malas prácticas, no se han corregido las duplicaciones pasadas
 
 [[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar3/4.PNG|alt=octocat]]
 * El proyecto va aumentando en volumen de manera acelerada con cada ciclo que pasa
