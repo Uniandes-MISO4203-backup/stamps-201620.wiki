@@ -1,13 +1,12 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R050 |
-|Nombre caso de uso:| Los artistas deben poder registrar su trayectoria (Artistic Career) |
+|Nombre caso de uso:| La creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas |
 |Autor: | Juan Carlos Arias Ramirez |
-|Actor:| Admin, Artist |
-|Resumen:| El actor agrega el atributo trayectoria a los campos del artista |
-|Precondición: | El usuario debe llenar todos los campos del formulario de registro de estampas |
+|Actor:| Admin, Client |
+|Resumen:| La creación de un ítem en la lista de deseos del cliente debe hacerse a partir de la galería de estampas |
+|Precondición: | |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login.|
-|                        | 2. El usuario selecciona la opción Artist del menu de navegacion.|
-|                        | 3. En la lista de artistas el usuario da click en el boton Edit para modificar los campos de la estampa, incluyendo el campo "Artistic Career". |
-|Postcondición:|El campo "Artistic Career" se agrego a los campos del artista|
+|                        | 2. El usuario selecciona una estampa y selecciona la camiseta, al hacer click en el carrito de compras se agrega a la lista de deseos.|
+|Postcondición:|La estampa y la camiseta quedan registradas en la lista de deseos.|
 |Caminos de excepción: ||
