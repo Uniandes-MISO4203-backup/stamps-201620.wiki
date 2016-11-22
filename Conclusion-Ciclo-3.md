@@ -21,13 +21,13 @@ Cada uno realizo esta actividad individualmente.
 [[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar3/4.PNG|alt=octocat]]
 * El proyecto va aumentando en volumen de manera acelerada con cada ciclo que pasa
 
-* Nuevas líneas en capa Web: front 42, servicios 21, back 15, pruebas 20
+* Nuevas líneas en capa Web: front 39, servicios 22, back 16, pruebas 30
 
-* Nuevas líneas en capa de Lógica: front 0, servicios 20, back 10, pruebas 8
+* Nuevas líneas en capa de Lógica: front 0, servicios 47, back 33, pruebas 26
 
 * Porcentaje de requerimientos completos implementados: 69.2%
 
-* Porcentaje de cubrimiento de pruebas: 77.5%
+* Porcentaje de cubrimiento de pruebas: 77%
 
 ## 4. Métricas de proceso
 
