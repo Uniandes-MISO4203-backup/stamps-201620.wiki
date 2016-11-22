@@ -15,4 +15,4 @@
 |R053 Los artistas registran sus estampas en este sitio para que puedan ser vistas. Al iniciar sesión como artista, la navegabilidad debe permitir crear directamente la estampa.|Finalizado|Mario Hernandez|OK|user1, Password1|
 |R054 Ajustar la funcionalidad para que se relacione con el carrito de compras|Pendiente|Juan Carlos Arias||user1, Password1|
 |R055 Crear un nuevo botón que presente las best stamps|Pendiente|Juan Carlos Arias||user1, Password1|
-|R056 Relacionar la tienda con el carrito de compras y poder comprar|Pendiente|Juan Carlos Arias||user1, Password1|
+|R056 Relacionar la tienda con el carrito de compras y poder comprar|Finalizado|David Ernesto Paniagua||user1, Password1|
