@@ -53,4 +53,4 @@
 |R053 Los artistas registran sus estampas en este sitio para que puedan ser vistas. Al iniciar sesión como artista, la navegabilidad debe permitir crear directamente la estampa. [Caso de Uso](R053 Caso de Uso)|Implementado|Mario Hernandez|OK|Nov 8|
 |R054 Ajustar la funcionalidad para que se relacione con el carrito de compras [Caso de Uso](R054 Caso de Uso)|Implementado|Juan Carlos Arias|OK|Nov 15|
 |R055 Crear un nuevo botón que presente las best stamps [Caso de Uso](R055 Caso de Uso)|Implementado|Juan Carlos Arias|OK|Nov 15|
-|R056 Relacionar la tienda con el carrito de compras y poder comprar [Caso de Uso](R056 Caso de Uso)|Implementado|Juan Carlos Arias|OK|Nov 15|
+|R056 Relacionar la tienda con el carrito de compras y poder comprar [Caso de Uso](R056 Caso de Uso)|Implementado|David Ernesto Paniagua|OK|Nov 15|
