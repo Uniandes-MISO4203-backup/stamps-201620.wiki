@@ -5,7 +5,7 @@
 |Autor: | MISO 4203 |
 |Actor:| Artist, Client, Administrador|
 |Resumen:| El actor puede guardar el comentario realizado |
-|Precondición: | El usuario debe estar autenticado para poder visualizar el campo de texto donde escribirá su comentario. |
+|Precondición: | El usuario debe estar autenticado para poder visualizar el campo de texto donde escribirá su comentario y los botones para realizar la acción de guardar su comentario. |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación y hace click sobre la imagen de alguna estampa. |
 |                        | 2. EL sistema despliega la vista detalle de la estampa donde se puede visualizar la calificación de la estampa y los comentarios registrados de otros usuarios, además hay un campo de texto reservado para que el usuario guarde su comentario. |
 |                        | 3. El usuario digita su comentario y a continuar hace click sobre el botón Comment para que el texto digitado sea guardado. |
