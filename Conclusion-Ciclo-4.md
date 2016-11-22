@@ -16,7 +16,7 @@ Cada uno realizo esta actividad individualmente.
 * Las vulnerabilidades no han aumentado con los cambios en el codigo
 
 [[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar3/2.PNG|alt=octocat]]
-* La deuda tecnica ha aumentado en 5 minutos, a pesar de no ser mucho es necesario revisar el codigo en busca de malas practicas
+* La deuda tecnica ha aumentado en 10 minutos, a pesar de no ser mucho es necesario revisar el codigo en busca de malas practicas
 
 [[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar3/3.PNG|alt=octocat]]
 * Se reduce el porcentaje de bloques publicados en un 0.3%, lo que significa que poco a poco se van corrigiendo las malas practicas
