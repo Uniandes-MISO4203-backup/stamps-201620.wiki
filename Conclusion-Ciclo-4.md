@@ -9,9 +9,6 @@ Cada uno realizo esta actividad individualmente.
 ## 3. Métricas de producto
 
 
-**MARIO VOLVER A ACTUALIZAR ESTOS DATOS CON LO DEL CICLO 4**
-
-
 [[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonarv5/1.PNG|alt=octocat]]
 * Las vulnerabilidades no han aumentado con los cambios en el codigo
 
