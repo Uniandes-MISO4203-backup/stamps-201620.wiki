@@ -25,7 +25,7 @@ Cada uno realizo esta actividad individualmente.
 
 * Nuevas líneas en capa de Lógica: front 0, servicios 47, back 33, pruebas 26
 
-* Porcentaje de requerimientos completos implementados: 69.2%
+* Porcentaje de requerimientos completos implementados: 92.8%
 
 * Porcentaje de cubrimiento de pruebas: 77%
 
