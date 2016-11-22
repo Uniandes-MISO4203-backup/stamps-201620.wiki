@@ -12,16 +12,16 @@ Cada uno realizo esta actividad individualmente.
 **MARIO VOLVER A ACTUALIZAR ESTOS DATOS CON LO DEL CICLO 4**
 
 
-[[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar3/1.PNG|alt=octocat]]
+[[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonarv5/1.PNG|alt=octocat]]
 * Las vulnerabilidades no han aumentado con los cambios en el codigo
 
-[[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar3/2.PNG|alt=octocat]]
+[[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonarv5/2.PNG|alt=octocat]]
 * La deuda tecnica ha aumentado en 10 minutos, a pesar de no ser mucho es necesario revisar el codigo en busca de malas practicas
 
-[[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar3/3.PNG|alt=octocat]]
+[[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonarv5/3.PNG|alt=octocat]]
 * Se mantiene el porcentaje de bloques publicados respecto al ciclo anterior, lo que significa que a pesar de que no se ha empeorado en términos de malas prácticas, no se han corregido las duplicaciones pasadas
 
-[[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonar3/4.PNG|alt=octocat]]
+[[https://github.com/Uniandes-MISO4203/stamps-201620/blob/master/imgs/sonarv5/4.PNG|alt=octocat]]
 * El proyecto va aumentando en volumen de manera acelerada con cada ciclo que pasa
 
 * Nuevas líneas en capa Web: front 42, servicios 21, back 15, pruebas 20
